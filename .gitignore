@@ -13,3 +13,4 @@ __pycache__/
 # 部署脚本（含本地配置，不推送）
 deploy_to_github.sh
 push_update.sh
+setup_credentials.sh
