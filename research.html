@@ -4,160 +4,61 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>My Research · Mona's Global Market Intelligence</title>
-<link rel="stylesheet" href="assets/style.css?v=20261210d">
+<style>
+  :root{--blue:#1f6f8b;--ink:#1b2a37;--muted:#6b7b8c;--line:#dfe7ee;--bg:#f5f7fa;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;padding:24px}
+  .card{max-width:520px;width:100%;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:36px 34px;box-shadow:0 10px 30px rgba(25,45,65,.08);text-align:center}
+  .logo{width:52px;height:52px;border-radius:14px;background:var(--blue);color:#fff;font-size:24px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
+  .eyebrow{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-bottom:8px}
+  h1{font-size:21px;margin:0 0 12px;color:var(--blue)}
+  p{font-size:13.5px;line-height:1.7;color:#40566a;margin:0 0 22px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;background:var(--blue);color:#fff;font-size:13px;font-weight:700;padding:12px 22px;border-radius:10px;text-decoration:none;cursor:pointer}
+  .btn:hover{filter:brightness(1.07)}
+  .note{font-size:11px;color:var(--muted);margin-top:18px}
+  .count{font-variant-numeric:tabular-nums}
+  .lang-en{display:none}.lang-zh{display:none}
+  body.lang-en .lang-en{display:inline}body.lang-zh .lang-zh{display:inline}
+  body.lang-en .lang-en.block{display:block}body.lang-zh .lang-zh.block{display:block}
+</style>
 </head>
-<body class="lang-en" data-standalone="1">
-<div class="app">
-<aside>
-  <div class="brand"><div class="logo">M</div><div>
-    <b class="lang-en">MONA'S GLOBAL MARKET</b><b class="lang-zh">MONA 全球市场</b>
-    <small class="lang-en">INTELLIGENCE PLATFORM</small><small class="lang-zh">情报平台</small>
-  </div></div>
-
-  <div class="nav-label"><span class="lang-en">Command center</span><span class="lang-zh">指挥中心</span></div>
-  <nav>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">◈</span><span class="lang-en">Global Overview</span><span class="lang-zh">全球总览</span></a>
-    <a class="nav-link" href="https://445ac4f850a44cb38c906a5fa79630cf.bj6.agentos-app.net/" target="_blank" rel="noopener noreferrer"><span class="ico">↗</span><span class="lang-en">Market Brief</span><span class="lang-zh">市场简报</span></a>
-    <a class="nav-link" data-site-link href="board.html"><span class="ico">▣</span><span class="lang-en">Market Board</span><span class="lang-zh">行情看板</span></a>
-  </nav>
-
-  <div class="nav-label"><span class="lang-en">Macro &amp; regions</span><span class="lang-zh">宏观与地区</span></div>
-  <nav>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">⌁</span><span class="lang-en">Global Macro</span><span class="lang-zh">全球宏观</span></a>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">▤</span><span class="lang-en">United States</span><span class="lang-zh">美国</span></a>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">▤</span><span class="lang-en">China</span><span class="lang-zh">中国</span></a>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">▤</span><span class="lang-en">Europe</span><span class="lang-zh">欧洲</span></a>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">▤</span><span class="lang-en">Japan &amp; EM</span><span class="lang-zh">日本与新兴市场</span></a>
-  </nav>
-
-  <div class="nav-label"><span class="lang-en">Asset-class monitors</span><span class="lang-zh">资产类别监测</span></div>
-  <nav>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">▥</span><span class="lang-en">Fixed Income</span><span class="lang-zh">固定收益</span></a>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">▦</span><span class="lang-en">Equities</span><span class="lang-zh">股票</span></a>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">⇄</span><span class="lang-en">Foreign Exchange</span><span class="lang-zh">外汇</span></a>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">◆</span><span class="lang-en">Commodities</span><span class="lang-zh">商品</span></a>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">▱</span><span class="lang-en">Credit Markets</span><span class="lang-zh">信用市场</span></a>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">◉</span><span class="lang-en">Liquidity &amp; Flows</span><span class="lang-zh">流动性与资金流</span></a>
-  </nav>
-
-  <div class="nav-label"><span class="lang-en">My Research</span><span class="lang-zh">我的研究</span></div>
-  <nav>
-    <button class="active" data-rtab="concept" type="button"><span class="ico">▤</span><span class="lang-en">Concept Library</span><span class="lang-zh">概念库</span></button>
-    <button data-rtab="cross_asset" type="button"><span class="ico">◫</span><span class="lang-en">Cross-asset Research</span><span class="lang-zh">跨资产研究</span></button>
-    <button data-rtab="industry" type="button"><span class="ico">⌕</span><span class="lang-en">Industry Research</span><span class="lang-zh">行业研究</span></button>
-    <button data-rtab="macro" type="button"><span class="ico">◉</span><span class="lang-en">Macro Research</span><span class="lang-zh">宏观研究</span></button>
-  </nav>
-
-  <div class="nav-label"><span class="lang-en">Cross-asset &amp; intelligence</span><span class="lang-zh">跨资产与情报</span></div>
-  <nav>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">◫</span><span class="lang-en">Cross-Asset Analytics</span><span class="lang-zh">跨资产分析</span></a>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">▧</span><span class="lang-en">News &amp; Events</span><span class="lang-zh">新闻与事件</span></a>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">⌕</span><span class="lang-en">Research Library</span><span class="lang-zh">研究资料库</span></a>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">◎</span><span class="lang-en">Strategy &amp; Scenarios</span><span class="lang-zh">策略与情景</span></a>
-    <a class="nav-link" data-site-link href="index.html"><span class="ico">◌</span><span class="lang-en">Data Sources &amp; Health</span><span class="lang-zh">数据源与状态</span></a>
-  </nav>
-  <div class="side-bottom"><span class="lang-en">LIGHT RESEARCH TERMINAL<br>LIVE PUBLIC DATA · NOT INVESTMENT ADVICE</span><span class="lang-zh">轻量研究终端<br>公开实时数据 · 不构成投资建议</span></div>
-</aside>
-<div class="main-col">
-
-<header class="topbar">
-  <div class="topbar-in">
-    <div class="brand">MARKET INTELLIGENCE <small><span class="lang-en">My Research</span><span class="lang-zh">我的研究</span></small></div>
-    <div class="topbar-spacer"></div>
-    <div class="stamp" id="stamp">—</div>
-    <div class="lang-toggle" role="group" aria-label="Language">
-      <button id="btnEn" class="active" type="button">EN</button>
-      <button id="btnZh" type="button">中文</button>
-    </div>
+<body class="lang-en">
+<div class="card">
+  <div class="logo">M</div>
+  <div class="eyebrow">MONA'S GLOBAL MARKET INTELLIGENCE</div>
+  <h1><span class="lang-en">My Research</span><span class="lang-zh">我的研究</span></h1>
+  <p class="lang-en block">Your research notes live on the original site so you can read, publish, edit and delete them as usual. Taking you there now…</p>
+  <p class="lang-zh block">你的研究笔记托管在原站点，可照常阅读、发表、编辑与删除。正在为你跳转……</p>
+  <a class="btn" id="go" href="#">
+    <span class="lang-en">Go to My Research ↗</span>
+    <span class="lang-zh">前往我的研究 ↗</span>
+  </a>
+  <div class="note">
+    <span class="lang-en">Redirecting in <span class="count" id="count">3</span>s · </span>
+    <span class="lang-zh"><span class="count" id="count2">3</span> 秒后跳转 · </span>
+    <span class="lang-en">Not redirected? </span><span class="lang-zh">没有跳转？</span>
+    <a href="#" id="go2"><span class="lang-en">click here</span><span class="lang-zh">点这里</span></a>
   </div>
-</header>
-
-<main class="wrap">
-
-<h2 id="research"><span class="sec-no">RESEARCH 01</span>
-  <span class="lang-en">My Research</span>
-  <span class="lang-zh">我的研究</span>
-</h2>
-<p class="intro lang-en">Your own research notes, published like posts. No sign-in required — write, edit and delete directly on this page. Use the formatting bar for bold, colours and highlights, and add sub-categories to each note. Anyone with the link can edit, so share it carefully. Organised by Concept Library, Cross-asset Research, Industry Research and Macro Research.</p>
-<p class="intro lang-zh">你自己发表的研究笔记，像发推一样。无需登录，可在同一页面直接发表、编辑与删除；正文支持加粗、高亮、字体颜色等排版，每篇笔记可添加子分类标签。持有链接的人均可编辑，请谨慎分享。按概念库、跨资产研究、行业研究、宏观研究四类归档。</p>
-
-<div class="research-bar">
-  <div class="tabs research-tabs" role="tablist">
-    <button class="rtab active" data-rtab="concept" type="button" role="tab" aria-selected="true"><i class="rtab-ico">◈</i><span class="lang-en">Concept Library</span><span class="lang-zh">概念库</span></button>
-    <button class="rtab" data-rtab="cross_asset" type="button" role="tab" aria-selected="false"><i class="rtab-ico">⇄</i><span class="lang-en">Cross-asset Research</span><span class="lang-zh">跨资产研究</span></button>
-    <button class="rtab" data-rtab="industry" type="button" role="tab" aria-selected="false"><i class="rtab-ico">▦</i><span class="lang-en">Industry Research</span><span class="lang-zh">行业研究</span></button>
-    <button class="rtab" data-rtab="macro" type="button" role="tab" aria-selected="false"><i class="rtab-ico">◎</i><span class="lang-en">Macro Research</span><span class="lang-zh">宏观研究</span></button>
-  </div>
-  <div class="open-badge" id="statusSlot"><span class="ob-dot"></span><span class="lang-en">Open editing · no sign-in</span><span class="lang-zh">免登录编辑 · 无需登录</span></div>
 </div>
-
-<div class="composer" id="composer">
-  <div class="composer-head" id="composerHead">
-    <span class="lang-en">Publish a note</span><span class="lang-zh">发表研究笔记</span>
-  </div>
-  <input id="postTitle" class="post-input" type="text" maxlength="140" placeholder="Title / 标题，例如：我对美元指数的理解">
-
-  <!-- sub-category tags -->
-  <div class="tag-picker">
-    <div class="composer-head tag-picker-head">
-      <span class="lang-en">Sub-categories</span><span class="lang-zh">子分类</span>
-      <span class="tag-picker-tip lang-en">optional · separate with commas</span>
-      <span class="tag-picker-tip lang-zh">可选 · 多个用逗号分隔</span>
-    </div>
-    <input id="postTags" class="post-input tag-input" type="text" maxlength="200" placeholder="例如：宏观与大类资产, 固定收益 / e.g. Macro & cross-asset, Fixed income">
-    <div class="tag-suggest" id="tagSuggest"></div>
-  </div>
-
-  <!-- rich text editor -->
-  <div class="editor-wrap" id="editorWrap">
-    <div class="editor-tools" role="toolbar" aria-label="Text formatting">
-      <button class="ed-btn ed-bold" data-cmd="bold" type="button" title="Bold / 加粗"><b>B</b></button>
-      <button class="ed-btn ed-italic" data-cmd="italic" type="button" title="Italic / 斜体"><i>I</i></button>
-      <button class="ed-btn" data-cmd="underline" type="button" title="Underline / 下划线"><u>U</u></button>
-      <span class="ed-sep"></span>
-      <button class="ed-btn ed-hl" data-cmd="hilite" data-color="#fff2a8" type="button" title="Highlight / 高亮"><span class="hl-chip" style="background:#fff2a8">H</span></button>
-      <button class="ed-btn ed-hl" data-cmd="hilite" data-color="#c8f0d8" type="button" title="Highlight green / 绿色高亮"><span class="hl-chip" style="background:#c8f0d8">H</span></button>
-      <button class="ed-btn ed-hl" data-cmd="hilite" data-color="#cfe4ff" type="button" title="Highlight blue / 蓝色高亮"><span class="hl-chip" style="background:#cfe4ff">H</span></button>
-      <button class="ed-btn ed-hl" data-cmd="hilite" data-color="#ffd9e2" type="button" title="Highlight pink / 粉色高亮"><span class="hl-chip" style="background:#ffd9e2">H</span></button>
-      <button class="ed-btn ed-hl" data-cmd="hilite" data-color="transparent" type="button" title="Remove highlight / 清除高亮"><span class="hl-chip hl-none">H̸</span></button>
-      <span class="ed-sep"></span>
-      <button class="ed-btn ed-fc" data-cmd="forecolor" data-color="#c0392b" type="button" title="Font red / 红色字"><span class="fc-chip" style="color:#c0392b">A</span></button>
-      <button class="ed-btn ed-fc" data-cmd="forecolor" data-color="#1f6f8b" type="button" title="Font blue / 蓝色字"><span class="fc-chip" style="color:#1f6f8b">A</span></button>
-      <button class="ed-btn ed-fc" data-cmd="forecolor" data-color="#1e8449" type="button" title="Font green / 绿色字"><span class="fc-chip" style="color:#1e8449">A</span></button>
-      <button class="ed-btn ed-fc" data-cmd="forecolor" data-color="#7d3c98" type="button" title="Font purple / 紫色字"><span class="fc-chip" style="color:#7d3c98">A</span></button>
-      <button class="ed-btn ed-fc" data-cmd="forecolor" data-color="#333333" type="button" title="Font dark / 深色字"><span class="fc-chip" style="color:#333">A</span></button>
-      <span class="ed-sep"></span>
-      <button class="ed-btn ed-blk" data-cmd="formatblock" data-val="h3" type="button" title="Heading / 小标题">H3</button>
-      <button class="ed-btn ed-blk" data-cmd="formatblock" data-val="p" type="button" title="Paragraph / 正文">¶</button>
-      <button class="ed-btn" data-cmd="insertunorderedlist" type="button" title="Bullet list / 项目符号">•≡</button>
-      <button class="ed-btn" data-cmd="insertorderedlist" type="button" title="Numbered list / 编号列表">1≡</button>
-      <span class="ed-sep"></span>
-      <button class="ed-btn" data-cmd="removeformat" type="button" title="Clear formatting / 清除格式">⌫F</button>
-    </div>
-  <div id="postBody" class="post-editor" contenteditable="true" role="textbox" aria-multiline="true" data-placeholder="Write your research... / 写下你的研究逻辑、数据与结论……"></div>
-  </div><!-- /editor-wrap -->
-  <div class="composer-foot">
-    <span class="composer-hint lang-en">No sign-in needed · edits are public</span>
-    <span class="composer-hint lang-zh">无需登录 · 编辑对所有人开放</span>
-    <div class="composer-actions">
-      <button id="cancelEditBtn" class="cancel-edit-btn" type="button" style="display:none">
-        <span class="lang-en">Cancel edit</span><span class="lang-zh">取消编辑</span>
-      </button>
-      <button id="publishBtn" class="publish-btn" type="button">
-        <span class="lang-en">Publish</span><span class="lang-zh">发表</span>
-      </button>
-    </div>
-  </div>
-  <div class="composer-msg" id="composerMsg"></div>
-</div>
-
-<div id="researchFeed" class="research-feed"></div>
-
-</main>
-</div><!-- /main-col -->
-</div><!-- /app -->
-<script src="assets/page-common.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-cloud-sdk@dev/lib/index.global.js"></script>
-<script src="assets/research.js?v=20261210d"></script>
+<script>
+(function(){
+  var BASE='https://global-market-intelligence.app.workbuddy.host/research.html?sharecode=P3IOEEL4H2';
+  function param(name){try{return new URL(location.href).searchParams.get(name);}catch(e){return null;}}
+  var cat=param('cat'), urlLang=param('lang');
+  var saved='en';try{saved=localStorage.getItem('mi-lang')||'en';}catch(e){}
+  var lang=(urlLang==='zh'||urlLang==='en')?urlLang:saved;
+  document.body.className='lang-'+lang;
+  var target=BASE+(cat?'&cat='+encodeURIComponent(cat):'')+'&lang='+lang;
+  var go=document.getElementById('go'), go2=document.getElementById('go2');
+  go.href=target; go2.href=target;
+  var n=3;
+  var c1=document.getElementById('count'), c2=document.getElementById('count2');
+  var timer=setInterval(function(){
+    n--;
+    if(c1)c1.textContent=n; if(c2)c2.textContent=n;
+    if(n<=0){clearInterval(timer);location.replace(target);}
+  },1000);
+})();
+</script>
 </body>
 </html>
