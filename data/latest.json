@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:52:25+08:00",
+  "generated_at": "2026-12-19T14:25:43+08:00",
   "timezone": "Asia/Shanghai",
   "sources": [
     {
@@ -39,100 +39,100 @@
       "name_en": "Dow Jones Industrial Average",
       "name_zh": "道琼斯工业平均指数",
       "region": "us",
-      "price": 48974.59,
-      "change": 1058.17,
-      "change_pct": 2.21,
-      "asof": "2026-12-18 08:52"
+      "price": 49574.63,
+      "change": 600.84,
+      "change_pct": 1.23,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "NDX",
       "name_en": "Nasdaq 100",
       "name_zh": "纳斯达克100指数",
       "region": "us",
-      "price": 23826.04,
-      "change": -360.74,
-      "change_pct": -1.49,
-      "asof": "2026-12-18 08:52"
+      "price": 24888.18,
+      "change": 468.0,
+      "change_pct": 1.92,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "SPX",
       "name_en": "S&P 500",
       "name_zh": "标普500指数",
       "region": "us",
-      "price": 7196.6,
-      "change": 222.52,
-      "change_pct": 3.19,
-      "asof": "2026-12-18 08:52"
+      "price": 7301.33,
+      "change": 104.73,
+      "change_pct": 1.46,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "N225",
       "name_en": "Nikkei 225",
       "name_zh": "日经225指数",
       "region": "asia",
-      "price": 60703.94,
-      "change": 937.98,
-      "change_pct": 1.57,
-      "asof": "2026-12-18 08:52"
+      "price": 60482.35,
+      "change": 716.39,
+      "change_pct": 1.2,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "HSI",
       "name_en": "Hang Seng Index",
       "name_zh": "恒生指数",
       "region": "asia",
-      "price": 22775.03,
-      "change": 364.23,
-      "change_pct": 1.63,
-      "asof": "2026-12-18 08:52"
+      "price": 22006.64,
+      "change": 133.97,
+      "change_pct": 0.61,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "FTSE",
       "name_en": "FTSE 100",
       "name_zh": "英国富时100指数",
       "region": "europe",
-      "price": 10596.25,
-      "change": 99.64,
-      "change_pct": 0.95,
-      "asof": "2026-12-18 08:52"
+      "price": 10684.84,
+      "change": 88.59,
+      "change_pct": 0.84,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "GDAXI",
       "name_en": "DAX 40",
       "name_zh": "德国DAX指数",
       "region": "europe",
-      "price": 24945.85,
-      "change": -168.4,
-      "change_pct": -0.67,
-      "asof": "2026-12-18 08:52"
+      "price": 25464.88,
+      "change": 289.37,
+      "change_pct": 1.15,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "000001",
       "name_en": "Shanghai Composite",
       "name_zh": "上证指数",
       "region": "asia",
-      "price": 3616.04,
-      "change": -6.1,
-      "change_pct": -0.17,
-      "asof": "2026-12-18 08:52"
+      "price": 3619.74,
+      "change": 3.7,
+      "change_pct": 0.1,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "399001",
       "name_en": "Shenzhen Component",
       "name_zh": "深证成指",
       "region": "asia",
-      "price": 10964.34,
-      "change": 158.15,
-      "change_pct": 1.46,
-      "asof": "2026-12-18 08:52"
+      "price": 10722.55,
+      "change": -90.68,
+      "change_pct": -0.84,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "399006",
       "name_en": "ChiNext",
       "name_zh": "创业板指",
       "region": "asia",
-      "price": 2360.63,
-      "change": 1.42,
-      "change_pct": 0.06,
-      "asof": "2026-12-18 08:52"
+      "price": 2338.39,
+      "change": -28.08,
+      "change_pct": -1.19,
+      "asof": "2026-12-19 14:25"
     }
   ],
   "assets": [
@@ -141,40 +141,40 @@
       "name_en": "COMEX Gold",
       "name_zh": "COMEX黄金",
       "region": "commodity",
-      "price": 0.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "asof": "2026-12-18 08:52"
+      "price": 3675.1,
+      "change": -59.5,
+      "change_pct": -1.59,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "CL00Y",
       "name_en": "NYMEX WTI Crude",
       "name_zh": "WTI原油",
       "region": "commodity",
-      "price": 80.6,
-      "change": -0.31,
-      "change_pct": -0.38,
-      "asof": "2026-12-18 08:52"
+      "price": 81.05,
+      "change": 0.14,
+      "change_pct": 0.17,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "USDCNH",
       "name_en": "USD / offshore CNY",
       "name_zh": "美元兑离岸人民币",
       "region": "fx",
-      "price": 6.7083,
-      "change": 0.0099,
-      "change_pct": 0.15,
-      "asof": "2026-12-18 08:52"
+      "price": 6.7122,
+      "change": -0.0011,
+      "change_pct": -0.02,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "UDI",
       "name_en": "US Dollar Index",
       "name_zh": "美元指数",
       "region": "fx",
-      "price": 100.76,
-      "change": 0.22,
-      "change_pct": 0.22,
-      "asof": "2026-12-18 08:52"
+      "price": 106.44,
+      "change": 0.37,
+      "change_pct": 0.35,
+      "asof": "2026-12-19 14:25"
     }
   ],
   "etfs": [
@@ -183,60 +183,70 @@
       "name_en": "CSI 300 ETF (China)",
       "name_zh": "沪深300ETF",
       "region": "etf",
-      "price": 4.069,
-      "change": -0.002,
-      "change_pct": -0.05,
-      "asof": "2026-12-18 08:52"
+      "price": 4.078,
+      "change": 0.009,
+      "change_pct": 0.22,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "510050",
       "name_en": "SSE 50 ETF (China)",
       "name_zh": "上证50ETF",
       "region": "etf",
-      "price": 2.841,
-      "change": -0.005,
-      "change_pct": -0.18,
-      "asof": "2026-12-18 08:52"
+      "price": 2.856,
+      "change": 0.015,
+      "change_pct": 0.53,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "159915",
       "name_en": "ChiNext ETF (China)",
       "name_zh": "创业板ETF",
       "region": "etf",
-      "price": 2.947,
-      "change": 0.096,
-      "change_pct": 3.37,
-      "asof": "2026-12-18 08:52"
+      "price": 2.352,
+      "change": -0.031,
+      "change_pct": -1.3,
+      "asof": "2026-12-19 14:25"
+    },
+    {
+      "id": "511010",
+      "name_en": "CGB ETF (China)",
+      "name_zh": "国债ETF",
+      "region": "etf",
+      "price": 142.013,
+      "change": -0.127,
+      "change_pct": -0.09,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "518880",
       "name_en": "Gold ETF (China)",
       "name_zh": "黄金ETF",
       "region": "etf",
-      "price": 7.557,
-      "change": 0.011,
-      "change_pct": 0.15,
-      "asof": "2026-12-18 08:52"
+      "price": 7.523,
+      "change": -0.034,
+      "change_pct": -0.45,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "QQQ",
       "name_en": "Invesco QQQ Trust",
       "name_zh": "纳斯达克100ETF（美国）",
       "region": "etf",
-      "price": 666.73,
-      "change": 27.79,
-      "change_pct": 4.35,
-      "asof": "2026-12-18 08:52"
+      "price": 677.9,
+      "change": 10.51,
+      "change_pct": 1.57,
+      "asof": "2026-12-19 14:25"
     },
     {
       "id": "TLT",
       "name_en": "iShares 20+Y Treasury",
       "name_zh": "美国20年期国债ETF",
       "region": "etf",
-      "price": 80.605,
-      "change": -1.035,
-      "change_pct": -1.27,
-      "asof": "2026-12-18 08:52"
+      "price": 80.34,
+      "change": 0.086,
+      "change_pct": 0.11,
+      "asof": "2026-12-19 14:25"
     }
   ],
   "fred": [
@@ -370,7 +380,8 @@
       ],
       "name_en": "2Y Treasury Yield",
       "name_zh": "2年期美债收益率",
-      "category": "rates"
+      "category": "rates",
+      "stale": true
     },
     {
       "id": "DGS10",
@@ -502,7 +513,8 @@
       ],
       "name_en": "10Y Treasury Yield",
       "name_zh": "10年期美债收益率",
-      "category": "rates"
+      "category": "rates",
+      "stale": true
     },
     {
       "id": "DFEDTARU",
@@ -634,7 +646,8 @@
       ],
       "name_en": "Fed Funds Target",
       "name_zh": "联邦基金目标利率",
-      "category": "rates"
+      "category": "rates",
+      "stale": true
     },
     {
       "id": "VIXCLS",
@@ -766,7 +779,8 @@
       ],
       "name_en": "VIX Volatility Index",
       "name_zh": "VIX波动率指数",
-      "category": "volatility"
+      "category": "volatility",
+      "stale": true
     },
     {
       "id": "BAMLC0A0CM",
@@ -898,7 +912,8 @@
       ],
       "name_en": "IG Credit Spread",
       "name_zh": "投资级信用利差",
-      "category": "credit"
+      "category": "credit",
+      "stale": true
     },
     {
       "id": "BAMLH0A0HYM2",
@@ -1030,7 +1045,8 @@
       ],
       "name_en": "HY Credit Spread",
       "name_zh": "高收益信用利差",
-      "category": "credit"
+      "category": "credit",
+      "stale": true
     },
     {
       "id": "DTWEXBGS",
@@ -1162,7 +1178,8 @@
       ],
       "name_en": "Dollar Broad Index",
       "name_zh": "美元广义指数",
-      "category": "fx"
+      "category": "fx",
+      "stale": true
     },
     {
       "id": "UNRATE",
@@ -1194,7 +1211,8 @@
       ],
       "name_en": "US Unemployment",
       "name_zh": "美国失业率",
-      "category": "macro"
+      "category": "macro",
+      "stale": true
     },
     {
       "id": "PAYEMS",
@@ -1227,7 +1245,8 @@
       "name_en": "US Nonfarm Payrolls (monthly change)",
       "name_zh": "美国非农就业（月度变化）",
       "category": "macro",
-      "unit": "thousand"
+      "unit": "thousand",
+      "stale": true
     },
     {
       "id": "PCEPI",
@@ -1255,7 +1274,8 @@
       ],
       "name_en": "US PCE Price Index",
       "name_zh": "美国PCE价格指数",
-      "category": "macro"
+      "category": "macro",
+      "stale": true
     },
     {
       "id": "GFDEGDQ188S",
@@ -1387,7 +1407,8 @@
       ],
       "name_en": "US Debt / GDP",
       "name_zh": "美国债务占GDP比重",
-      "category": "macro"
+      "category": "macro",
+      "stale": true
     },
     {
       "id": "DCOILWTICO",
@@ -1519,7 +1540,8 @@
       ],
       "name_en": "WTI Crude (spot)",
       "name_zh": "WTI原油现货",
-      "category": "commodity"
+      "category": "commodity",
+      "stale": true
     },
     {
       "id": "DCOILBRENTEU",
@@ -1651,7 +1673,8 @@
       ],
       "name_en": "Brent Crude",
       "name_zh": "布伦特原油",
-      "category": "commodity"
+      "category": "commodity",
+      "stale": true
     },
     {
       "id": "SP500",
@@ -1783,7 +1806,8 @@
       ],
       "name_en": "S&P 500 (FRED)",
       "name_zh": "标普500（FRED）",
-      "category": "equity"
+      "category": "equity",
+      "stale": true
     },
     {
       "id": "NASDAQCOM",
@@ -1915,7 +1939,8 @@
       ],
       "name_en": "Nasdaq Composite",
       "name_zh": "纳斯达克综合指数",
-      "category": "equity"
+      "category": "equity",
+      "stale": true
     },
     {
       "id": "DJIA",
@@ -2047,7 +2072,8 @@
       ],
       "name_en": "Dow Jones (FRED)",
       "name_zh": "道琼斯（FRED）",
-      "category": "equity"
+      "category": "equity",
+      "stale": true
     },
     {
       "id": "NIKKEI225",
@@ -2179,7 +2205,8 @@
       ],
       "name_en": "Nikkei 225 (FRED)",
       "name_zh": "日经225（FRED）",
-      "category": "equity"
+      "category": "equity",
+      "stale": true
     },
     {
       "id": "T10Y2Y",
@@ -2191,7 +2218,8 @@
       "prev": null,
       "change": null,
       "history": [],
-      "computed": true
+      "computed": true,
+      "stale": true
     },
     {
       "id": "CPI_YOY",
@@ -2203,7 +2231,8 @@
       "prev": null,
       "change": null,
       "history": [],
-      "computed": true
+      "computed": true,
+      "stale": true
     },
     {
       "id": "PCE_YOY",
@@ -2215,7 +2244,8 @@
       "prev": null,
       "change": null,
       "history": [],
-      "computed": true
+      "computed": true,
+      "stale": true
     }
   ],
   "fx": [
@@ -2223,16 +2253,12 @@
       "id": "AUD",
       "name_en": "AUD / USD",
       "name_zh": "澳元兑美元",
-      "value": 0.6401,
-      "date": "2026-12-16",
+      "value": 0.6468,
+      "date": "2026-12-18",
       "base": "USD",
-      "change_pct_1d": -0.636,
-      "change_pct_5d": -2.883,
+      "change_pct_1d": 0.435,
+      "change_pct_5d": -0.995,
       "history": [
-        {
-          "d": "2026-12-03",
-          "v": 0.6617
-        },
         {
           "d": "2026-12-04",
           "v": 0.6568
@@ -2268,24 +2294,27 @@
         {
           "d": "2026-12-16",
           "v": 0.6401
+        },
+        {
+          "d": "2026-12-17",
+          "v": 0.644
+        },
+        {
+          "d": "2026-12-18",
+          "v": 0.6468
         }
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "CNY",
       "name_en": "USD / CNY",
       "name_zh": "美元兑人民币",
-      "value": 6.7118,
-      "date": "2026-12-16",
+      "value": 6.7038,
+      "date": "2026-12-18",
       "base": "USD",
-      "change_pct_1d": 0.197,
-      "change_pct_5d": 0.56,
+      "change_pct_1d": -0.019,
+      "change_pct_5d": 0.347,
       "history": [
-        {
-          "d": "2026-12-03",
-          "v": 6.6587
-        },
         {
           "d": "2026-12-04",
           "v": 6.6706
@@ -2321,24 +2350,27 @@
         {
           "d": "2026-12-16",
           "v": 6.7118
+        },
+        {
+          "d": "2026-12-17",
+          "v": 6.7051
+        },
+        {
+          "d": "2026-12-18",
+          "v": 6.7038
         }
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "EUR",
       "name_en": "EUR / USD",
       "name_zh": "欧元兑美元",
       "value": 1.0704,
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "base": "USD",
-      "change_pct_1d": -0.27,
-      "change_pct_5d": -1.618,
+      "change_pct_1d": -0.065,
+      "change_pct_5d": -1.072,
       "history": [
-        {
-          "d": "2026-12-03",
-          "v": 1.0827
-        },
         {
           "d": "2026-12-04",
           "v": 1.0801
@@ -2374,24 +2406,27 @@
         {
           "d": "2026-12-16",
           "v": 1.0704
+        },
+        {
+          "d": "2026-12-17",
+          "v": 1.0711
+        },
+        {
+          "d": "2026-12-18",
+          "v": 1.0704
         }
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "GBP",
       "name_en": "GBP / USD",
       "name_zh": "英镑兑美元",
-      "value": 1.276,
-      "date": "2026-12-16",
+      "value": 1.2797,
+      "date": "2026-12-18",
       "base": "USD",
-      "change_pct_1d": -0.507,
-      "change_pct_5d": -2.2,
+      "change_pct_1d": 0.18,
+      "change_pct_5d": -1.235,
       "history": [
-        {
-          "d": "2026-12-03",
-          "v": 1.2982
-        },
         {
           "d": "2026-12-04",
           "v": 1.2949
@@ -2427,24 +2462,27 @@
         {
           "d": "2026-12-16",
           "v": 1.276
+        },
+        {
+          "d": "2026-12-17",
+          "v": 1.2774
+        },
+        {
+          "d": "2026-12-18",
+          "v": 1.2797
         }
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "JPY",
       "name_en": "USD / JPY",
       "name_zh": "美元兑日元",
-      "value": 162.01,
-      "date": "2026-12-16",
+      "value": 161.5,
+      "date": "2026-12-18",
       "base": "USD",
-      "change_pct_1d": -0.019,
-      "change_pct_5d": 0.509,
+      "change_pct_1d": 0.192,
+      "change_pct_5d": 0.186,
       "history": [
-        {
-          "d": "2026-12-03",
-          "v": 160.35
-        },
         {
           "d": "2026-12-04",
           "v": 161.05
@@ -2480,9 +2518,16 @@
         {
           "d": "2026-12-16",
           "v": 162.01
+        },
+        {
+          "d": "2026-12-17",
+          "v": 161.19
+        },
+        {
+          "d": "2026-12-18",
+          "v": 161.5
         }
-      ],
-      "stale": true
+      ]
     }
   ],
   "crypto": [
@@ -2614,7 +2659,8 @@
           "d": "2026-12-16",
           "v": 44591.69
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "ETH-USD",
@@ -2744,7 +2790,8 @@
           "d": "2026-12-16",
           "v": 1376.85
         }
-      ]
+      ],
+      "stale": true
     }
   ],
   "regions": [
@@ -3639,78 +3686,188 @@
     }
   ],
   "country_monthly": {
-    "USA": [
-      {
-        "id": "CPI_YOY",
-        "name_en": "CPI YoY",
-        "name_zh": "CPI同比",
-        "value": 3.73,
-        "shown": "3.73%",
-        "date": "2026-11-01",
-        "unit": "%"
-      },
-      {
-        "id": "PCE_YOY",
-        "name_en": "PCE YoY",
-        "name_zh": "PCE同比",
-        "value": 3.84,
-        "shown": "3.84%",
-        "date": "2026-10-01",
-        "unit": "%"
-      },
-      {
-        "id": "PAYEMS",
-        "name_en": "Nonfarm payrolls (m/m)",
-        "name_zh": "非农就业（月度变化）",
-        "value": -6.0,
-        "shown": "-6.0k",
-        "date": "2026-11-01",
-        "unit": "k"
-      },
-      {
-        "id": "UNRATE",
-        "name_en": "Unemployment rate",
-        "name_zh": "失业率",
-        "value": 4.0,
-        "shown": "4.0%",
-        "date": "2026-11-01",
-        "unit": "%"
-      },
-      {
-        "id": "GFDEGDQ188S",
-        "name_en": "Debt / GDP",
-        "name_zh": "债务占GDP比重",
-        "value": 121.52583,
-        "shown": "121.53%",
-        "date": "2026-07-01",
-        "unit": "%"
-      }
-    ],
-    "EAQ": [
-      {
-        "id": "EZ_HICP_YOY",
-        "name_en": "Euro area HICP YoY",
-        "name_zh": "欧元区HICP同比",
-        "value": 3.63,
-        "shown": "3.63%",
-        "date": "2026-11-01",
-        "unit": "%"
-      }
-    ],
-    "JPN": [
-      {
-        "id": "JP_UNRATE",
-        "name_en": "Japan unemployment",
-        "name_zh": "日本失业率",
-        "value": 2.4,
-        "shown": "2.4%",
-        "date": "2026-10-01",
-        "unit": "%"
-      }
-    ],
+    "USA": [],
+    "EAQ": [],
+    "JPN": [],
     "CHN": []
   },
   "yield_curves": {
+    "CHN": {
+      "coverage": "full",
+      "points": [
+        {
+          "tenor": "1M",
+          "value": 0.9944,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "3M",
+          "value": 1.0202,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "6M",
+          "value": 1.0319,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "1Y",
+          "value": 1.0444,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "2Y",
+          "value": 1.0632,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "3Y",
+          "value": 1.0887,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "5Y",
+          "value": 1.2498,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "7Y",
+          "value": 1.3257,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "10Y",
+          "value": 1.5054,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "20Y",
+          "value": 1.9617,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "30Y",
+          "value": 1.9665,
+          "date": "2026-12-18"
+        }
+      ],
+      "source": "ChinaBond yields via iFinD · daily",
+      "source_zh": "中债国债到期收益率（经 iFinD）· 日频"
+    },
+    "EAQ": {
+      "coverage": "full",
+      "points": [
+        {
+          "tenor": "3M",
+          "value": 2.8437,
+          "date": "2026-12-17"
+        },
+        {
+          "tenor": "6M",
+          "value": 2.9595,
+          "date": "2026-12-17"
+        },
+        {
+          "tenor": "1Y",
+          "value": 3.0753,
+          "date": "2026-12-17"
+        },
+        {
+          "tenor": "2Y",
+          "value": 3.1084,
+          "date": "2026-12-17"
+        },
+        {
+          "tenor": "3Y",
+          "value": 3.1543,
+          "date": "2026-12-17"
+        },
+        {
+          "tenor": "5Y",
+          "value": 3.3306,
+          "date": "2026-12-17"
+        },
+        {
+          "tenor": "7Y",
+          "value": 3.5303,
+          "date": "2026-12-17"
+        },
+        {
+          "tenor": "10Y",
+          "value": 3.7946,
+          "date": "2026-12-17"
+        },
+        {
+          "tenor": "20Y",
+          "value": 4.0736,
+          "date": "2026-12-17"
+        },
+        {
+          "tenor": "30Y",
+          "value": 4.3526,
+          "date": "2026-12-17"
+        }
+      ],
+      "source": "ECB euro-area spot rate curve (all bonds) via iFinD · daily (6M/20Y interpolated)",
+      "source_zh": "欧元区公债即期利率曲线（ECB，经 iFinD）· 日频（6M/20Y 插值）"
+    },
+    "JPN": {
+      "coverage": "full",
+      "points": [
+        {
+          "tenor": "3M",
+          "value": 1.446,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "6M",
+          "value": 1.463,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "1Y",
+          "value": 1.751,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "2Y",
+          "value": 1.893,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "3Y",
+          "value": 1.985,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "5Y",
+          "value": 2.181,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "7Y",
+          "value": 2.468,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "10Y",
+          "value": 2.702,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "20Y",
+          "value": 3.569,
+          "date": "2026-12-18"
+        },
+        {
+          "tenor": "30Y",
+          "value": 3.91,
+          "date": "2026-12-18"
+        }
+      ],
+      "source": "Japan government bond yields via iFinD · daily",
+      "source_zh": "日本国债收益率（经 iFinD）· 日频"
+    },
     "USA": {
       "name_en": "US Treasury yield curve",
       "name_zh": "美国国债收益率曲线",
@@ -3775,182 +3932,6 @@
           "date": "2026-12-16"
         }
       ]
-    },
-    "CHN": {
-      "coverage": "full",
-      "source": "ChinaBond yields via iFinD · daily",
-      "source_zh": "中债国债到期收益率（经 iFinD）· 日频",
-      "points": [
-        {
-          "tenor": "1M",
-          "value": 1.0178,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "3M",
-          "value": 1.04,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "6M",
-          "value": 1.0401,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "1Y",
-          "value": 1.0444,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "2Y",
-          "value": 1.0551,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "3Y",
-          "value": 1.0784,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "5Y",
-          "value": 1.2248,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "7Y",
-          "value": 1.2903,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "10Y",
-          "value": 1.4908,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "20Y",
-          "value": 1.9392,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "30Y",
-          "value": 1.95,
-          "date": "2026-12-17"
-        }
-      ]
-    },
-    "EAQ": {
-      "coverage": "full",
-      "source": "ECB euro-area spot rate curve (all bonds) via iFinD · daily · incl. interpolation (6M/20Y)",
-      "source_zh": "欧元区公债即期利率曲线（ECB，经 iFinD）· 日频 · 含插值（6M/20Y）",
-      "points": [
-        {
-          "tenor": "3M",
-          "value": 2.8331,
-          "date": "2026-12-16"
-        },
-        {
-          "tenor": "6M",
-          "value": 2.893,
-          "date": "2026-12-16"
-        },
-        {
-          "tenor": "1Y",
-          "value": 3.0128,
-          "date": "2026-12-16"
-        },
-        {
-          "tenor": "2Y",
-          "value": 3.0196,
-          "date": "2026-12-16"
-        },
-        {
-          "tenor": "3Y",
-          "value": 3.0664,
-          "date": "2026-12-16"
-        },
-        {
-          "tenor": "5Y",
-          "value": 3.252,
-          "date": "2026-12-16"
-        },
-        {
-          "tenor": "7Y",
-          "value": 3.4575,
-          "date": "2026-12-16"
-        },
-        {
-          "tenor": "10Y",
-          "value": 3.728,
-          "date": "2026-12-16"
-        },
-        {
-          "tenor": "20Y",
-          "value": 4.0305,
-          "date": "2026-12-16"
-        },
-        {
-          "tenor": "30Y",
-          "value": 4.333,
-          "date": "2026-12-16"
-        }
-      ]
-    },
-    "JPN": {
-      "coverage": "full",
-      "source": "Japan government bond yields via iFinD · daily",
-      "source_zh": "日本国债收益率（经 iFinD）· 日频",
-      "points": [
-        {
-          "tenor": "3M",
-          "value": 1.399,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "6M",
-          "value": 1.432,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "1Y",
-          "value": 1.738,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "2Y",
-          "value": 1.86,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "3Y",
-          "value": 1.945,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "5Y",
-          "value": 2.127,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "7Y",
-          "value": 2.444,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "10Y",
-          "value": 2.667,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "20Y",
-          "value": 3.537,
-          "date": "2026-12-17"
-        },
-        {
-          "tenor": "30Y",
-          "value": 3.891,
-          "date": "2026-12-17"
-        }
-      ]
     }
   },
   "status": {
@@ -3958,27 +3939,7 @@
       "Eastmoney:indices",
       "Eastmoney:assets",
       "Eastmoney:etfs",
-      "FRED:DGS2",
-      "FRED:DGS10",
-      "FRED:DFEDTARU",
-      "FRED:VIXCLS",
-      "FRED:BAMLC0A0CM",
-      "FRED:BAMLH0A0HYM2",
-      "FRED:DTWEXBGS",
-      "FRED:UNRATE",
-      "FRED:PAYEMS",
-      "FRED:PCEPI",
-      "FRED:GFDEGDQ188S",
-      "FRED:DCOILWTICO",
-      "FRED:DCOILBRENTEU",
-      "FRED:SP500",
-      "FRED:NASDAQCOM",
-      "FRED:DJIA",
-      "FRED:NIKKEI225",
-      "FRED:CPIAUCSL",
-      "FRED:PCEPI",
-      "FRED:CBBTCUSD",
-      "FRED:CBETHUSD",
+      "Frankfurter",
       "WB:USA:NY.GDP.MKTP.KD.ZG",
       "WB:USA:FP.CPI.TOTL.ZG",
       "WB:USA:SL.UEM.TOTL.ZS",
@@ -4005,13 +3966,33 @@
       "IMF:JPN:GGXWDG_NGDP",
       "IMF:JPN:PCPIPCH",
       "IMF:JPN:LUR",
-      "IMF:JPN:NGDP_RPCH",
-      "FRED:CP0000EZ19M086NEST",
-      "FRED:LRHUTTTTJPM156S"
+      "IMF:JPN:NGDP_RPCH"
     ],
     "failed": [
-      "Frankfurter",
-      "IMF:EAQ:LUR"
+      "FRED:DGS2",
+      "FRED:DGS10",
+      "FRED:DFEDTARU",
+      "FRED:VIXCLS",
+      "FRED:BAMLC0A0CM",
+      "FRED:BAMLH0A0HYM2",
+      "FRED:DTWEXBGS",
+      "FRED:UNRATE",
+      "FRED:PAYEMS",
+      "FRED:PCEPI",
+      "FRED:GFDEGDQ188S",
+      "FRED:DCOILWTICO",
+      "FRED:DCOILBRENTEU",
+      "FRED:SP500",
+      "FRED:NASDAQCOM",
+      "FRED:DJIA",
+      "FRED:NIKKEI225",
+      "FRED:CPIAUCSL",
+      "FRED:PCEPI",
+      "FRED:CBBTCUSD",
+      "FRED:CBETHUSD",
+      "IMF:EAQ:LUR",
+      "FRED:CP0000EZ19M086NEST",
+      "FRED:LRHUTTTTJPM156S"
     ]
   }
 }

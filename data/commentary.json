@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "fx": [
     {
       "id": "CNY",
       "pair_en": "USD / CNY",
       "pair_zh": "美元兑人民币",
-      "move_en": "6.7118 · +0.197% 1d · +0.560% 5d",
-      "move_zh": "6.7118 · 近1日 +0.197% · 近5日 +0.560%",
-      "why_en": "The pair rose on both horizons, meaning the dollar firmed and the yuan weakened. A 4.90% 10-year Treasury yield against the 4.00%-4.25% Fed target range keeps the US yield premium wide, while China's 10-year yield at 1.4908% (17 December) widens the differential further into the BoJ decision.",
-      "why_zh": "该汇率在两个口径下均上行，即美元走强、人民币走弱。10年期美债收益率4.90%、联邦基金目标区间4.00%-4.25%，美国利差优势仍大；中国10年期收益率1.4908%（12月17日），在日央行决议前进一步拉大利差。"
+      "move_en": "6.7038 · -0.019% 1d · +0.347% 5d",
+      "move_zh": "6.7038 · 近1日 -0.019% · 近5日 +0.347%",
+      "why_en": "The pair was roughly flat on the day but higher over five days, meaning the yuan softened slightly against a firm dollar. A 4.90% 10-year Treasury yield against the 4.00%-4.25% Fed range keeps the US yield premium wide, while China's 10-year yield rose to 1.5054% (18 December) from 1.4908% a week earlier.",
+      "why_zh": "该汇率近1日基本持平、近5日上行，即人民币对偏强美元小幅走弱。10年期美债收益率4.90%、联邦基金目标区间4.00%-4.25%，美国利差优势仍大；中国10年期收益率由一周前的1.4908%升至1.5054%（12月18日）。"
     },
     {
       "id": "EUR",
       "pair_en": "EUR / USD",
       "pair_zh": "欧元兑美元",
-      "move_en": "1.0704 · -0.270% 1d · -1.618% 5d",
-      "move_zh": "1.0704 · 近1日 -0.270% · 近5日 -1.618%",
-      "why_en": "The euro fell on both horizons, meaning the dollar strengthened. Euro-area HICP was 3.63% (November) versus US CPI YoY of 3.7% (November); despite the ECB's 25bp hike to 2.75% on 17 December, a 4.90% US 10-year yield against the euro-area 10-year spot rate of 3.728% (16 December) keeps the carry advantage with the dollar.",
-      "why_zh": "欧元在两个口径下均下跌，即美元走强。欧元区HICP同比3.63%（11月）对比美国CPI同比3.7%（11月）；尽管欧央行12月17日加息25个基点至2.75%，美国10年期收益率4.90%对欧元区10年期即期利率3.728%（12月16日），利差优势仍在美元一侧。"
+      "move_en": "1.0704 · -0.065% 1d · -1.072% 5d",
+      "move_zh": "1.0704 · 近1日 -0.065% · 近5日 -1.072%",
+      "why_en": "The euro was slightly weaker, extending its five-day decline against the dollar. Euro-area HICP was 3.63% (November) versus US CPI YoY of 3.7% (November); despite the ECB's 25bp hike to 2.75% on 17 December, a 4.90% US 10-year yield against the euro-area 10-year spot rate of 3.7946% (17 December) keeps the carry advantage with the dollar.",
+      "why_zh": "欧元小幅走弱，延续近5日对美元跌势。欧元区HICP同比3.63%（11月）对比美国CPI同比3.7%（11月）；尽管欧央行12月17日加息25个基点至2.75%，美国10年期收益率4.90%对欧元区10年期即期利率3.7946%（12月17日），利差优势仍在美元一侧。"
     },
     {
       "id": "JPY",
       "pair_en": "USD / JPY",
       "pair_zh": "美元兑日元",
-      "move_en": "162.01 · -0.019% 1d · +0.509% 5d",
-      "move_zh": "162.01 · 近1日 -0.019% · 近5日 +0.509%",
-      "why_en": "The pair was roughly flat on the day but higher over five days, meaning the dollar held a wide carry gap. The 4.90% 10-year Treasury yield versus Japan's 2.667% 10-year yield (17 December, rising to 2.715% on 18 December) keeps the pair in focus ahead of the BoJ decision, where a 25bp hike to 1.50% is widely expected; Japan's November core CPI at 2.6% supports the case.",
-      "why_zh": "该汇率近1日基本持平、近5日上行，美元维持较大利差优势。美国10年期收益率4.90%对比日本10年期2.667%（12月17日，12月18日升至2.715%），在日央行决议前该汇率持续受关注；市场普遍预期加息25个基点至1.50%，日本11月核心CPI 2.6%提供支撑。"
+      "move_en": "161.5 · +0.192% 1d · +0.186% 5d",
+      "move_zh": "161.5 · 近1日 +0.192% · 近5日 +0.186%",
+      "why_en": "The pair edged higher as the yen weakened modestly even as the BoJ hiked 25bp to 1.5% on 18 December (7-2 vote, a 31-year high) and signalled further increases. The 4.90% US 10-year yield against Japan's 2.702% 10-year yield (18 December) keeps a wide carry gap; Japan's November core CPI at 2.6% supports further normalisation.",
+      "why_zh": "该汇率小幅上行，日元在日央行12月18日加息25个基点至1.5%（7:2投票、31年新高）并释放继续加息信号后仍略走弱。美国10年期收益率4.90%对比日本10年期2.702%（12月18日），利差仍大；日本11月核心CPI 2.6%支持进一步正常化。"
     },
     {
       "id": "GBP",
       "pair_en": "GBP / USD",
       "pair_zh": "英镑兑美元",
-      "move_en": "1.2760 · -0.507% 1d · -2.200% 5d",
-      "move_zh": "1.2760 · 近1日 -0.507% · 近5日 -2.200%",
-      "why_en": "Sterling weakened on both horizons, so the dollar firmed. The BoE's surprise 5-4 decision on 17 December to hold at 4% — against a widely expected 25bp hike — and its signal of a possible February 2027 move left sterling under pressure, with the pair consistent with a broad dollar index of 125.1602 (11 December) and a 4.90% US 10-year yield.",
-      "why_zh": "英镑在两个口径下均走弱，即美元走强。英国央行12月17日以5:4意外维持4%不变（市场普遍预期加息25个基点），并暗示2027年2月可能加息，令英镑承压。美元广义指数125.1602（12月11日）与4.90%的10年期美债收益率与此一致。"
+      "move_en": "1.2797 · +0.180% 1d · -1.235% 5d",
+      "move_zh": "1.2797 · 近1日 +0.180% · 近5日 -1.235%",
+      "why_en": "Sterling ticked up on the day but remains lower over five days. The BoE's surprise 5-4 decision on 17 December to hold at 4% — against a widely expected hike — and its signal of a possible February 2027 move left sterling under pressure, with the pair consistent with a broad dollar index of 125.1602 and a 4.90% US 10-year yield.",
+      "why_zh": "英镑近1日小幅回升，但近5日仍走低。英国央行12月17日以5:4意外维持4%不变（市场普遍预期加息），并暗示2027年2月可能加息，令英镑承压；美元广义指数125.1602与4.90%的10年期美债收益率与此一致。"
     },
     {
       "id": "AUD",
       "pair_en": "AUD / USD",
       "pair_zh": "澳元兑美元",
-      "move_en": "0.6401 · -0.636% 1d · -2.883% 5d",
-      "move_zh": "0.6401 · 近1日 -0.636% · 近5日 -2.883%",
-      "why_en": "The Australian dollar weakened on both horizons as the dollar strengthened. Chinese copper spot rose to CNY 95,551.67/t (17 December) from 93,991.67 a day earlier, but the firm dollar and soft oil kept commodity currencies under pressure.",
-      "why_zh": "澳元在两个口径下均走弱，美元相对走强。中国铜现货12月17日升至95,551.67元/吨，前一日为93,991.67元/吨；但美元偏强与油价偏弱令商品货币继续承压。"
+      "move_en": "0.6468 · +0.435% 1d · -0.995% 5d",
+      "move_zh": "0.6468 · 近1日 +0.435% · 近5日 -0.995%",
+      "why_en": "The Australian dollar firmed on the day but is slightly lower over five days. Chinese copper spot rose to CNY 96,350/t (18 December) from 95,551.67, supporting the commodity-linked currency, though the firm dollar and the global tightening backdrop kept gains contained.",
+      "why_zh": "澳元近1日走强，但近5日小幅走低。中国铜现货12月18日由95,551.67升至96,350元/吨，支撑这一商品货币；但美元偏强与全球紧缩背景限制了涨幅。"
     }
   ],
   "assets": [
     {
       "id": "GC00Y",
-      "why_en": "The latest COMEX gold snapshot did not refresh this run (no valid quote). China's gold ETF (518880) gained 0.15% in the latest session. With the 10-year Treasury yield at 4.90% (16 December) and the broad dollar index at 125.1602 (11 December), the opportunity cost of holding a non-yielding asset remains high, though hedging demand persists.",
-      "why_zh": "本次运行COMEX黄金快照未刷新（无有效报价）。中国黄金ETF（518880）最近一交易日涨0.15%。10年期美债收益率4.90%（12月16日）、美元广义指数125.1602（12月11日），持有无息资产的机会成本仍高，但对冲需求依然存在。"
+      "why_en": "COMEX gold fell 1.59% to 3,675.1 in the latest snapshot, reversing earlier gains. With the 10-year Treasury yield at 4.90% and the Fed funds range at 4.00%-4.25% after December's hike, and three major central banks tightening this month, the opportunity cost of holding a non-yielding asset stays high, though hedging demand persists.",
+      "why_zh": "最近快照COMEX黄金跌1.59%至3,675.1，回吐此前涨幅。10年期美债收益率4.90%、美联储目标区间4.00%-4.25%（12月加息后），且本月三大央行加息，持有无息资产的机会成本仍高，但对冲需求依然存在。"
     },
     {
       "id": "CL00Y",
-      "why_en": "NYMEX WTI crude was 80.6, -0.38% in the latest snapshot, while FRED spot WTI was 77.73 and Brent 83.33 (15 December). A firm dollar (broad index 125.1602 on 11 December) is consistent with the subdued oil price.",
-      "why_zh": "最近快照中NYMEX WTI原油报80.6美元，-0.38%；FRED的WTI现货77.73美元、布伦特83.33美元（12月15日）。美元偏强（12月11日广义指数125.1602）与油价偏弱一致。"
+      "why_en": "NYMEX WTI crude was 81.05, +0.17% in the latest snapshot, while FRED spot WTI was 77.73 and Brent 83.33. A firm dollar (broad index 125.1602) is consistent with the subdued oil price, though the BoJ's hawkish turn and Middle East risk keep the geopolitical risk premium in focus.",
+      "why_zh": "最近快照NYMEX WTI原油报81.05美元，+0.17%；FRED的WTI现货77.73美元、布伦特83.33美元。美元偏强（广义指数125.1602）与油价偏弱一致，但日央行转鹰与中东局势令地缘风险溢价持续受关注。"
     }
   ],
   "countries": [
@@ -64,29 +64,29 @@
       "code": "USA",
       "headline_en": "Growth holds, inflation above target, labour market softens",
       "headline_zh": "增长保持、通胀高于目标、劳动力市场转弱",
-      "why_en": "IMF 2026: debt/GDP 126.8%, inflation 3.6%, unemployment 4.2%, GDP growth 2.3%. Country-monthly data show CPI YoY 3.73% (November), PCE YoY 3.84% (October), nonfarm payrolls -6.0k (November) and unemployment 4.0% (November); FRED debt/GDP is 121.53% (Q2 2026). The 4.00%-4.25% policy range against 3.73% CPI and 3.84% PCE leaves real policy only mildly positive, while negative payrolls and a 4.90% 10-year yield frame the easing-versus-inflation tension after December's hike.",
-      "why_zh": "IMF 2026年预测：债务/GDP 126.8%、通胀3.6%、失业率4.2%、GDP增速2.3%。国别月度数据显示CPI同比3.73%（11月）、PCE同比3.84%（10月）、非农就业-6.0千（11月）、失业率4.0%（11月）；FRED债务/GDP为121.53%（2026年二季度）。4.00%-4.25%的政策区间对比3.73%的CPI与3.84%的PCE，实际政策仅为温和正值；12月加息后，非农负增长与4.90%的10年期收益率凸显宽松与通胀之间的张力。"
+      "why_en": "IMF 2026: debt/GDP 126.8%, inflation 3.6%, unemployment 4.2%, GDP growth 2.3%. Country-monthly data show CPI YoY 3.73% (November), PCE YoY 3.84% (October), unemployment 4.0% (November) and payrolls at 159,209k; FRED debt/GDP is 121.53% (Q2 2026). The 4.00%-4.25% policy range after the 9 December hike against 3.73% CPI and 3.84% PCE leaves real policy only mildly positive, while a 4.90% 10-year yield frames the easing-versus-inflation tension.",
+      "why_zh": "IMF 2026年预测：债务/GDP 126.8%、通胀3.6%、失业率4.2%、GDP增速2.3%。国别月度数据显示CPI同比3.73%（11月）、PCE同比3.84%（10月）、失业率4.0%（11月）、非农就业159,209千；FRED债务/GDP为121.53%（2026年二季度）。12月9日加息后4.00%-4.25%的政策区间对比3.73%的CPI与3.84%的PCE，实际政策仅为温和正值，而4.90%的10年期收益率凸显宽松与通胀之间的张力。"
     },
     {
       "code": "CHN",
       "headline_en": "Low inflation and modest growth anchor a low-yield curve",
       "headline_zh": "低通胀与温和增长支撑低收益率曲线",
-      "why_en": "IMF 2026: debt/GDP 104.4%, inflation 1.0%, unemployment 5.1%, GDP growth 4.5%. China's 10-year government bond yield was 1.4908% and the 30-year 1.95% on 17 December (iFinD). November CPI was 0.6% YoY, PPI 5.3%, manufacturing PMI 49.4, retail sales 0.5%, surveyed unemployment 5.1% and M1/M2 growth 4.2%/7.1%. Below-target inflation and a 4.5% growth forecast are consistent with a very low long end relative to the US 10-year at 4.90%.",
-      "why_zh": "IMF 2026年预测：债务/GDP 104.4%、通胀1.0%、失业率5.1%、GDP增速4.5%。12月17日中国10年期国债收益率1.4908%、30年期1.95%（iFinD）。11月CPI同比0.6%、PPI同比5.3%、制造业PMI 49.4、社零同比0.5%、城镇调查失业率5.1%、M1/M2同比4.2%/7.1%。低于目标的通胀与4.5%的增长预测，与长端利率显著低于美国10年期4.90%的格局一致。"
+      "why_en": "IMF 2026: debt/GDP 104.4%, inflation 1.0%, unemployment 5.1%, GDP growth 4.5%. China's 10-year government bond yield was 1.5054% and the 30-year 1.9665% on 18 December (iFinD). November CPI was 0.6% YoY, PPI 5.3%, manufacturing PMI 49.4, retail sales 0.5%, surveyed unemployment 5.1% and M1/M2 growth 4.2%/7.1%. Below-target inflation and a 4.5% growth forecast are consistent with a very low long end; the 10-year yield ticked up from 1.4908% a week earlier.",
+      "why_zh": "IMF 2026年预测：债务/GDP 104.4%、通胀1.0%、失业率5.1%、GDP增速4.5%。12月18日中国10年期国债收益率1.5054%、30年期1.9665%（iFinD）。11月CPI同比0.6%、PPI 5.3%、制造业PMI 49.4、社零0.5%、城镇调查失业率5.1%、M1/M2增速4.2%/7.1%。低于目标的通胀与4.5%的增长预测与极低的长端收益率一致；10年期收益率较一周前的1.4908%小幅上行。"
     },
     {
       "code": "EAQ",
       "headline_en": "ECB hikes as HICP eases; growth forecast firmer",
-      "headline_zh": "欧央行加息之际HICP回落；增长预测较稳",
-      "why_en": "IMF 2026: debt/GDP 109.6%, inflation 1.3%, GDP growth 4.2%; the IMF unemployment figure for the euro area was not retrieved and is left unreported. Euro-area HICP YoY was 3.63% (November), down from 4.01% in October but still above the IMF 2026 inflation projection of 1.3%. The ECB hiked 25bp to a 2.75% deposit rate on 17 December, and the 10-year euro-area spot rate was 3.728% (16 December, iFinD), so the policy mix remains restrictive against still-elevated inflation.",
-      "why_zh": "IMF 2026年预测：债务/GDP 109.6%、通胀1.3%、GDP增速4.2%；欧元区IMF失业率未能取得，故不填报。欧元区HICP同比3.63%（11月），低于10月的4.01%，但仍高于IMF对2026年1.3%的通胀预测。欧洲央行12月17日加息25个基点至2.75%的存款利率；12月16日欧元区10年期即期利率3.728%（iFinD），政策组合相对仍偏高的通胀保持紧缩。"
+      "headline_zh": "欧央行加息、HICP回落；增长预测更稳",
+      "why_en": "IMF 2026: debt/GDP 109.6%, inflation 1.3%, GDP growth 4.2%; the IMF unemployment figure for the euro area was not retrieved and is left unreported. Euro-area HICP YoY was 3.63% (November), down from 4.01% in October but still above the IMF 2026 inflation projection of 1.3%. The ECB hiked 25bp to a 2.75% deposit rate on 17 December, and the 10-year euro-area spot rate was 3.7946% (17 December, iFinD).",
+      "why_zh": "IMF 2026年预测：债务/GDP 109.6%、通胀1.3%、GDP增速4.2%；欧元区失业率的IMF数值未取到，暂不列示。欧元区HICP同比3.63%（11月），低于10月的4.01%，但仍高于IMF 2026年1.3%的通胀预测。欧央行12月17日加息25个基点至2.75%存款利率；12月17日欧元区10年期即期利率3.7946%（iFinD）。"
     },
     {
       "code": "JPN",
-      "headline_en": "High debt, low growth, very low unemployment; BoJ hike expected",
-      "headline_zh": "高债务、低增长、失业率极低；市场料日央行加息",
-      "why_en": "IMF 2026: debt/GDP 199.4%, inflation 2.0%, unemployment 2.5%, GDP growth 0.7%. Country-monthly data show Japan unemployment at 2.4% (October) and the 10-year government bond yield at 2.667% (17 December, iFinD), rising to 2.715% on 18 December. The 0.7% growth forecast is the weakest among the four economies, while the 199.4% debt ratio is the highest. Japan's November core CPI rose 2.6% YoY, a one-year high, and markets expect a 25bp BoJ hike to 1.50% on 18 December.",
-      "why_zh": "IMF 2026年预测：债务/GDP 199.4%、通胀2.0%、失业率2.5%、GDP增速0.7%。国别月度数据显示日本失业率2.4%（10月），12月17日10年期国债收益率2.667%（iFinD），12月18日升至2.715%。0.7%的增长预测在四个经济体中最弱，199.4%的债务比最高。日本11月核心CPI同比上涨2.6%，创一年新高，市场预计日本央行12月18日加息25个基点至1.50%。"
+      "headline_en": "BoJ hikes to 1.5%; high debt, low growth, very low unemployment",
+      "headline_zh": "日央行加息至1.5%；高债务、低增长、极低失业率",
+      "why_en": "IMF 2026: debt/GDP 199.4%, inflation 2.0%, unemployment 2.5%, GDP growth 0.7%. Japan's 10-year government bond yield was 2.702% on 18 December (iFinD), rising on the BoJ hike. The 0.7% growth forecast is the weakest among the four economies, while the 199.4% debt ratio is the highest. The BoJ hiked 25bp to 1.5% on 18 December on a 7-2 vote, a 31-year high, and signalled further increases; November core CPI was 2.6% YoY.",
+      "why_zh": "IMF 2026年预测：债务/GDP 199.4%、通胀2.0%、失业率2.5%、GDP增速0.7%。12月18日日本10年期国债收益率2.702%（iFinD），受日央行加息推动上行。0.7%的增长预测为四大经济体中最弱，199.4%的债务比率则最高。日央行12月18日以7:2投票加息25个基点至1.5%，为31年来最高水平，并释放继续加息信号；11月核心CPI同比2.6%。"
     }
   ]
 }
