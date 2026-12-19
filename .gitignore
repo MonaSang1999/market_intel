@@ -1,0 +1,14 @@
+# WorkBuddy 内部文件（不推送到 GitHub）
+.wbapp_*.genie
+.workbuddy/
+*.genie
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 系统与编辑器
+.DS_Store
+*.swp
+# 部署脚本（含本地配置，不推送）
+deploy_to_github.sh

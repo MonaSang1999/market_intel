@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mona's Global Market Intelligence System</title>
+<link rel="stylesheet" href="assets/style.css?v=20261215a">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<body class="lang-en">
+<div class="app">
+<aside>
+  <div class="brand"><div class="logo">M</div><div>
+    <b class="lang-en">MONA'S GLOBAL MARKET</b><b class="lang-zh">MONA 全球市场</b>
+    <small class="lang-en">INTELLIGENCE PLATFORM</small><small class="lang-zh">情报平台</small>
+  </div></div>
+
+  <div class="nav-label"><span class="lang-en">Command center</span><span class="lang-zh">指挥中心</span></div>
+  <nav>
+    <button class="active" data-target="hero" type="button"><span class="ico">◈</span><span class="lang-en">Global Overview</span><span class="lang-zh">全球总览</span></button>
+    <a class="nav-link" href="https://445ac4f850a44cb38c906a5fa79630cf.bj6.agentos-app.net/" target="_blank" rel="noopener noreferrer"><span class="ico">↗</span><span class="lang-en">Market Brief</span><span class="lang-zh">市场简报</span></a>
+    <a class="nav-link" data-site-link href="board.html"><span class="ico">▣</span><span class="lang-en">Market Board</span><span class="lang-zh">行情看板</span></a>
+  </nav>
+
+  <div class="nav-label"><span class="lang-en">Macro &amp; regions</span><span class="lang-zh">宏观与地区</span></div>
+  <nav>
+    <button data-target="regions" type="button"><span class="ico">⌁</span><span class="lang-en">Global Macro</span><span class="lang-zh">全球宏观</span></button>
+    <button data-target="region-USA" type="button"><span class="ico">▤</span><span class="lang-en">United States</span><span class="lang-zh">美国</span></button>
+    <button data-target="region-CHN" type="button"><span class="ico">▤</span><span class="lang-en">China</span><span class="lang-zh">中国</span></button>
+    <button data-target="region-EMU" type="button"><span class="ico">▤</span><span class="lang-en">Europe</span><span class="lang-zh">欧洲</span></button>
+    <button data-target="region-JPN" type="button"><span class="ico">▤</span><span class="lang-en">Japan &amp; EM</span><span class="lang-zh">日本与新兴市场</span></button>
+  </nav>
+
+  <div class="nav-label"><span class="lang-en">Asset-class monitors</span><span class="lang-zh">资产类别监测</span></div>
+  <nav>
+    <button data-tab="rates" data-target="dashboard" type="button"><span class="ico">▥</span><span class="lang-en">Fixed Income</span><span class="lang-zh">固定收益</span></button>
+    <button data-tab="equities" data-target="dashboard" type="button"><span class="ico">▦</span><span class="lang-en">Equities</span><span class="lang-zh">股票</span></button>
+    <button data-tab="fx" data-target="dashboard" type="button"><span class="ico">⇄</span><span class="lang-en">Foreign Exchange</span><span class="lang-zh">外汇</span></button>
+    <button data-tab="commodities" data-target="dashboard" type="button"><span class="ico">◆</span><span class="lang-en">Commodities</span><span class="lang-zh">商品</span></button>
+    <button data-tab="rates" data-target="dashboard" type="button"><span class="ico">▱</span><span class="lang-en">Credit Markets</span><span class="lang-zh">信用市场</span></button>
+    <button data-tab="etf" data-target="dashboard" type="button"><span class="ico">◉</span><span class="lang-en">Liquidity &amp; Flows</span><span class="lang-zh">流动性与资金流</span></button>
+  </nav>
+
+  <div class="nav-label"><span class="lang-en">My Research</span><span class="lang-zh">我的研究</span></div>
+  <nav>
+    <a class="nav-link" data-site-link href="research.html?cat=concept"><span class="ico">▤</span><span class="lang-en">Concept Library</span><span class="lang-zh">概念库</span></a>
+    <a class="nav-link" data-site-link href="research.html?cat=cross_asset"><span class="ico">◫</span><span class="lang-en">Cross-asset Research</span><span class="lang-zh">跨资产研究</span></a>
+    <a class="nav-link" data-site-link href="research.html?cat=industry"><span class="ico">⌕</span><span class="lang-en">Industry Research</span><span class="lang-zh">行业研究</span></a>
+    <a class="nav-link" data-site-link href="research.html?cat=macro"><span class="ico">◉</span><span class="lang-en">Macro Research</span><span class="lang-zh">宏观研究</span></a>
+  </nav>
+
+  <div class="nav-label"><span class="lang-en">Cross-asset &amp; intelligence</span><span class="lang-zh">跨资产与情报</span></div>
+  <nav>
+    <button data-target="fw04" type="button"><span class="ico">◫</span><span class="lang-en">Cross-Asset Analytics</span><span class="lang-zh">跨资产分析</span></button>
+    <button data-target="brief" type="button"><span class="ico">▧</span><span class="lang-en">News &amp; Events</span><span class="lang-zh">新闻与事件</span></button>
+    <button data-target="fw02" type="button"><span class="ico">⌕</span><span class="lang-en">Research Library</span><span class="lang-zh">研究资料库</span></button>
+    <button data-target="fw07" type="button"><span class="ico">◎</span><span class="lang-en">Strategy &amp; Scenarios</span><span class="lang-zh">策略与情景</span></button>
+    <button data-target="sourceLinks" type="button"><span class="ico">◌</span><span class="lang-en">Data Sources &amp; Health</span><span class="lang-zh">数据源与状态</span></button>
+  </nav>
+  <div class="side-bottom"><span class="lang-en">LIGHT RESEARCH TERMINAL<br>LIVE PUBLIC DATA · NOT INVESTMENT ADVICE</span><span class="lang-zh">轻量研究终端<br>公开实时数据 · 不构成投资建议</span></div>
+</aside>
+<div class="main-col">
+
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand">MARKET INTELLIGENCE <small>Global Research Dashboard</small></div>
+    <div class="topbar-spacer"></div>
+    <div class="stamp" id="stamp">—</div>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button id="btnEn" class="active" type="button">EN</button>
+      <button id="btnZh" type="button">中文</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ===== Command center : Global Overview ===== -->
+<header class="hero" id="hero">
+  <div class="lang-en">
+    <div class="eyebrow">Personal institutional research framework · Live data edition</div>
+    <h1>Mona's Global Market<br>Intelligence System</h1>
+    <p>A repeatable process for collecting global information, identifying what matters, connecting macro developments across asset classes, and translating research into portfolio implications — now connected to live public market data.</p>
+    <span class="tag">Monitor → Interpret → Connect → Decide → Review</span>
+  </div>
+  <div class="lang-zh">
+    <div class="eyebrow">个人机构级研究框架 · 实时数据版</div>
+    <h1>Mona 的全球市场<br>情报系统</h1>
+    <p>一套可复用的流程：收集全球信息、识别真正重要的变化、跨资产串联宏观逻辑，并把研究转化为组合含义——现已接入公开实时市场数据。</p>
+    <span class="tag">监测 → 解读 → 关联 → 决策 → 复盘</span>
+  </div>
+</header>
+
+<!-- ===== Macro & regions : each economy owns its own macro panel ===== -->
+<h2 id="regions"><span class="sec-no">LIVE 01</span>
+  <span class="lang-en">Regional Monitor</span>
+  <span class="lang-zh">区域监测</span>
+</h2>
+<p class="intro lang-en">Each economy separately, with its own debt, inflation, labour, activity and rates data plus a market snapshot. US indicators sit inside the United States card; China indicators inside the China card.</p>
+<p class="intro lang-zh">每个经济体单独展示债务、通胀、就业、活动与利率数据，并附市场快照。美国指标放在美国板块，中国指标放在中国板块，不再混排。</p>
+<div id="regionCards" class="country-grid"></div>
+
+<!-- ===== Asset-class monitors : six separate dashboards ===== -->
+<h2 id="dashboard"><span class="sec-no">LIVE 02</span>
+  <span class="lang-en">Asset-class monitors</span>
+  <span class="lang-zh">资产类别监测</span>
+</h2>
+<p class="intro lang-en">Six separate live monitors. Sparklines show the last 30 observations where a public history is available.</p>
+<p class="intro lang-zh">六个独立的实时监测板块。有公开历史序列的品种显示最近 30 个观测走势。</p>
+
+<div class="tabs">
+  <button class="tab active" data-tab="equities" type="button"><span class="lang-en">Equity indices</span><span class="lang-zh">股票指数</span></button>
+  <button class="tab" data-tab="rates" type="button"><span class="lang-en">Rates &amp; credit</span><span class="lang-zh">利率与信用</span></button>
+  <button class="tab" data-tab="fx" type="button"><span class="lang-en">Foreign exchange</span><span class="lang-zh">外汇</span></button>
+  <button class="tab" data-tab="commodities" type="button"><span class="lang-en">Commodities</span><span class="lang-zh">商品</span></button>
+  <button class="tab" data-tab="etf" type="button"><span class="lang-en">Fund / ETF</span><span class="lang-zh">基金 / ETF</span></button>
+  <button class="tab" data-tab="alt" type="button"><span class="lang-en">Alternative assets</span><span class="lang-zh">另类资产</span></button>
+</div>
+
+<div id="panel-equities">
+  <div class="market-grid" id="equityGrid"></div>
+</div>
+<div id="panel-rates" hidden>
+  <div class="data-table" id="ratesGrid"></div>
+  <div id="ratesNote"></div>
+</div>
+<div id="panel-fx" hidden>
+  <div id="fxGrid" class="fx-detail"></div>
+</div>
+<div id="panel-commodities" hidden>
+  <div class="data-table" id="assetGrid"></div>
+  <div id="assetWhy" style="margin-top:12px"></div>
+</div>
+<div id="panel-etf" hidden>
+  <div id="etfGrid"></div>
+</div>
+<div id="panel-alt" hidden>
+  <div class="market-grid" id="altGrid"></div>
+</div>
+
+<!-- ===== Asset-class research now lives on its own page: research.html ===== -->
+
+<!-- ===== Framework reference : Core analytical framework (03) ===== -->
+<h2 id="fw03"><span class="sec-no">03</span>
+  <span class="lang-en">Core analytical framework</span>
+  <span class="lang-zh">核心分析框架</span>
+</h2>
+<p class="intro lang-en">Use the same set of lenses for every major region. This creates consistency and makes comparisons possible.</p>
+<p class="intro lang-zh">对每个主要地区使用同一套视角，保证一致性并让横向比较成为可能。</p>
+<div class="grid">
+  <section class="card span6"><span class="num">01</span><h3 class="lang-en">Growth &amp; economic cycle</h3><h3 class="lang-zh">增长与经济周期</h3><p class="small lang-en">GDP, PMI, industrial production, retail sales, employment, credit growth and housing.</p><p class="small lang-zh">GDP、PMI、工业生产、零售销售、就业、信贷增长与房地产。</p><p class="question lang-en">Question: Is growth accelerating, slowing, contracting or recovering?</p><p class="question lang-zh">问题：增长在加速、放缓、收缩还是复苏？</p></section>
+  <section class="card span6"><span class="num">02</span><h3 class="lang-en">Inflation &amp; wages</h3><h3 class="lang-zh">通胀与工资</h3><p class="small lang-en">Headline/core CPI and PCE, services, shelter, wages, unit labor costs, breakevens and commodity inputs.</p><p class="small lang-zh">整体/核心 CPI 与 PCE、服务、住房、工资、单位劳动力成本、盈亏平衡通胀与商品投入。</p><p class="question lang-en">Question: Is inflation broadening, cooling or becoming persistent?</p><p class="question lang-zh">问题：通胀在扩散、降温还是变得顽固？</p></section>
+  <section class="card span6"><span class="num">03</span><h3 class="lang-en">Monetary &amp; fiscal policy</h3><h3 class="lang-zh">货币与财政政策</h3><p class="small lang-en">Policy rates, central-bank balance sheets, liquidity, fiscal impulse, deficits, issuance and regulation.</p><p class="small lang-zh">政策利率、央行资产负债表、流动性、财政脉冲、赤字、发行与监管。</p><p class="question lang-en">Question: How are policy conditions changing, and why?</p><p class="question lang-zh">问题：政策条件如何变化，原因是什么？</p></section>
+  <section class="card span6"><span class="num">04</span><h3 class="lang-en">Financial conditions &amp; liquidity</h3><h3 class="lang-zh">金融条件与流动性</h3><p class="small lang-en">Real yields, yield curves, credit spreads, funding stress, dollar liquidity, volatility and lending standards.</p><p class="small lang-zh">实际利率、收益率曲线、信用利差、融资压力、美元流动性、波动率与信贷标准。</p><p class="question lang-en">Question: Is capital becoming easier or harder to access?</p><p class="question lang-zh">问题：资金变得更容易还是更难获得？</p></section>
+  <section class="card span6"><span class="num">05</span><h3 class="lang-en">Geopolitics &amp; structural forces</h3><h3 class="lang-zh">地缘政治与结构性力量</h3><p class="small lang-en">Trade policy, sanctions, conflict, demographics, energy transition, AI investment and supply-chain resilience.</p><p class="small lang-zh">贸易政策、制裁、冲突、人口结构、能源转型、AI 投资与供应链韧性。</p><p class="question lang-en">Question: Which structural change could alter the macro regime?</p><p class="question lang-zh">问题：哪个结构性变化可能改变宏观范式？</p></section>
+  <section class="card span6"><span class="num">06</span><h3 class="lang-en">Valuation, positioning &amp; flows</h3><h3 class="lang-zh">估值、持仓与资金流</h3><p class="small lang-en">Equity multiples, earnings revisions, term premium, risk premia, ETF flows, leverage and investor positioning.</p><p class="small lang-zh">股票估值倍数、盈利修正、期限溢价、风险溢价、ETF 资金流、杠杆与投资者持仓。</p><p class="question lang-en">Question: What is already priced in, and where could crowded positioning amplify moves?</p><p class="question lang-zh">问题：市场已经定价了什么？哪些拥挤持仓可能放大波动？</p></section>
+</div>
+
+<!-- ===== Cross-asset & intelligence : Cross-Asset Analytics ===== -->
+<h2 id="fw04"><span class="sec-no">04</span>
+  <span class="lang-en">Cross-asset transmission map</span>
+  <span class="lang-zh">跨资产传导图谱</span>
+</h2>
+<p class="intro lang-en">Never stop at "the data surprised." Follow the chain from catalyst to market pricing and portfolio consequence.</p>
+<p class="intro lang-zh">不要止步于"数据超预期"。沿着"触发因素 → 市场定价 → 组合后果"的链条继续走。</p>
+<div class="table-wrap card"><table>
+<thead><tr>
+  <th class="lang-en">Starting shock</th><th class="lang-en">Transmission channels</th><th class="lang-en">Assets to check</th><th class="lang-en">Diagnostic question</th>
+  <th class="lang-zh">初始冲击</th><th class="lang-zh">传导渠道</th><th class="lang-zh">需观察资产</th><th class="lang-zh">诊断问题</th>
+</tr></thead>
+<tbody>
+<tr><td class="lang-en">Inflation surprise</td><td class="lang-en">Expected policy path, real yields, term premium, margins</td><td class="lang-en">Rates, USD, equities, gold, credit</td><td class="lang-en">Temporary or persistent?</td>
+    <td class="lang-zh">通胀超预期</td><td class="lang-zh">政策路径预期、实际利率、期限溢价、利润率</td><td class="lang-zh">利率、美元、股票、黄金、信用</td><td class="lang-zh">是暂时还是持续？</td></tr>
+<tr><td class="lang-en">Growth slowdown</td><td class="lang-en">Earnings expectations, default risk, policy easing, safe-haven demand</td><td class="lang-en">Equities, government bonds, credit, FX, commodities</td><td class="lang-en">Soft landing, hard landing or recession?</td>
+    <td class="lang-zh">增长放缓</td><td class="lang-zh">盈利预期、违约风险、政策宽松、避险需求</td><td class="lang-zh">股票、国债、信用、外汇、商品</td><td class="lang-zh">软着陆、硬着陆还是衰退？</td></tr>
+<tr><td class="lang-en">Oil supply shock</td><td class="lang-en">Headline inflation, terms of trade, consumer income, input costs</td><td class="lang-en">Oil, breakevens, rates, energy equities, FX</td><td class="lang-en">Winners and losers by country and sector?</td>
+    <td class="lang-zh">原油供给冲击</td><td class="lang-zh">整体通胀、贸易条件、居民收入、投入成本</td><td class="lang-zh">原油、盈亏平衡通胀、利率、能源股、外汇</td><td class="lang-zh">哪些国家和行业受益/受损？</td></tr>
+<tr><td class="lang-en">Fiscal expansion / debt supply</td><td class="lang-en">Bond issuance, term premium, real rates, currency confidence</td><td class="lang-en">Government bonds, curve, USD, equities, gold</td><td class="lang-en">Growth, inflation or supply risk?</td>
+    <td class="lang-zh">财政扩张 / 债务供给</td><td class="lang-zh">债券发行、期限溢价、实际利率、货币信心</td><td class="lang-zh">国债、曲线、美元、股票、黄金</td><td class="lang-zh">是增长、通胀还是供给风险？</td></tr>
+<tr><td class="lang-en">China policy shift</td><td class="lang-en">Credit impulse, domestic demand, imports, commodities, regional trade</td><td class="lang-en">CNY, copper, iron ore, Asian equities, AUD</td><td class="lang-en">Is policy translating into actual activity?</td>
+    <td class="lang-zh">中国政策转向</td><td class="lang-zh">信贷脉冲、内需、进口、商品、区域贸易</td><td class="lang-zh">人民币、铜、铁矿石、亚洲股市、澳元</td><td class="lang-zh">政策是否转化为实际活动？</td></tr>
+<tr><td class="lang-en">Liquidity or leverage shock</td><td class="lang-en">Funding costs, margin calls, forced selling, volatility feedback</td><td class="lang-en">Rates, credit, equities, volatility, FX</td><td class="lang-en">Could market structure amplify the shock?</td>
+    <td class="lang-zh">流动性或杠杆冲击</td><td class="lang-zh">融资成本、追加保证金、强制平仓、波动率反馈</td><td class="lang-zh">利率、信用、股票、波动率、外汇</td><td class="lang-zh">市场结构是否会放大冲击？</td></tr>
+</tbody></table></div>
+
+<h3 class="tm-section-title"><span class="lang-en">Detailed transmission chains</span><span class="lang-zh">传导链详解</span></h3>
+<p class="intro lang-en">Six worked chains. Follow each from the starting variable through the transmission nodes to the terminal asset; each arrow is marked as same-direction, opposite or conditional. Expand a chain to see the conditions under which it holds, and the counter-evidence that would overturn it.</p>
+<p class="intro lang-zh">六条完整传导链。沿着起点变量、中间传导节点到终点资产逐条跟踪，每个箭头标注同向、反向或视条件而定。展开后可查看该判断成立的条件，以及可能推翻它的反向证据。</p>
+<div id="transmissionRoot"></div>
+
+<div class="callout"><b class="lang-en">Important:</b><b class="lang-zh">注意：</b><span class="lang-en"> These are hypotheses to test, not mechanical rules. The same shock can produce different market reactions depending on starting valuations, positioning, policy credibility and the macro regime.</span><span class="lang-zh"> 这些是待验证的假设，不是机械规则。同样的冲击可能因起始估值、持仓、政策可信度和宏观范式不同而引发不同的市场反应。</span></div>
+
+<!-- ===== Cross-asset & intelligence : News & Events ===== -->
+<h2 id="brief"><span class="sec-no">LIVE 03</span>
+  <span class="lang-en">Global Market Brief</span>
+  <span class="lang-zh">每日全球市场简报</span>
+</h2>
+<p class="intro lang-en">Seven developments that mattered overnight — equities, rates, Asia, risk, FX & commodities, policy and technology — each with a short "why it matters". Generated daily from public data and iFinD news.</p>
+<p class="intro lang-zh">隔夜最值得关注的七件事——股票、利率、亚洲、风险、外汇与商品、政策、科技——每件附一句"为什么重要"。每日基于公开数据与 iFinD 资讯生成。</p>
+<div id="briefContent"><div class="card muted small">Loading brief…</div></div>
+
+<!-- ===== Cross-asset & intelligence : Research Library ===== -->
+<h2 id="fw02"><span class="sec-no">02</span>
+  <span class="lang-en">Global information network</span>
+  <span class="lang-zh">全球信息网络</span>
+</h2>
+<p class="intro lang-en">Use a source hierarchy. Primary sources establish facts; market data shows how investors are pricing them; research and news help explain context.</p>
+<p class="intro lang-zh">建立信息层级：一手来源确立事实，市场数据显示投资者的定价，研究与新闻帮助解释背景。</p>
+<div class="grid">
+  <section class="card span4"><span class="num">A · Official macro data</span><h3 class="lang-en">Economic reality</h3><h3 class="lang-zh">经济基本面</h3><p class="small muted lang-en">Track the real economy and revisions to the data.</p><p class="small muted lang-zh">跟踪实体经济以及数据的后续修正。</p><ul class="source-list small"><li class="lang-en"><b>United States:</b> BLS, BEA, Census Bureau, FRED</li><li class="lang-zh"><b>美国：</b>BLS、BEA、人口普查局、FRED</li><li class="lang-en"><b>China:</b> NBS, PBOC, SAFE, Customs</li><li class="lang-zh"><b>中国：</b>国家统计局、央行、外汇局、海关</li><li class="lang-en"><b>Europe:</b> Eurostat, ECB</li><li class="lang-zh"><b>欧洲：</b>Eurostat、欧洲央行</li><li class="lang-en"><b>Japan:</b> Statistics Bureau, BOJ</li><li class="lang-zh"><b>日本：</b>统计局、日本央行</li><li class="lang-en"><b>Global:</b> IMF, World Bank, OECD, WTO</li><li class="lang-zh"><b>全球：</b>IMF、世界银行、OECD、WTO</li></ul></section>
+  <section class="card span4"><span class="num">B · Central banks &amp; policy</span><h3 class="lang-en">Policy reaction function</h3><h3 class="lang-zh">政策反应函数</h3><p class="small muted lang-en">Understand what policymakers are trying to achieve and what could change their stance.</p><p class="small muted lang-zh">理解政策制定者的目标，以及什么会改变其立场。</p><ul class="source-list small"><li>Fed, ECB, BOJ, BOE, PBOC</li><li class="lang-en">FOMC statements, minutes and projections</li><li class="lang-zh">FOMC 声明、纪要与经济预测</li><li class="lang-en">Speeches and press conferences</li><li class="lang-zh">官员演讲与新闻发布会</li><li class="lang-en">Government budgets, debt issuance and fiscal announcements</li><li class="lang-zh">政府预算、债务发行与财政公告</li></ul></section>
+  <section class="card span4"><span class="num">C · Market data</span><h3 class="lang-en">What markets are pricing</h3><h3 class="lang-zh">市场在定价什么</h3><p class="small muted lang-en">Observe prices, curves, spreads, volatility and flows.</p><p class="small muted lang-zh">观察价格、曲线、利差、波动率与资金流。</p><ul class="source-list small"><li class="lang-en"><b>Rates:</b> Treasury yields, OIS, swaps, curve</li><li class="lang-zh"><b>利率：</b>美债收益率、OIS、互换、曲线</li><li class="lang-en"><b>FX:</b> DXY, major pairs, forwards</li><li class="lang-zh"><b>外汇：</b>美元指数、主要货币对、远期</li><li class="lang-en"><b>Equities:</b> indices, sectors, breadth, valuations</li><li class="lang-zh"><b>股票：</b>指数、板块、宽度、估值</li><li class="lang-en"><b>Credit:</b> IG/HY spreads, CDS</li><li class="lang-zh"><b>信用：</b>投资级/高收益利差、CDS</li><li class="lang-en"><b>Commodities:</b> oil, gas, gold, copper</li><li class="lang-zh"><b>商品：</b>原油、天然气、黄金、铜</li></ul></section>
+  <section class="card span4"><span class="num">D · News &amp; event intelligence</span><h3 class="lang-en">What just happened?</h3><h3 class="lang-zh">刚刚发生了什么？</h3><p class="small muted lang-en">Use news to detect events quickly, then verify material facts.</p><p class="small muted lang-zh">用新闻快速发现事件，再核实关键事实。</p><ul class="source-list small"><li>Reuters, Bloomberg, Financial Times</li><li class="lang-en">Central bank and government announcements</li><li class="lang-zh">央行与政府公告</li><li class="lang-en">Geopolitical and trade developments</li><li class="lang-zh">地缘政治与贸易进展</li><li class="lang-en">Company earnings and material disclosures</li><li class="lang-zh">公司财报与重大披露</li></ul></section>
+  <section class="card span4"><span class="num">E · Institutional research</span><h3 class="lang-en">How professionals interpret it</h3><h3 class="lang-zh">专业人士如何解读</h3><p class="small muted lang-en">Compare assumptions and identify consensus versus disagreement.</p><p class="small muted lang-zh">比较假设，识别共识与分歧。</p><ul class="source-list small"><li>BlackRock Investment Institute</li><li>J.P. Morgan, Goldman Sachs, Morgan Stanley</li><li>PIMCO, Vanguard, major asset managers</li><li>IMF, BIS and independent research</li></ul></section>
+  <section class="card span4"><span class="num">F · Specialist intelligence</span><h3 class="lang-en">What generalists may miss</h3><h3 class="lang-zh">通才容易忽略的东西</h3><p class="small muted lang-en">Bring in domain expertise when a theme becomes material.</p><p class="small muted lang-zh">当某个主题变得重要时引入领域专长。</p><ul class="source-list small"><li class="lang-en"><b>Energy:</b> IEA, EIA, OPEC</li><li class="lang-zh"><b>能源：</b>IEA、EIA、OPEC</li><li class="lang-en"><b>Semiconductors:</b> company filings, industry data</li><li class="lang-zh"><b>半导体：</b>公司文件、行业数据</li><li class="lang-en"><b>Shipping and trade:</b> port, freight and customs data</li><li class="lang-zh"><b>航运与贸易：</b>港口、运价与海关数据</li><li class="lang-en"><b>Technology:</b> capex, supply chain and earnings calls</li><li class="lang-zh"><b>科技：</b>资本开支、供应链与业绩电话会</li></ul></section>
+</div>
+<div class="callout"><b class="lang-en">Source discipline:</b><b class="lang-zh">来源纪律：</b><span class="lang-en"> Record the source, publication date, data period, actual value, consensus (if available), prior value and revision. Separate confirmed facts from interpretation and speculation.</span><span class="lang-zh"> 记录来源、发布日期、数据区间、实际值、一致预期（如有）、前值与修正。把已确认事实与解读、猜测分开。</span></div>
+
+<!-- ===== Cross-asset & intelligence : Data Sources & Health ===== -->
+<h2 id="sourceLinks"><span class="sec-no">DATA</span>
+  <span class="lang-en">Data sources &amp; health</span>
+  <span class="lang-zh">数据源与状态</span>
+</h2>
+<div class="card"><div class="src-links" id="sourceLinksGrid"></div><p class="small muted" id="sourceHealth"></p></div>
+
+<!-- ===== Framework reference (remaining sections, original numbering) ===== -->
+<h2 id="fw01"><span class="sec-no">01</span>
+  <span class="lang-en">System architecture</span>
+  <span class="lang-zh">系统架构</span>
+</h2>
+<p class="intro lang-en">Build the system as an intelligence pipeline, not a giant news folder. Every input should eventually support a question, a view, or a decision.</p>
+<p class="intro lang-zh">把系统搭成一条情报流水线，而不是一个巨大的新闻文件夹。每一条输入最终都应服务于一个问题、一个观点或一个决策。</p>
+<div class="flow">
+  <div class="step"><span class="num">01 · Inputs</span><strong class="lang-en">Global information network</strong><strong class="lang-zh">全球信息网络</strong><p class="lang-en">Official data, central banks, market prices, news, institutional research, expert views.</p><p class="lang-zh">官方数据、央行、市场价格、新闻、机构研究与专家观点。</p></div>
+  <div class="step"><span class="num">02 · Filter</span><strong class="lang-en">Signal detection</strong><strong class="lang-zh">信号识别</strong><p class="lang-en">What changed? Was it expected? Is it important, persistent, and market-relevant?</p><p class="lang-zh">什么变了？是否在预期内？是否重要、持续且与市场相关？</p></div>
+  <div class="step"><span class="num">03 · Analyze</span><strong class="lang-en">Macro framework</strong><strong class="lang-zh">宏观框架</strong><p class="lang-en">Growth, inflation, policy, liquidity, geopolitics, positioning and valuation.</p><p class="lang-zh">增长、通胀、政策、流动性、地缘政治、持仓与估值。</p></div>
+  <div class="step"><span class="num">04 · Connect</span><strong class="lang-en">Cross-asset transmission</strong><strong class="lang-zh">跨资产传导</strong><p class="lang-en">Trace implications for rates, FX, equities, credit, commodities and portfolios.</p><p class="lang-zh">追踪对利率、外汇、股票、信用、商品和组合的影响。</p></div>
+  <div class="step"><span class="num">05 · Output</span><strong class="lang-en">Investment intelligence</strong><strong class="lang-zh">投资情报</strong><p class="lang-en">Scenarios, convictions, risks, portfolio implications and forecast review.</p><p class="lang-zh">情景、信念度、风险、组合含义与预测复盘。</p></div>
+</div>
+
+<h2 id="fw05"><span class="sec-no">05</span>
+  <span class="lang-en">Regional monitoring playbook</span>
+  <span class="lang-zh">区域监测手册</span>
+</h2>
+<div class="table-wrap card"><table>
+<thead><tr><th class="lang-en">Region</th><th class="lang-en">Monitor</th><th class="lang-en">Core questions</th><th class="lang-zh">地区</th><th class="lang-zh">监测重点</th><th class="lang-zh">核心问题</th></tr></thead>
+<tbody>
+<tr><td class="lang-en"><b>United States</b></td><td class="lang-en">Growth, labor, inflation, Fed, Treasury supply, earnings, credit</td><td class="lang-en">Is US exceptionalism strengthening or weakening? What drives real yields?</td>
+    <td class="lang-zh"><b>美国</b></td><td class="lang-zh">增长、就业、通胀、美联储、国债供给、盈利、信用</td><td class="lang-zh">美国例外论在增强还是减弱？实际利率由什么驱动？</td></tr>
+<tr><td class="lang-en"><b>China</b></td><td class="lang-en">Property, consumption, industrial activity, credit, fiscal support, PBOC, CNY</td><td class="lang-en">Is domestic demand recovering? Are policy measures reaching the real economy?</td>
+    <td class="lang-zh"><b>中国</b></td><td class="lang-zh">房地产、消费、工业活动、信贷、财政支持、央行、人民币</td><td class="lang-zh">内需是否在复苏？政策是否传导到实体经济？</td></tr>
+<tr><td class="lang-en"><b>Euro area</b></td><td class="lang-en">PMI, inflation, wages, ECB, fiscal policy, energy and bank lending</td><td class="lang-en">Is growth stabilizing? How constrained is the ECB?</td>
+    <td class="lang-zh"><b>欧元区</b></td><td class="lang-zh">PMI、通胀、工资、欧洲央行、财政政策、能源与银行信贷</td><td class="lang-zh">增长是否企稳？欧洲央行受到多大约束？</td></tr>
+<tr><td class="lang-en"><b>Japan</b></td><td class="lang-en">Wages, inflation, BOJ, JGB yields, yen, corporate governance</td><td class="lang-en">Is Japan moving toward durable inflation and policy normalization?</td>
+    <td class="lang-zh"><b>日本</b></td><td class="lang-zh">工资、通胀、日本央行、日债收益率、日元、公司治理</td><td class="lang-zh">日本是否走向可持续通胀与政策正常化？</td></tr>
+<tr><td class="lang-en"><b>Emerging markets</b></td><td class="lang-en">USD, reserves, external debt, local rates, capital flows, commodities</td><td class="lang-en">Which countries are resilient to a stronger dollar or tighter liquidity?</td>
+    <td class="lang-zh"><b>新兴市场</b></td><td class="lang-zh">美元、外汇储备、外债、本币利率、资本流动、商品</td><td class="lang-zh">哪些国家能抵御强美元或流动性收紧？</td></tr>
+</tbody></table></div>
+
+<h2 id="fw06"><span class="sec-no">06</span>
+  <span class="lang-en">Research workflow &amp; cadence</span>
+  <span class="lang-zh">研究流程与节奏</span>
+</h2>
+<p class="intro lang-en">A sustainable routine is better than trying to follow every market every minute.</p>
+<p class="intro lang-zh">可持续的节奏，胜过每分钟盯住所有市场。</p>
+<div class="weekly">
+  <div class="day"><b class="lang-en">Daily · 20–30 min</b><b class="lang-zh">每日 · 20–30 分钟</b><span class="small lang-en">Overnight moves, key headlines, economic calendar, unusual price action and a short "why it matters" note.</span><span class="small lang-zh">隔夜走势、关键新闻、经济日历、异常价格行为，以及一段简短的"为什么重要"。</span></div>
+  <div class="day"><b class="lang-en">Weekly · 1–2 hours</b><b class="lang-zh">每周 · 1–2 小时</b><span class="small lang-en">Review macro regime, rates, USD, equity leadership, credit, commodities, flows and changes in consensus.</span><span class="small lang-zh">复盘宏观范式、利率、美元、领涨板块、信用、商品、资金流与共识变化。</span></div>
+  <div class="day"><b class="lang-en">Monthly · Half day</b><b class="lang-zh">每月 · 半天</b><span class="small lang-en">Deep dive into one macro theme; update regional scorecards, scenarios and cross-asset views.</span><span class="small lang-zh">深入研究一个宏观主题；更新区域评分、情景与跨资产观点。</span></div>
+  <div class="day"><b class="lang-en">Quarterly · 1 day</b><b class="lang-zh">每季度 · 1 天</b><span class="small lang-en">Write a global outlook, review forecasts, assess portfolio implications and document lessons.</span><span class="small lang-zh">撰写全球展望、复盘预测、评估组合含义并记录经验教训。</span></div>
+</div>
+
+<!-- ===== Framework reference : Research note template (07) ===== -->
+<h2 id="fw07"><span class="sec-no">07</span>
+  <span class="lang-en">Standard research note template</span>
+  <span class="lang-zh">标准研究备忘模板</span>
+</h2>
+<div class="card">
+  <p><span class="pill lang-en">Use for every material event or theme</span><span class="pill lang-zh">适用于每一次重大事件或主题</span></p>
+  <ol class="ol">
+    <li class="lang-en"><b>Event / observation:</b> What happened? Include source, date and data period.</li><li class="lang-zh"><b>事件 / 观察：</b>发生了什么？注明来源、日期与数据区间。</li>
+    <li class="lang-en"><b>Surprise:</b> What was expected? How does the actual result compare?</li><li class="lang-zh"><b>意外程度：</b>预期是什么？实际结果对比如何？</li>
+    <li class="lang-en"><b>Drivers:</b> What explains the change? Separate evidence from interpretation.</li><li class="lang-zh"><b>驱动因素：</b>什么解释了变化？把证据与解读分开。</li>
+    <li class="lang-en"><b>Macro implications:</b> Growth, inflation, policy and liquidity.</li><li class="lang-zh"><b>宏观含义：</b>对增长、通胀、政策与流动性的影响。</li>
+    <li class="lang-en"><b>Cross-asset implications:</b> Rates, FX, equities, credit and commodities.</li><li class="lang-zh"><b>跨资产含义：</b>利率、外汇、股票、信用与商品。</li>
+    <li class="lang-en"><b>Market reaction:</b> What moved, by how much, and what was already priced in?</li><li class="lang-zh"><b>市场反应：</b>什么在动、幅度多大、多少已被定价？</li>
+    <li class="lang-en"><b>Scenarios:</b> Base, upside / alternative and downside case, plus signposts.</li><li class="lang-zh"><b>情景：</b>基准、上行 / 替代、下行情景，以及路标。</li>
+    <li class="lang-en"><b>Investment implication:</b> Positioning, risk and time horizon.</li><li class="lang-zh"><b>投资含义：</b>持仓、风险与时间维度。</li>
+    <li class="lang-en"><b>Invalidation conditions:</b> What evidence would prove the thesis wrong?</li><li class="lang-zh"><b>证伪条件：</b>什么证据会证明该论点错误？</li>
+    <li class="lang-en"><b>Review date:</b> When will the view be reassessed?</li><li class="lang-zh"><b>复盘日期：</b>何时重新评估该观点？</li>
+  </ol>
+</div>
+
+<h2 id="fw08"><span class="sec-no">08</span>
+  <span class="lang-en">Deliverables: turn information into intelligence</span>
+  <span class="lang-zh">交付物：把信息变成情报</span>
+</h2>
+<div class="grid">
+  <section class="card span4"><span class="num">Daily</span><h3 class="lang-en">Global Market Brief</h3><h3 class="lang-zh">全球市场简报</h3><p class="small muted lang-en">5 key developments, overnight market moves, today's calendar, and why each item matters.</p><p class="small muted lang-zh">5 个关键事件、隔夜市场走势、当日日历，以及每件事项为何重要。</p></section>
+  <section class="card span4"><span class="num">Weekly</span><h3 class="lang-en">Cross-Asset Dashboard</h3><h3 class="lang-zh">跨资产看板</h3><p class="small muted lang-en">Rates, curve, real yields, USD, equity breadth, credit spreads, commodities, flows and regime changes.</p><p class="small muted lang-zh">利率、曲线、实际利率、美元、股票宽度、信用利差、商品、资金流与范式变化。</p></section>
+  <section class="card span4"><span class="num">Monthly</span><h3 class="lang-en">Macro &amp; Strategy Note</h3><h3 class="lang-zh">宏观与策略报告</h3><p class="small muted lang-en">Regional outlook, key themes, scenarios, asset-class views, risks and portfolio implications.</p><p class="small muted lang-zh">区域展望、关键主题、情景、资产类别观点、风险与组合含义。</p></section>
+</div>
+
+<h2 id="fw09"><span class="sec-no">09</span>
+  <span class="lang-en">Quality controls</span>
+  <span class="lang-zh">质量控制</span>
+</h2>
+<div class="card"><ul class="ol">
+  <li class="lang-en"><b>Fact vs. opinion:</b> Label observed data, consensus expectations, interpretation and forecast separately.</li><li class="lang-zh"><b>事实 vs 观点：</b>分别标注观测数据、一致预期、解读与预测。</li>
+  <li class="lang-en"><b>Source quality:</b> Prefer primary sources for facts; use reputable reporting for context; corroborate material claims.</li><li class="lang-zh"><b>来源质量：</b>事实优先用一手来源；背景用可靠报道；重大结论需交叉验证。</li>
+  <li class="lang-en"><b>Time stamps:</b> Distinguish publication date, observation period and market close date.</li><li class="lang-zh"><b>时间戳：</b>区分发布日期、观测区间与市场收盘日。</li>
+  <li class="lang-en"><b>Revisions:</b> Track revised data rather than relying only on the first release.</li><li class="lang-zh"><b>数据修正：</b>跟踪修正后的数据，而非只依赖初值。</li>
+  <li class="lang-en"><b>Market reaction:</b> Check actual price moves before claiming an event caused them.</li><li class="lang-zh"><b>市场反应：</b>在断言某事件导致行情前，先核对实际价格变动。</li>
+  <li class="lang-en"><b>Alternative explanations:</b> Always test at least one competing interpretation.</li><li class="lang-zh"><b>替代解释：</b>至少检验一种竞争性解读。</li>
+  <li class="lang-en"><b>Forecast accountability:</b> Record the original view, horizon, confidence, signposts and outcome.</li><li class="lang-zh"><b>预测问责：</b>记录原始观点、时间维度、信心度、路标与最终结果。</li>
+  <li class="lang-en"><b>No false precision:</b> Use ranges and scenarios when evidence does not justify a single-point forecast.</li><li class="lang-zh"><b>避免虚假精确：</b>当证据不足以支持单点预测时，使用区间与情景。</li>
+</ul></div>
+
+<div class="footer">
+  <b class="lang-en">Mona's Global Market Intelligence System · Framework v1.0 · Live data edition</b>
+  <b class="lang-zh">Mona 的全球市场情报系统 · 框架 v1.0 · 实时数据版</b>
+  <p class="lang-en">Designed as a personal learning and research operating system. Live data is sourced from public endpoints; values may be delayed and are for research and learning only, not trading advice.</p>
+  <p class="lang-zh">作为个人学习与研究操作系统而设计。实时数据来自公开接口，可能有延迟，仅供研究学习，不构成交易建议。</p>
+</div>
+
+</main>
+</div><!-- /main-col -->
+</div><!-- /app -->
+<script src="data/embedded.js?v=20261215a"></script>
+<script src="assets/transmission.js?v=20261215a"></script>
+<script src="assets/app.js?v=20261215a"></script>
+<script src="assets/page-common.js"></script>
+</body>
+</html>

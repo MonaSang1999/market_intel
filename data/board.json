@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-18",
+  "provider": "同花顺 iFinD",
+  "note_en": "All figures below were retrieved from iFinD and are shown with source and as-of date. Indicators that could not be retrieved reliably are excluded rather than estimated.",
+  "note_zh": "以下数值均取自同花顺 iFinD，并标注来源与时点。无法稳定获取的指标直接排除，不做估算或填充。",
+  "global_equities": {
+    "asof": "2026-12-17",
+    "source_en": "iFinD · daily close",
+    "source_zh": "同花顺 iFinD · 日频收盘",
+    "groups": [
+      {
+        "en": "United States",
+        "zh": "美国",
+        "rows": [
+          {
+            "code": "SPX.GI",
+            "en": "S&P 500",
+            "zh": "标普500",
+            "value": 7196.6,
+            "chg": 3.1907
+          },
+          {
+            "code": "NDX.GI",
+            "en": "Nasdaq 100",
+            "zh": "纳斯达克100",
+            "value": 27406.2949,
+            "chg": 4.3943
+          },
+          {
+            "code": "DJI.GI",
+            "en": "Dow Jones",
+            "zh": "道琼斯工业",
+            "value": 48973.79,
+            "chg": 2.2067
+          }
+        ]
+      },
+      {
+        "en": "Europe",
+        "zh": "欧洲",
+        "rows": [
+          {
+            "code": "GDAXI.GI",
+            "en": "DAX",
+            "zh": "德国DAX",
+            "value": 25175.51,
+            "chg": 1.4186
+          },
+          {
+            "code": "FCHI.GI",
+            "en": "CAC 40",
+            "zh": "法国CAC40",
+            "value": 8074.45,
+            "chg": 0.7675
+          },
+          {
+            "code": "FTSE.GI",
+            "en": "FTSE 100",
+            "zh": "英国富时100",
+            "value": 10596.25,
+            "chg": 0.9493
+          }
+        ]
+      },
+      {
+        "en": "Japan",
+        "zh": "日本",
+        "rows": [
+          {
+            "code": "N225.GI",
+            "en": "Nikkei 225",
+            "zh": "日经225",
+            "value": 59765.96,
+            "chg": 2.986
+          },
+          {
+            "code": "TOPIX.T",
+            "en": "TOPIX",
+            "zh": "东证指数",
+            "value": 3815.97,
+            "chg": 1.8043
+          }
+        ]
+      },
+      {
+        "en": "Asia-Pacific",
+        "zh": "亚太",
+        "rows": [
+          {
+            "code": "KS11.GI",
+            "en": "KOSPI",
+            "zh": "韩国KOSPI",
+            "value": 5153.66,
+            "chg": 2.2614
+          },
+          {
+            "code": "NIFTY.GI",
+            "en": "Nifty 50",
+            "zh": "印度Nifty50",
+            "value": 25660.25,
+            "chg": -0.0251
+          }
+        ]
+      }
+    ]
+  },
+  "china_equities": {
+    "asof": "2026-12-17",
+    "source_en": "iFinD · daily close",
+    "source_zh": "同花顺 iFinD · 日频收盘",
+    "groups": [
+      {
+        "en": "Broad-based",
+        "zh": "宽基指数",
+        "rows": [
+          {
+            "code": "000001.SH",
+            "en": "Shanghai Composite",
+            "zh": "上证指数",
+            "value": 3616.0424,
+            "chg": -0.1683,
+            "turnover": 6242.7087
+          },
+          {
+            "code": "000300.SH",
+            "en": "CSI 300",
+            "zh": "沪深300",
+            "value": 3992.5415,
+            "chg": -0.0666,
+            "turnover": 3920.9282
+          },
+          {
+            "code": "000905.SH",
+            "en": "CSI 500",
+            "zh": "中证500",
+            "value": 6536.2141,
+            "chg": -0.3948,
+            "turnover": 2225.0065
+          },
+          {
+            "code": "000852.SH",
+            "en": "CSI 1000",
+            "zh": "中证1000",
+            "value": 6203.2418,
+            "chg": 0.1729,
+            "turnover": 2649.7978
+          },
+          {
+            "code": "932000.CSI",
+            "en": "CSI 2000",
+            "zh": "中证2000",
+            "value": 2613.1598,
+            "chg": 0.6227,
+            "turnover": 2755.845
+          }
+        ]
+      },
+      {
+        "en": "Growth & technology",
+        "zh": "成长与科技",
+        "rows": [
+          {
+            "code": "399006.SZ",
+            "en": "ChiNext",
+            "zh": "创业板指",
+            "value": 2366.4714,
+            "chg": 0.3077,
+            "turnover": 3432.7051
+          },
+          {
+            "code": "000688.SH",
+            "en": "STAR 50",
+            "zh": "科创50",
+            "value": 1340.1183,
+            "chg": -0.2732,
+            "turnover": 839.2709
+          }
+        ]
+      },
+      {
+        "en": "Hong Kong, China",
+        "zh": "中国香港",
+        "rows": [
+          {
+            "code": "HSI.HK",
+            "en": "Hang Seng",
+            "zh": "恒生指数",
+            "value": 21872.67,
+            "chg": -0.3832
+          },
+          {
+            "code": "HSTECH.HK",
+            "en": "Hang Seng Tech",
+            "zh": "恒生科技",
+            "value": 3553.97,
+            "chg": -0.0832
+          },
+          {
+            "code": "HSCE.HK",
+            "en": "HSCEI",
+            "zh": "恒生中国企业",
+            "value": 7472.74,
+            "chg": -0.2027
+          }
+        ]
+      }
+    ]
+  },
+  "cn_yield_curve": {
+    "asof": "2026-12-17",
+    "source_en": "ChinaBond via iFinD · daily",
+    "source_zh": "中国债券信息网（经 iFinD）· 日频",
+    "unit": "%",
+    "points": [
+      {
+        "tenor": "1Y",
+        "value": 1.0444
+      },
+      {
+        "tenor": "2Y",
+        "value": 1.0551
+      },
+      {
+        "tenor": "5Y",
+        "value": 1.2248
+      },
+      {
+        "tenor": "10Y",
+        "value": 1.4908
+      },
+      {
+        "tenor": "30Y",
+        "value": 1.95
+      }
+    ]
+  },
+  "us_breakeven_10y": {
+    "value": 2.13,
+    "unit": "%",
+    "asof": "2026-12-17",
+    "source_en": "St. Louis Fed via iFinD",
+    "source_zh": "圣路易斯联储（经 iFinD）"
+  },
+  "cn_money": {
+    "asof": "2026-12-17",
+    "source_en": "CFETS / NIFC via iFinD",
+    "source_zh": "CFETS / 全国银行间同业拆借中心（经 iFinD）",
+    "rows": [
+      {
+        "en": "DR007",
+        "zh": "DR007",
+        "value": 1.2916,
+        "unit": "%",
+        "asof": "2026-12-17",
+        "source_en": "CFETS",
+        "source_zh": "CFETS"
+      },
+      {
+        "en": "Shibor O/N",
+        "zh": "Shibor 隔夜",
+        "value": 1.2751,
+        "unit": "%",
+        "asof": "2026-12-17",
+        "source_en": "CFETS",
+        "source_zh": "中国外汇交易中心"
+      },
+      {
+        "en": "LPR 1Y",
+        "zh": "LPR 1年期",
+        "value": 3.0,
+        "unit": "%",
+        "asof": "2026-11-20",
+        "source_en": "NIFC",
+        "source_zh": "全国银行间同业拆借中心"
+      }
+    ]
+  },
+  "commodity_cn": {
+    "asof": "2026-12-17",
+    "source_en": "ShengYiShe via iFinD",
+    "source_zh": "生意社（经 iFinD）",
+    "rows": [
+      {
+        "en": "Copper spot",
+        "zh": "铜现货",
+        "value": 95551.67,
+        "unit": "CNY/t",
+        "unit_zh": "元/吨"
+      }
+    ]
+  },
+  "china_macro": {
+    "source_en": "NBS / PBOC via iFinD",
+    "source_zh": "国家统计局 / 中国人民银行（经 iFinD）",
+    "rows": [
+      {
+        "en": "GDP YTD YoY",
+        "zh": "GDP累计同比",
+        "value": 4.6,
+        "unit": "%",
+        "asof": "2026Q3",
+        "source_en": "NBS",
+        "source_zh": "国家统计局"
+      },
+      {
+        "en": "Manufacturing PMI",
+        "zh": "制造业PMI",
+        "value": 49.4,
+        "unit": "",
+        "asof": "2026-11",
+        "source_en": "NBS",
+        "source_zh": "国家统计局"
+      },
+      {
+        "en": "CPI YoY",
+        "zh": "CPI同比",
+        "value": 0.6,
+        "unit": "%",
+        "asof": "2026-11",
+        "source_en": "NBS",
+        "source_zh": "国家统计局"
+      },
+      {
+        "en": "PPI YoY",
+        "zh": "PPI同比",
+        "value": 5.3,
+        "unit": "%",
+        "asof": "2026-11",
+        "source_en": "NBS",
+        "source_zh": "国家统计局"
+      },
+      {
+        "en": "Retail sales YoY",
+        "zh": "社会消费品零售总额同比",
+        "value": 0.5,
+        "unit": "%",
+        "asof": "2026-11",
+        "source_en": "NBS",
+        "source_zh": "国家统计局"
+      },
+      {
+        "en": "Surveyed unemployment",
+        "zh": "城镇调查失业率",
+        "value": 5.1,
+        "unit": "%",
+        "asof": "2026-11",
+        "source_en": "NBS",
+        "source_zh": "国家统计局"
+      },
+      {
+        "en": "M1 YoY",
+        "zh": "M1同比",
+        "value": 4.2,
+        "unit": "%",
+        "asof": "2026-11",
+        "source_en": "PBOC",
+        "source_zh": "中国人民银行"
+      },
+      {
+        "en": "M2 YoY",
+        "zh": "M2同比",
+        "value": 7.1,
+        "unit": "%",
+        "asof": "2026-11",
+        "source_en": "PBOC",
+        "source_zh": "中国人民银行"
+      }
+    ]
+  },
+  "us_macro_ifind": {
+    "source_en": "ISM / US Census Bureau via iFinD",
+    "source_zh": "ISM / 美国人口普查局（经 iFinD）",
+    "rows": [
+      {
+        "en": "ISM manufacturing PMI",
+        "zh": "ISM制造业PMI",
+        "value": 55.4,
+        "unit": "",
+        "asof": "2026-11",
+        "source_en": "ISM",
+        "source_zh": "美国供应管理协会"
+      },
+      {
+        "en": "Retail sales YoY (SA)",
+        "zh": "零售销售同比（季调）",
+        "value": 6.8104,
+        "unit": "%",
+        "asof": "2026-10",
+        "source_en": "US Census Bureau",
+        "source_zh": "美国人口普查局"
+      },
+      {
+        "en": "CPI YoY",
+        "zh": "CPI同比",
+        "value": 3.7,
+        "unit": "%",
+        "asof": "2026-11",
+        "source_en": "BLS",
+        "source_zh": "美国劳工局"
+      },
+      {
+        "en": "Core CPI YoY",
+        "zh": "核心CPI同比",
+        "value": 2.9,
+        "unit": "%",
+        "asof": "2026-11",
+        "source_en": "BLS",
+        "source_zh": "美国劳工局"
+      }
+    ]
+  }
+}
