@@ -14,3 +14,6 @@ __pycache__/
 deploy_to_github.sh
 push_update.sh
 setup_credentials.sh
+
+# 微信通知密钥（含 SendKey，绝不推送）
+config/notify.json
