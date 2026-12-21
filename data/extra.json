@@ -1186,7 +1186,8 @@
         "latest": {
           "d": "2026-12-01",
           "v": 4.362
-        }
+        },
+        "color": "#1f6f8b"
       },
       {
         "id": "IR3TIB01EZM156N",
@@ -1301,7 +1302,8 @@
         "latest": {
           "d": "2026-12-01",
           "v": 2.931
-        }
+        },
+        "color": "#c0392b"
       },
       {
         "id": "IR3TIB01GBM156N",
@@ -1416,7 +1418,8 @@
         "latest": {
           "d": "2026-12-01",
           "v": 3.986
-        }
+        },
+        "color": "#8e44ad"
       },
       {
         "id": "IR3TIB01JPM156N",
@@ -1531,7 +1534,8 @@
         "latest": {
           "d": "2026-12-01",
           "v": 1.928
-        }
+        },
+        "color": "#16a085"
       },
       {
         "id": "IR3TIB01CNM156N",
@@ -1646,7 +1650,8 @@
         "latest": {
           "d": "2026-12-01",
           "v": 1.46
-        }
+        },
+        "color": "#d68910"
       }
     ],
     "source": "OECD 3-month interbank rate via FRED (monthly); EA19 extended with ECB EURIBOR 3M (+Euribor 3M/iFinD), UK with SONIA, US with 3M T-bill yield, Japan with TIBOR 3M, China with Shibor 3M (all via iFinD)",
