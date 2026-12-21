@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:35:44+08:00",
+  "generated_at": "2026-12-21T11:02:03+08:00",
   "timezone": "Asia/Shanghai",
   "sources": [
     {
@@ -42,7 +42,7 @@
       "price": 49574.63,
       "change": 600.84,
       "change_pct": 1.23,
-      "asof": "2026-12-21 08:35"
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "NDX",
@@ -52,7 +52,7 @@
       "price": 24888.18,
       "change": 468.0,
       "change_pct": 1.92,
-      "asof": "2026-12-21 08:35"
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "SPX",
@@ -62,27 +62,27 @@
       "price": 7301.33,
       "change": 104.73,
       "change_pct": 1.46,
-      "asof": "2026-12-21 08:35"
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "N225",
       "name_en": "Nikkei 225",
       "name_zh": "日经225指数",
       "region": "asia",
-      "price": 60980.27,
-      "change": 497.92,
-      "change_pct": 0.82,
-      "asof": "2026-12-21 08:35"
+      "price": 61236.37,
+      "change": 754.02,
+      "change_pct": 1.25,
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "HSI",
       "name_en": "Hang Seng Index",
       "name_zh": "恒生指数",
       "region": "asia",
-      "price": 22006.64,
-      "change": 133.97,
-      "change_pct": 0.61,
-      "asof": "2026-12-21 08:35"
+      "price": 22214.97,
+      "change": 208.33,
+      "change_pct": 0.95,
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "FTSE",
@@ -92,7 +92,7 @@
       "price": 10684.84,
       "change": 88.59,
       "change_pct": 0.84,
-      "asof": "2026-12-21 08:35"
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "GDAXI",
@@ -102,37 +102,37 @@
       "price": 25464.88,
       "change": 289.37,
       "change_pct": 1.15,
-      "asof": "2026-12-21 08:35"
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "000001",
       "name_en": "Shanghai Composite",
       "name_zh": "上证指数",
       "region": "asia",
-      "price": 3807.78,
-      "change": 188.04,
-      "change_pct": 5.19,
-      "asof": "2026-12-21 08:35"
+      "price": 3627.3,
+      "change": 7.56,
+      "change_pct": 0.21,
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "399001",
       "name_en": "Shenzhen Component",
       "name_zh": "深证成指",
       "region": "asia",
-      "price": 11780.52,
-      "change": 1057.97,
-      "change_pct": 9.87,
-      "asof": "2026-12-21 08:35"
+      "price": 10839.56,
+      "change": 117.01,
+      "change_pct": 1.09,
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "399006",
       "name_en": "ChiNext",
       "name_zh": "创业板指",
       "region": "asia",
-      "price": 2657.85,
-      "change": 319.46,
-      "change_pct": 13.66,
-      "asof": "2026-12-21 08:35"
+      "price": 2332.12,
+      "change": -6.27,
+      "change_pct": -0.27,
+      "asof": "2026-12-21 11:02"
     }
   ],
   "assets": [
@@ -141,40 +141,40 @@
       "name_en": "COMEX Gold",
       "name_zh": "COMEX黄金",
       "region": "commodity",
-      "price": 3700.3,
-      "change": 22.4,
-      "change_pct": 0.61,
-      "asof": "2026-12-21 08:35"
+      "price": 3666.6,
+      "change": -11.3,
+      "change_pct": -0.31,
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "CL00Y",
       "name_en": "NYMEX WTI Crude",
       "name_zh": "WTI原油",
       "region": "commodity",
-      "price": 81.24,
-      "change": 0.55,
-      "change_pct": 0.68,
-      "asof": "2026-12-21 08:35"
+      "price": 81.26,
+      "change": 0.57,
+      "change_pct": 0.71,
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "USDCNH",
       "name_en": "USD / offshore CNY",
       "name_zh": "美元兑离岸人民币",
       "region": "fx",
-      "price": 6.7095,
-      "change": -0.0027,
-      "change_pct": -0.04,
-      "asof": "2026-12-21 08:35"
+      "price": 6.711,
+      "change": -0.0012,
+      "change_pct": -0.02,
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "UDI",
       "name_en": "US Dollar Index",
       "name_zh": "美元指数",
       "region": "fx",
-      "price": 106.28,
-      "change": -0.17,
-      "change_pct": -0.16,
-      "asof": "2026-12-21 08:35"
+      "price": 106.33,
+      "change": -0.12,
+      "change_pct": -0.11,
+      "asof": "2026-12-21 11:02"
     }
   ],
   "etfs": [
@@ -183,50 +183,40 @@
       "name_en": "CSI 300 ETF (China)",
       "name_zh": "沪深300ETF",
       "region": "etf",
-      "price": 4.486,
-      "change": 0.408,
-      "change_pct": 10.0,
-      "asof": "2026-12-21 08:35"
+      "price": 4.073,
+      "change": -0.005,
+      "change_pct": -0.12,
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "510050",
       "name_en": "SSE 50 ETF (China)",
       "name_zh": "上证50ETF",
       "region": "etf",
-      "price": 3.142,
-      "change": 0.286,
-      "change_pct": 10.01,
-      "asof": "2026-12-21 08:35"
+      "price": 2.852,
+      "change": -0.004,
+      "change_pct": -0.14,
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "159915",
       "name_en": "ChiNext ETF (China)",
       "name_zh": "创业板ETF",
       "region": "etf",
-      "price": 2.822,
-      "change": 0.47,
-      "change_pct": 19.98,
-      "asof": "2026-12-21 08:35"
-    },
-    {
-      "id": "511010",
-      "name_en": "CGB ETF (China)",
-      "name_zh": "国债ETF",
-      "region": "etf",
-      "price": 156.214,
-      "change": 14.201,
-      "change_pct": 10.0,
-      "asof": "2026-12-21 08:35"
+      "price": 3.176,
+      "change": 0.168,
+      "change_pct": 5.59,
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "518880",
       "name_en": "Gold ETF (China)",
       "name_zh": "黄金ETF",
       "region": "etf",
-      "price": 8.252,
-      "change": 0.729,
-      "change_pct": 9.69,
-      "asof": "2026-12-21 08:35"
+      "price": 7.494,
+      "change": -0.029,
+      "change_pct": -0.39,
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "QQQ",
@@ -236,7 +226,7 @@
       "price": 677.9,
       "change": 10.51,
       "change_pct": 1.57,
-      "asof": "2026-12-21 08:35"
+      "asof": "2026-12-21 11:02"
     },
     {
       "id": "TLT",
@@ -246,7 +236,7 @@
       "price": 80.34,
       "change": 0.086,
       "change_pct": 0.11,
-      "asof": "2026-12-21 08:35"
+      "asof": "2026-12-21 11:02"
     }
   ],
   "fred": [
@@ -2515,263 +2505,15 @@
       "id": "BTC-USD",
       "name_en": "Bitcoin / USD",
       "name_zh": "比特币兑美元",
-      "price": 44591.69,
-      "date": "2026-12-16",
-      "asof": "2026-12-16",
-      "history": [
-        {
-          "d": "2026-11-17",
-          "v": 64604.63
-        },
-        {
-          "d": "2026-11-18",
-          "v": 63171.19
-        },
-        {
-          "d": "2026-11-19",
-          "v": 62017.68
-        },
-        {
-          "d": "2026-11-20",
-          "v": 58830.52
-        },
-        {
-          "d": "2026-11-21",
-          "v": 60071.14
-        },
-        {
-          "d": "2026-11-22",
-          "v": 60991.86
-        },
-        {
-          "d": "2026-11-23",
-          "v": 61299.74
-        },
-        {
-          "d": "2026-11-24",
-          "v": 59515.19
-        },
-        {
-          "d": "2026-11-25",
-          "v": 60643.93
-        },
-        {
-          "d": "2026-11-26",
-          "v": 60665.63
-        },
-        {
-          "d": "2026-11-27",
-          "v": 59935.67
-        },
-        {
-          "d": "2026-11-28",
-          "v": 59203.32
-        },
-        {
-          "d": "2026-11-29",
-          "v": 60034.78
-        },
-        {
-          "d": "2026-11-30",
-          "v": 59340.39
-        },
-        {
-          "d": "2026-12-01",
-          "v": 59737.36
-        },
-        {
-          "d": "2026-12-02",
-          "v": 59279.06
-        },
-        {
-          "d": "2026-12-03",
-          "v": 52950.06
-        },
-        {
-          "d": "2026-12-04",
-          "v": 43023.47
-        },
-        {
-          "d": "2026-12-05",
-          "v": 46390.51
-        },
-        {
-          "d": "2026-12-06",
-          "v": 47399.07
-        },
-        {
-          "d": "2026-12-07",
-          "v": 47283.62
-        },
-        {
-          "d": "2026-12-08",
-          "v": 50438.99
-        },
-        {
-          "d": "2026-12-09",
-          "v": 46884.03
-        },
-        {
-          "d": "2026-12-10",
-          "v": 46934.52
-        },
-        {
-          "d": "2026-12-11",
-          "v": 47606.49
-        },
-        {
-          "d": "2026-12-12",
-          "v": 47568.4
-        },
-        {
-          "d": "2026-12-13",
-          "v": 45702.56
-        },
-        {
-          "d": "2026-12-14",
-          "v": 44237.8
-        },
-        {
-          "d": "2026-12-15",
-          "v": 43982.33
-        },
-        {
-          "d": "2026-12-16",
-          "v": 44591.69
-        }
-      ],
-      "stale": true
+      "price": 45772.68,
+      "asof": "2026-12-21 11:06"
     },
     {
       "id": "ETH-USD",
       "name_en": "Ethereum / USD",
       "name_zh": "以太坊兑美元",
-      "price": 1376.85,
-      "date": "2026-12-16",
-      "asof": "2026-12-16",
-      "history": [
-        {
-          "d": "2026-11-17",
-          "v": 1815.75
-        },
-        {
-          "d": "2026-11-18",
-          "v": 1785.99
-        },
-        {
-          "d": "2026-11-19",
-          "v": 1753.78
-        },
-        {
-          "d": "2026-11-20",
-          "v": 1616.72
-        },
-        {
-          "d": "2026-11-21",
-          "v": 1680.78
-        },
-        {
-          "d": "2026-11-22",
-          "v": 1713.59
-        },
-        {
-          "d": "2026-11-23",
-          "v": 1712.82
-        },
-        {
-          "d": "2026-11-24",
-          "v": 1668.8
-        },
-        {
-          "d": "2026-11-25",
-          "v": 1700.04
-        },
-        {
-          "d": "2026-11-26",
-          "v": 1700.57
-        },
-        {
-          "d": "2026-11-27",
-          "v": 1662.7
-        },
-        {
-          "d": "2026-11-28",
-          "v": 1641.01
-        },
-        {
-          "d": "2026-11-29",
-          "v": 1658.22
-        },
-        {
-          "d": "2026-11-30",
-          "v": 1658.25
-        },
-        {
-          "d": "2026-12-01",
-          "v": 1663.26
-        },
-        {
-          "d": "2026-12-02",
-          "v": 1660.43
-        },
-        {
-          "d": "2026-12-03",
-          "v": 1610.89
-        },
-        {
-          "d": "2026-12-04",
-          "v": 1328.01
-        },
-        {
-          "d": "2026-12-05",
-          "v": 1430.81
-        },
-        {
-          "d": "2026-12-06",
-          "v": 1441.86
-        },
-        {
-          "d": "2026-12-07",
-          "v": 1428.19
-        },
-        {
-          "d": "2026-12-08",
-          "v": 1510.08
-        },
-        {
-          "d": "2026-12-09",
-          "v": 1448.06
-        },
-        {
-          "d": "2026-12-10",
-          "v": 1449.03
-        },
-        {
-          "d": "2026-12-11",
-          "v": 1457.75
-        },
-        {
-          "d": "2026-12-12",
-          "v": 1469.06
-        },
-        {
-          "d": "2026-12-13",
-          "v": 1383.44
-        },
-        {
-          "d": "2026-12-14",
-          "v": 1379.04
-        },
-        {
-          "d": "2026-12-15",
-          "v": 1358.7
-        },
-        {
-          "d": "2026-12-16",
-          "v": 1376.85
-        }
-      ],
-      "stale": true
+      "price": 1506.56,
+      "asof": "2026-12-21 11:06"
     }
   ],
   "regions": [
@@ -3674,6 +3416,8 @@
   "yield_curves": {
     "CHN": {
       "coverage": "full",
+      "source": "ChinaBond yields via iFinD · daily",
+      "source_zh": "中债国债到期收益率（经 iFinD）· 日频",
       "points": [
         {
           "tenor": "1M",
@@ -3730,12 +3474,12 @@
           "value": 1.9665,
           "date": "2026-12-18"
         }
-      ],
-      "source": "ChinaBond yields via iFinD · daily",
-      "source_zh": "中债国债到期收益率（经 iFinD）· 日频"
+      ]
     },
     "EAQ": {
       "coverage": "full",
+      "source": "ECB euro-area spot rate curve (all bonds) via iFinD · daily · 含插值",
+      "source_zh": "欧元区公债即期利率曲线（ECB，经 iFinD）· 日频 · 含插值",
       "points": [
         {
           "tenor": "3M",
@@ -3759,7 +3503,7 @@
         },
         {
           "tenor": "3Y",
-          "value": 3.1543,
+          "value": 3.1542,
           "date": "2026-12-17"
         },
         {
@@ -3769,7 +3513,7 @@
         },
         {
           "tenor": "7Y",
-          "value": 3.5303,
+          "value": 3.5304,
           "date": "2026-12-17"
         },
         {
@@ -3787,66 +3531,64 @@
           "value": 4.3526,
           "date": "2026-12-17"
         }
-      ],
-      "source": "ECB euro-area spot rate curve (all bonds) via iFinD · daily (6M/20Y interpolated)",
-      "source_zh": "欧元区公债即期利率曲线（ECB，经 iFinD）· 日频（6M/20Y 插值）"
+      ]
     },
     "JPN": {
       "coverage": "full",
+      "source": "Japan government bond yields via iFinD · daily",
+      "source_zh": "日本国债收益率（经 iFinD）· 日频",
       "points": [
         {
           "tenor": "3M",
-          "value": 1.446,
+          "value": 1.475,
           "date": "2026-12-18"
         },
         {
           "tenor": "6M",
-          "value": 1.463,
+          "value": 1.511,
           "date": "2026-12-18"
         },
         {
           "tenor": "1Y",
-          "value": 1.751,
+          "value": 1.764,
           "date": "2026-12-18"
         },
         {
           "tenor": "2Y",
-          "value": 1.893,
+          "value": 1.871,
           "date": "2026-12-18"
         },
         {
           "tenor": "3Y",
-          "value": 1.985,
+          "value": 1.959,
           "date": "2026-12-18"
         },
         {
           "tenor": "5Y",
-          "value": 2.181,
+          "value": 2.143,
           "date": "2026-12-18"
         },
         {
           "tenor": "7Y",
-          "value": 2.468,
+          "value": 2.459,
           "date": "2026-12-18"
         },
         {
           "tenor": "10Y",
-          "value": 2.702,
+          "value": 2.698,
           "date": "2026-12-18"
         },
         {
           "tenor": "20Y",
-          "value": 3.569,
+          "value": 3.578,
           "date": "2026-12-18"
         },
         {
           "tenor": "30Y",
-          "value": 3.91,
+          "value": 3.907,
           "date": "2026-12-18"
         }
-      ],
-      "source": "Japan government bond yields via iFinD · daily",
-      "source_zh": "日本国债收益率（经 iFinD）· 日频"
+      ]
     },
     "USA": {
       "name_en": "US Treasury yield curve",
@@ -3920,6 +3662,8 @@
       "Eastmoney:assets",
       "Eastmoney:etfs",
       "Frankfurter",
+      "Coinbase:BTC",
+      "Coinbase:ETH",
       "WB:USA:NY.GDP.MKTP.KD.ZG",
       "WB:USA:FP.CPI.TOTL.ZG",
       "WB:USA:SL.UEM.TOTL.ZS",
@@ -3968,8 +3712,6 @@
       "FRED:NIKKEI225",
       "FRED:CPIAUCSL",
       "FRED:PCEPI",
-      "FRED:CBBTCUSD",
-      "FRED:CBETHUSD",
       "IMF:EAQ:LUR",
       "FRED:CP0000EZ19M086NEST",
       "FRED:LRHUTTTTJPM156S"

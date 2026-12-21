@@ -1,143 +1,143 @@
 {
-  "generated_at": "2026-12-21T08:55:09+08:00",
+  "generated_at": "2026-12-21T11:28:24+08:00",
   "movers": {
     "cn_gainers": [
       {
-        "code": "300078",
-        "name": "思创智联",
-        "name_en": "思创智联",
-        "name_zh": "思创智联",
-        "price": 2.74,
-        "change_pct": 20.18,
-        "mktcap": 3062969910
+        "code": "688023",
+        "name": "688023-U",
+        "name_en": "688023-U",
+        "name_zh": "688023-U",
+        "price": 55.66,
+        "change_pct": 20.01,
+        "mktcap": 5675266257
       },
       {
-        "code": "300086",
-        "name": "康芝药业",
-        "name_en": "康芝药业",
-        "name_zh": "康芝药业",
-        "price": 5.5,
-        "change_pct": 20.09,
-        "mktcap": 2503184261
+        "code": "300003",
+        "name": "乐普医疗",
+        "name_en": "乐普医疗",
+        "name_zh": "乐普医疗",
+        "price": 13.42,
+        "change_pct": 16.49,
+        "mktcap": 24738759689
       },
       {
-        "code": "300056",
-        "name": "中创环保",
-        "name_en": "中创环保",
-        "name_zh": "中创环保",
-        "price": 9.29,
-        "change_pct": 20.03,
-        "mktcap": 3581206215
+        "code": "688168",
+        "name": "安博通",
+        "name_en": "安博通",
+        "name_zh": "安博通",
+        "price": 31.07,
+        "change_pct": 14.19,
+        "mktcap": 3357393285
       },
       {
-        "code": "300518",
-        "name": "新迅达",
-        "name_en": "新迅达",
-        "name_zh": "新迅达",
-        "price": 18.79,
-        "change_pct": 19.99,
-        "mktcap": 3746943513
+        "code": "688058",
+        "name": "宝兰德",
+        "name_en": "宝兰德",
+        "name_zh": "宝兰德",
+        "price": 22.68,
+        "change_pct": 12.5,
+        "mktcap": 1719972818
       },
       {
-        "code": "301030",
-        "name": "*ST仕净",
-        "name_en": "*ST仕净",
-        "name_zh": "*ST仕净",
-        "price": 2.96,
-        "change_pct": 19.84,
-        "mktcap": 599054657
+        "code": "688026",
+        "name": "洁特生物",
+        "name_en": "洁特生物",
+        "name_zh": "洁特生物",
+        "price": 22.34,
+        "change_pct": 11.7,
+        "mktcap": 3135742193
       },
       {
-        "code": "300730",
-        "name": "科创信息",
-        "name_en": "科创信息",
-        "name_zh": "科创信息",
-        "price": 10.54,
-        "change_pct": 13.21,
-        "mktcap": 2541604501
+        "code": "688027",
+        "name": "国盾量子",
+        "name_en": "国盾量子",
+        "name_zh": "国盾量子",
+        "price": 384.6,
+        "change_pct": 11.16,
+        "mktcap": 39560340985
       },
       {
-        "code": "300050",
-        "name": "世纪鼎利",
-        "name_en": "世纪鼎利",
-        "name_zh": "世纪鼎利",
-        "price": 6.03,
-        "change_pct": 10.64,
-        "mktcap": 3285425710
+        "code": "688068",
+        "name": "热景生物",
+        "name_en": "热景生物",
+        "name_zh": "热景生物",
+        "price": 66.83,
+        "change_pct": 10.57,
+        "mktcap": 6198757572
       },
       {
-        "code": "002514",
-        "name": "*ST宝馨",
-        "name_en": "*ST宝馨",
-        "name_zh": "*ST宝馨",
-        "price": 1.83,
-        "change_pct": 10.24,
-        "mktcap": 1317662703
+        "code": "688081",
+        "name": "兴图新科",
+        "name_en": "兴图新科",
+        "name_zh": "兴图新科",
+        "price": 21.76,
+        "change_pct": 10.29,
+        "mktcap": 2242150400
       },
       {
-        "code": "000010",
-        "name": "*ST美丽",
-        "name_en": "*ST美丽",
-        "name_zh": "*ST美丽",
-        "price": 1.19,
+        "code": "688258",
+        "name": "卓易信息",
+        "name_en": "卓易信息",
+        "name_zh": "卓易信息",
+        "price": 77.02,
         "change_pct": 10.19,
-        "mktcap": 1368086227
+        "mktcap": 9330375094
       },
       {
-        "code": "600868",
-        "name": "梅雁吉祥",
-        "name_en": "梅雁吉祥",
-        "name_zh": "梅雁吉祥",
+        "code": "600165",
+        "name": "新日恒力",
+        "name_en": "新日恒力",
+        "name_zh": "新日恒力",
         "price": 2.6,
         "change_pct": 10.17,
-        "mktcap": 4935186565
+        "mktcap": 4201297815
       }
     ],
     "cn_losers": [
       {
-        "code": "300081",
-        "name": "ST恒信",
-        "name_en": "ST恒信",
-        "name_zh": "ST恒信",
-        "price": 2.22,
-        "change_pct": -20.14,
-        "mktcap": 1342645826
+        "code": "301686",
+        "name": "中塑股份",
+        "name_en": "中塑股份",
+        "name_zh": "中塑股份",
+        "price": 88.34,
+        "change_pct": -15.0,
+        "mktcap": 4357944268
       },
       {
-        "code": "300427",
-        "name": "红相股份",
-        "name_en": "红相股份",
-        "name_zh": "红相股份",
-        "price": 4.18,
-        "change_pct": -20.08,
-        "mktcap": 2125614846
+        "code": "300991",
+        "name": "创益通",
+        "name_en": "创益通",
+        "name_zh": "创益通",
+        "price": 21.86,
+        "change_pct": -12.49,
+        "mktcap": 3147840000
       },
       {
-        "code": "688130",
-        "name": "*ST晶华",
-        "name_en": "*ST晶华",
-        "name_zh": "*ST晶华",
-        "price": 5.85,
-        "change_pct": -19.97,
-        "mktcap": 707212900
+        "code": "600606",
+        "name": "绿地控股",
+        "name_en": "绿地控股",
+        "name_zh": "绿地控股",
+        "price": 0.88,
+        "change_pct": -10.2,
+        "mktcap": 12367712116
       },
       {
-        "code": "301287",
-        "name": "康力源",
-        "name_en": "康力源",
-        "name_zh": "康力源",
-        "price": 45.74,
-        "change_pct": -16.68,
-        "mktcap": 3049485800
+        "code": "600530",
+        "name": "交大昂立",
+        "name_en": "交大昂立",
+        "name_zh": "交大昂立",
+        "price": 4.2,
+        "change_pct": -10.06,
+        "mktcap": 3254664000
       },
       {
-        "code": "300044",
-        "name": "*ST赛为",
-        "name_en": "*ST赛为",
-        "name_zh": "*ST赛为",
-        "price": 0.8,
-        "change_pct": -15.79,
-        "mktcap": 611095382
+        "code": "000001",
+        "name": "平安银行",
+        "name_en": "平安银行",
+        "name_zh": "平安银行",
+        "price": 10.54,
+        "change_pct": -9.91,
+        "mktcap": 204538377807
       }
     ],
     "cn_largecap": [
@@ -146,90 +146,90 @@
         "name": "工商银行",
         "name_en": "ICBC",
         "name_zh": "工商银行",
-        "price": 8.73,
-        "change_pct": 0.46,
-        "mktcap": 3111426624387
+        "price": 8.69,
+        "change_pct": -0.46,
+        "mktcap": 3097170374103
       },
       {
         "code": "601939",
         "name": "建设银行",
         "name_en": "China Construction Bank",
         "name_zh": "建设银行",
-        "price": 11.55,
-        "change_pct": 1.14,
-        "mktcap": 3021484405851
+        "price": 11.52,
+        "change_pct": -0.26,
+        "mktcap": 3013636394408
       },
       {
         "code": "688825",
         "name": "长鑫科技",
         "name_en": "ChangXin Memory",
         "name_zh": "长鑫科技",
-        "price": 41.38,
-        "change_pct": 2.12,
-        "mktcap": 2809044019806
+        "price": 40.38,
+        "change_pct": -2.42,
+        "mktcap": 2741159920729
       },
       {
         "code": "601288",
         "name": "农业银行",
         "name_en": "Agricultural Bank of China",
         "name_zh": "农业银行",
-        "price": 7.38,
-        "change_pct": 0.82,
-        "mktcap": 2582874789983
+        "price": 7.35,
+        "change_pct": -0.41,
+        "mktcap": 2572375298967
       },
       {
         "code": "601857",
         "name": "中国石油",
         "name_en": "PetroChina",
         "name_zh": "中国石油",
-        "price": 12.33,
-        "change_pct": 1.9,
-        "mktcap": 2256648656496
+        "price": 12.3,
+        "change_pct": -0.24,
+        "mktcap": 2251158027161
       },
       {
         "code": "600941",
         "name": "中国移动",
         "name_en": "China Mobile",
         "name_zh": "中国移动",
-        "price": 103.52,
-        "change_pct": 0.37,
-        "mktcap": 2247183020569
+        "price": 103.09,
+        "change_pct": -0.42,
+        "mktcap": 2237848701608
       },
       {
         "code": "601988",
         "name": "中国银行",
         "name_en": "Bank of China",
         "name_zh": "中国银行",
-        "price": 6.84,
-        "change_pct": 1.18,
-        "mktcap": 2203932896808
+        "price": 6.79,
+        "change_pct": -0.73,
+        "mktcap": 2187822276217
       },
       {
         "code": "600519",
         "name": "贵州茅台",
         "name_en": "Kweichow Moutai",
         "name_zh": "贵州茅台",
-        "price": 1516.44,
-        "change_pct": 2.02,
-        "mktcap": 1895673743020
+        "price": 1494.3,
+        "change_pct": -1.46,
+        "mktcap": 1867996936374
       },
       {
         "code": "600938",
         "name": "中国海油",
         "name_en": "CNOOC",
         "name_zh": "中国海油",
-        "price": 29.79,
-        "change_pct": 0.0,
-        "mktcap": 1415917329183
+        "price": 29.61,
+        "change_pct": -0.6,
+        "mktcap": 1407361937466
       },
       {
         "code": "601088",
         "name": "中国神华",
         "name_en": "China Shenhua",
         "name_zh": "中国神华",
-        "price": 50.99,
-        "change_pct": 1.57,
-        "mktcap": 1114969485161
+        "price": 50.41,
+        "change_pct": -1.14,
+        "mktcap": 1102286953265
       }
     ],
     "us_gainers": [
@@ -463,7 +463,7 @@
         "mktcap": 1849718043112
       }
     ],
-    "asof": "2026-12-21 08:43"
+    "asof": "2026-12-21 11:10"
   },
   "us_curve_3t": {
     "points": [],
@@ -952,12 +952,12 @@
           },
           {
             "d": "2026-12-01",
-            "v": 2.932
+            "v": 2.931
           }
         ],
         "latest": {
           "d": "2026-12-01",
-          "v": 2.932
+          "v": 2.931
         }
       },
       {
