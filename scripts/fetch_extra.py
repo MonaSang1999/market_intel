@@ -239,6 +239,10 @@ def fetch_us_curve_snapshots():
             snap["tenor"] = tenor
             out.append(snap)
         mark("FRED:" + sid, bool(snap))
+    # Return None when nothing was fetched: an empty-points dict is truthy and
+    # would make preserve() treat it as fresh data, wiping the last good curve.
+    if not out:
+        return None
     return {"points": out, "source": "FRED H.15 constant maturity",
             "source_zh": "FRED H.15 固定期限", "asof": now_cn().strftime("%Y-%m-%d")}
 

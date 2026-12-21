@@ -466,10 +466,187 @@
     "asof": "2026-12-21 11:10"
   },
   "us_curve_3t": {
-    "points": [],
-    "source": "FRED H.15 constant maturity",
-    "source_zh": "FRED H.15 固定期限",
-    "asof": "2026-12-21"
+    "points": [
+      {
+        "today": {
+          "date": "2026-12-18",
+          "value": 4.31
+        },
+        "week": {
+          "date": "2026-12-11",
+          "value": 4.29
+        },
+        "month": {
+          "date": "2026-11-18",
+          "value": 4.1
+        },
+        "asof": "2026-12-18",
+        "tenor": "1M"
+      },
+      {
+        "today": {
+          "date": "2026-12-18",
+          "value": 4.42
+        },
+        "week": {
+          "date": "2026-12-11",
+          "value": 4.37
+        },
+        "month": {
+          "date": "2026-11-18",
+          "value": 4.34
+        },
+        "asof": "2026-12-18",
+        "tenor": "3M"
+      },
+      {
+        "today": {
+          "date": "2026-12-18",
+          "value": 4.61
+        },
+        "week": {
+          "date": "2026-12-11",
+          "value": 4.55
+        },
+        "month": {
+          "date": "2026-11-18",
+          "value": 4.43
+        },
+        "asof": "2026-12-18",
+        "tenor": "6M"
+      },
+      {
+        "today": {
+          "date": "2026-12-18",
+          "value": 4.74
+        },
+        "week": {
+          "date": "2026-12-11",
+          "value": 4.69
+        },
+        "month": {
+          "date": "2026-11-18",
+          "value": 4.62
+        },
+        "asof": "2026-12-18",
+        "tenor": "1Y"
+      },
+      {
+        "today": {
+          "date": "2026-12-18",
+          "value": 4.81
+        },
+        "week": {
+          "date": "2026-12-11",
+          "value": 4.74
+        },
+        "month": {
+          "date": "2026-11-18",
+          "value": 4.8
+        },
+        "asof": "2026-12-18",
+        "tenor": "2Y"
+      },
+      {
+        "today": {
+          "date": "2026-12-18",
+          "value": 4.82
+        },
+        "week": {
+          "date": "2026-12-11",
+          "value": 4.72
+        },
+        "month": {
+          "date": "2026-11-18",
+          "value": 4.84
+        },
+        "asof": "2026-12-18",
+        "tenor": "3Y"
+      },
+      {
+        "today": {
+          "date": "2026-12-18",
+          "value": 4.82
+        },
+        "week": {
+          "date": "2026-12-11",
+          "value": 4.73
+        },
+        "month": {
+          "date": "2026-11-18",
+          "value": 4.89
+        },
+        "asof": "2026-12-18",
+        "tenor": "5Y"
+      },
+      {
+        "today": {
+          "date": "2026-12-18",
+          "value": 4.88
+        },
+        "week": {
+          "date": "2026-12-11",
+          "value": 4.8
+        },
+        "month": {
+          "date": "2026-11-18",
+          "value": 4.96
+        },
+        "asof": "2026-12-18",
+        "tenor": "7Y"
+      },
+      {
+        "today": {
+          "date": "2026-12-18",
+          "value": 4.98
+        },
+        "week": {
+          "date": "2026-12-11",
+          "value": 4.88
+        },
+        "month": {
+          "date": "2026-11-18",
+          "value": 5.07
+        },
+        "asof": "2026-12-18",
+        "tenor": "10Y"
+      },
+      {
+        "today": {
+          "date": "2026-12-18",
+          "value": 5.41
+        },
+        "week": {
+          "date": "2026-12-11",
+          "value": 5.3
+        },
+        "month": {
+          "date": "2026-11-18",
+          "value": 5.44
+        },
+        "asof": "2026-12-18",
+        "tenor": "20Y"
+      },
+      {
+        "today": {
+          "date": "2026-12-18",
+          "value": 5.37
+        },
+        "week": {
+          "date": "2026-12-11",
+          "value": 5.26
+        },
+        "month": {
+          "date": "2026-11-18",
+          "value": 5.41
+        },
+        "asof": "2026-12-18",
+        "tenor": "30Y"
+      }
+    ],
+    "source": "US Treasury yields (Federal Reserve) via iFinD · daily",
+    "source_zh": "美国国债收益率（美联储，经 iFinD）· 日频",
+    "asof": "2026-12-18"
   },
   "oas": {
     "ig": {
