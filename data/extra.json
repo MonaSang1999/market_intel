@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:07:16+08:00",
+  "generated_at": "2026-12-21T08:55:09+08:00",
   "movers": {
     "cn_gainers": [
       {
@@ -206,9 +206,9 @@
       },
       {
         "code": "600519",
-        "name": "XD贵州茅",
+        "name": "贵州茅台",
         "name_en": "Kweichow Moutai",
-        "name_zh": "XD贵州茅",
+        "name_zh": "贵州茅台",
         "price": 1516.44,
         "change_pct": 2.02,
         "mktcap": 1895673743020
@@ -463,13 +463,13 @@
         "mktcap": 1849718043112
       }
     ],
-    "asof": "2026-12-19 14:34"
+    "asof": "2026-12-21 08:43"
   },
   "us_curve_3t": {
     "points": [],
     "source": "FRED H.15 constant maturity",
     "source_zh": "FRED H.15 固定期限",
-    "asof": "2026-12-19"
+    "asof": "2026-12-21"
   },
   "oas": {
     "ig": {
@@ -957,7 +957,7 @@
         ],
         "latest": {
           "d": "2026-12-01",
-          "v": 2.951
+          "v": 2.932
         }
       },
       {

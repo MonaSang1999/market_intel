@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:25:43+08:00",
+  "generated_at": "2026-12-21T08:35:44+08:00",
   "timezone": "Asia/Shanghai",
   "sources": [
     {
@@ -42,7 +42,7 @@
       "price": 49574.63,
       "change": 600.84,
       "change_pct": 1.23,
-      "asof": "2026-12-19 14:25"
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "NDX",
@@ -52,7 +52,7 @@
       "price": 24888.18,
       "change": 468.0,
       "change_pct": 1.92,
-      "asof": "2026-12-19 14:25"
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "SPX",
@@ -62,17 +62,17 @@
       "price": 7301.33,
       "change": 104.73,
       "change_pct": 1.46,
-      "asof": "2026-12-19 14:25"
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "N225",
       "name_en": "Nikkei 225",
       "name_zh": "日经225指数",
       "region": "asia",
-      "price": 60482.35,
-      "change": 716.39,
-      "change_pct": 1.2,
-      "asof": "2026-12-19 14:25"
+      "price": 60980.27,
+      "change": 497.92,
+      "change_pct": 0.82,
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "HSI",
@@ -82,7 +82,7 @@
       "price": 22006.64,
       "change": 133.97,
       "change_pct": 0.61,
-      "asof": "2026-12-19 14:25"
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "FTSE",
@@ -92,7 +92,7 @@
       "price": 10684.84,
       "change": 88.59,
       "change_pct": 0.84,
-      "asof": "2026-12-19 14:25"
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "GDAXI",
@@ -102,37 +102,37 @@
       "price": 25464.88,
       "change": 289.37,
       "change_pct": 1.15,
-      "asof": "2026-12-19 14:25"
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "000001",
       "name_en": "Shanghai Composite",
       "name_zh": "上证指数",
       "region": "asia",
-      "price": 3619.74,
-      "change": 3.7,
-      "change_pct": 0.1,
-      "asof": "2026-12-19 14:25"
+      "price": 3807.78,
+      "change": 188.04,
+      "change_pct": 5.19,
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "399001",
       "name_en": "Shenzhen Component",
       "name_zh": "深证成指",
       "region": "asia",
-      "price": 10722.55,
-      "change": -90.68,
-      "change_pct": -0.84,
-      "asof": "2026-12-19 14:25"
+      "price": 11780.52,
+      "change": 1057.97,
+      "change_pct": 9.87,
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "399006",
       "name_en": "ChiNext",
       "name_zh": "创业板指",
       "region": "asia",
-      "price": 2338.39,
-      "change": -28.08,
-      "change_pct": -1.19,
-      "asof": "2026-12-19 14:25"
+      "price": 2657.85,
+      "change": 319.46,
+      "change_pct": 13.66,
+      "asof": "2026-12-21 08:35"
     }
   ],
   "assets": [
@@ -141,40 +141,40 @@
       "name_en": "COMEX Gold",
       "name_zh": "COMEX黄金",
       "region": "commodity",
-      "price": 3675.1,
-      "change": -59.5,
-      "change_pct": -1.59,
-      "asof": "2026-12-19 14:25"
+      "price": 3700.3,
+      "change": 22.4,
+      "change_pct": 0.61,
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "CL00Y",
       "name_en": "NYMEX WTI Crude",
       "name_zh": "WTI原油",
       "region": "commodity",
-      "price": 81.05,
-      "change": 0.14,
-      "change_pct": 0.17,
-      "asof": "2026-12-19 14:25"
+      "price": 81.24,
+      "change": 0.55,
+      "change_pct": 0.68,
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "USDCNH",
       "name_en": "USD / offshore CNY",
       "name_zh": "美元兑离岸人民币",
       "region": "fx",
-      "price": 6.7122,
-      "change": -0.0011,
-      "change_pct": -0.02,
-      "asof": "2026-12-19 14:25"
+      "price": 6.7095,
+      "change": -0.0027,
+      "change_pct": -0.04,
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "UDI",
       "name_en": "US Dollar Index",
       "name_zh": "美元指数",
       "region": "fx",
-      "price": 106.44,
-      "change": 0.37,
-      "change_pct": 0.35,
-      "asof": "2026-12-19 14:25"
+      "price": 106.28,
+      "change": -0.17,
+      "change_pct": -0.16,
+      "asof": "2026-12-21 08:35"
     }
   ],
   "etfs": [
@@ -183,50 +183,50 @@
       "name_en": "CSI 300 ETF (China)",
       "name_zh": "沪深300ETF",
       "region": "etf",
-      "price": 4.078,
-      "change": 0.009,
-      "change_pct": 0.22,
-      "asof": "2026-12-19 14:25"
+      "price": 4.486,
+      "change": 0.408,
+      "change_pct": 10.0,
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "510050",
       "name_en": "SSE 50 ETF (China)",
       "name_zh": "上证50ETF",
       "region": "etf",
-      "price": 2.856,
-      "change": 0.015,
-      "change_pct": 0.53,
-      "asof": "2026-12-19 14:25"
+      "price": 3.142,
+      "change": 0.286,
+      "change_pct": 10.01,
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "159915",
       "name_en": "ChiNext ETF (China)",
       "name_zh": "创业板ETF",
       "region": "etf",
-      "price": 2.352,
-      "change": -0.031,
-      "change_pct": -1.3,
-      "asof": "2026-12-19 14:25"
+      "price": 2.822,
+      "change": 0.47,
+      "change_pct": 19.98,
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "511010",
       "name_en": "CGB ETF (China)",
       "name_zh": "国债ETF",
       "region": "etf",
-      "price": 142.013,
-      "change": -0.127,
-      "change_pct": -0.09,
-      "asof": "2026-12-19 14:25"
+      "price": 156.214,
+      "change": 14.201,
+      "change_pct": 10.0,
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "518880",
       "name_en": "Gold ETF (China)",
       "name_zh": "黄金ETF",
       "region": "etf",
-      "price": 7.523,
-      "change": -0.034,
-      "change_pct": -0.45,
-      "asof": "2026-12-19 14:25"
+      "price": 8.252,
+      "change": 0.729,
+      "change_pct": 9.69,
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "QQQ",
@@ -236,7 +236,7 @@
       "price": 677.9,
       "change": 10.51,
       "change_pct": 1.57,
-      "asof": "2026-12-19 14:25"
+      "asof": "2026-12-21 08:35"
     },
     {
       "id": "TLT",
@@ -246,7 +246,7 @@
       "price": 80.34,
       "change": 0.086,
       "change_pct": 0.11,
-      "asof": "2026-12-19 14:25"
+      "asof": "2026-12-21 08:35"
     }
   ],
   "fred": [
@@ -2260,10 +2260,6 @@
       "change_pct_5d": -0.995,
       "history": [
         {
-          "d": "2026-12-04",
-          "v": 0.6568
-        },
-        {
           "d": "2026-12-07",
           "v": 0.6592
         },
@@ -2315,10 +2311,6 @@
       "change_pct_1d": -0.019,
       "change_pct_5d": 0.347,
       "history": [
-        {
-          "d": "2026-12-04",
-          "v": 6.6706
-        },
         {
           "d": "2026-12-07",
           "v": 6.6657
@@ -2372,10 +2364,6 @@
       "change_pct_5d": -1.072,
       "history": [
         {
-          "d": "2026-12-04",
-          "v": 1.0801
-        },
-        {
           "d": "2026-12-07",
           "v": 1.0865
         },
@@ -2428,10 +2416,6 @@
       "change_pct_5d": -1.235,
       "history": [
         {
-          "d": "2026-12-04",
-          "v": 1.2949
-        },
-        {
           "d": "2026-12-07",
           "v": 1.2985
         },
@@ -2483,10 +2467,6 @@
       "change_pct_1d": 0.192,
       "change_pct_5d": 0.186,
       "history": [
-        {
-          "d": "2026-12-04",
-          "v": 161.05
-        },
         {
           "d": "2026-12-07",
           "v": 160.43

@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-19 15:06",
+  "asof": "2026-12-21 08:56",
   "source_en": "Eastmoney historical K-line (5d/20d close-to-close)",
   "source_zh": "东方财富历史K线（5日/20日收盘价对比）",
   "data": {
@@ -10,8 +10,8 @@
       "asof": "2026-12-18"
     },
     "NDX.GI": {
-      "chg5d": 5.51,
-      "chg20d": 4.23,
+      "chg5d": 0.46,
+      "chg20d": -6.0,
       "secid": "100.NDX",
       "asof": "2026-12-18"
     },
@@ -22,8 +22,8 @@
       "asof": "2026-12-18"
     },
     "GDAXI.GI": {
-      "chg5d": 0.59,
-      "chg20d": 2.67,
+      "chg5d": -0.37,
+      "chg20d": 4.29,
       "secid": "100.GDAXI",
       "asof": "2026-12-18"
     },
@@ -40,10 +40,10 @@
       "asof": "2026-12-18"
     },
     "N225.GI": {
-      "chg5d": 5.07,
-      "chg20d": 1.75,
+      "chg5d": 3.79,
+      "chg20d": 7.92,
       "secid": "100.N225",
-      "asof": "2026-12-18"
+      "asof": "2026-12-21"
     },
     "TOPIX.T": {
       "chg5d": null,
@@ -52,10 +52,10 @@
       "asof": null
     },
     "KS11.GI": {
-      "chg5d": 1.7,
-      "chg20d": 5.76,
+      "chg5d": 0.73,
+      "chg20d": 9.77,
       "secid": "100.KS11",
-      "asof": "2026-12-18"
+      "asof": "2026-12-21"
     },
     "NIFTY.GI": {
       "chg5d": null,
@@ -64,178 +64,178 @@
       "asof": null
     },
     "000001.SH": {
-      "chg5d": -0.26,
-      "chg20d": 2.43,
+      "chg5d": 4.92,
+      "chg20d": 7.6,
       "secid": "1.000001",
-      "asof": "2026-12-18"
+      "asof": "2026-12-19"
     },
     "000300.SH": {
-      "chg5d": 0.02,
-      "chg20d": 0.91,
+      "chg5d": 6.8,
+      "chg20d": 7.65,
       "secid": "1.000300",
-      "asof": "2026-12-18"
+      "asof": "2026-12-19"
     },
     "000905.SH": {
-      "chg5d": -0.14,
-      "chg20d": 7.86,
+      "chg5d": 6.2,
+      "chg20d": 12.4,
       "secid": "1.000905",
-      "asof": "2026-12-18"
+      "asof": "2026-12-19"
     },
     "000852.SH": {
-      "chg5d": null,
-      "chg20d": null,
+      "chg5d": 5.6,
+      "chg20d": 11.48,
       "secid": "1.000852",
-      "asof": null
+      "asof": "2026-12-19"
     },
     "932000.CSI": {
-      "chg5d": null,
-      "chg20d": null,
+      "chg5d": -0.16,
+      "chg20d": 4.31,
       "secid": "2.932000",
-      "asof": null
+      "asof": "2026-12-18"
     },
     "399006.SZ": {
-      "chg5d": null,
-      "chg20d": null,
+      "chg5d": 13.58,
+      "chg20d": 19.72,
       "secid": "0.399006",
-      "asof": null
+      "asof": "2026-12-19"
     },
     "000688.SH": {
-      "chg5d": null,
-      "chg20d": null,
+      "chg5d": 12.42,
+      "chg20d": 23.41,
       "secid": "1.000688",
-      "asof": null
+      "asof": "2026-12-19"
     },
     "HSI.HK": {
-      "chg5d": null,
-      "chg20d": null,
+      "chg5d": -10.39,
+      "chg20d": -6.96,
       "secid": "100.HSI",
-      "asof": null
+      "asof": "2026-12-18"
     },
     "HSTECH.HK": {
-      "chg5d": null,
-      "chg20d": null,
+      "chg5d": -0.21,
+      "chg20d": 1.18,
       "secid": "124.HSTECH",
-      "asof": null
+      "asof": "2026-12-18"
     },
     "HSCE.HK": {
-      "chg5d": null,
-      "chg20d": null,
+      "chg5d": -9.08,
+      "chg20d": -5.39,
       "secid": "100.HSCEI",
-      "asof": null
+      "asof": "2026-12-18"
     },
     "300078": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 16.94,
+      "chg20d": 26.91,
+      "secid": "0.300078",
+      "asof": "2026-12-19"
     },
     "300086": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 14.52,
+      "chg20d": 40.25,
+      "secid": "0.300086",
+      "asof": "2026-12-19"
     },
     "300056": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 9.42,
+      "chg20d": 24.2,
+      "secid": "0.300056",
+      "asof": "2026-12-19"
     },
     "300518": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 40.42,
+      "chg20d": 50.72,
+      "secid": "0.300518",
+      "asof": "2026-12-19"
     },
     "301030": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 18.33,
+      "chg20d": 8.23,
+      "secid": "0.301030",
+      "asof": "2026-12-19"
     },
     "300730": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 29.35,
+      "chg20d": 46.24,
+      "secid": "0.300730",
+      "asof": "2026-12-19"
     },
     "300050": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 27.69,
+      "chg20d": 57.39,
+      "secid": "0.300050",
+      "asof": "2026-12-19"
     },
     "002514": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": -12.5,
+      "chg20d": -6.67,
+      "secid": "0.002514",
+      "asof": "2026-12-19"
     },
     "000010": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 23.71,
+      "chg20d": 10.09,
+      "secid": "0.000010",
+      "asof": "2026-12-19"
     },
     "600868": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 13.19,
+      "chg20d": 12.71,
+      "secid": "1.600868",
+      "asof": "2026-12-19"
     },
     "300081": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": -23.71,
+      "chg20d": -24.23,
+      "secid": "0.300081",
+      "asof": "2026-12-19"
     },
     "300427": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": -5.02,
+      "chg20d": 13.36,
+      "secid": "0.300427",
+      "asof": "2026-12-19"
     },
     "688130": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": -59.15,
+      "chg20d": -57.17,
+      "secid": "1.688130",
+      "asof": "2026-12-19"
     },
     "301287": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 23.66,
+      "chg20d": 56.38,
+      "secid": "0.301287",
+      "asof": "2026-12-19"
     },
     "300044": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": -20.66,
+      "chg20d": -80.95,
+      "secid": "0.300044",
+      "asof": "2026-12-19"
     },
     "601398": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 7.5,
+      "chg20d": 4.92,
+      "secid": "1.601398",
+      "asof": "2026-12-19"
     },
     "601939": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": -2.28,
+      "chg20d": -5.09,
+      "secid": "1.601939",
+      "asof": "2026-12-19"
     },
     "688825": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 17.32,
+      "chg20d": 29.97,
+      "secid": "1.688825",
+      "asof": "2026-12-19"
     },
     "601288": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 4.82,
+      "chg20d": 0.0,
+      "secid": "1.601288",
+      "asof": "2026-12-19"
     },
     "601857": {
       "chg5d": 12.44,
@@ -244,10 +244,10 @@
       "asof": "2026-12-19"
     },
     "600941": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": -1.51,
+      "chg20d": -3.94,
+      "secid": "1.600941",
+      "asof": "2026-12-19"
     },
     "601988": {
       "chg5d": 6.82,
@@ -256,52 +256,52 @@
       "asof": "2026-12-19"
     },
     "600519": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 3.37,
+      "chg20d": 10.9,
+      "secid": "1.600519",
+      "asof": "2026-12-19"
     },
     "600938": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": -0.47,
+      "chg20d": -1.19,
+      "secid": "1.600938",
+      "asof": "2026-12-19"
     },
     "601088": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 9.0,
+      "chg20d": 7.74,
+      "secid": "1.601088",
+      "asof": "2026-12-19"
     },
     "JUNS": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 245.95,
+      "chg20d": 110.53,
+      "secid": "105.JUNS",
+      "asof": "2026-12-18"
     },
     "BDRX": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": -23.31,
+      "chg20d": 11.55,
+      "secid": "105.BDRX",
+      "asof": "2026-12-18"
     },
     "BGLC": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 115.09,
+      "chg20d": 55.31,
+      "secid": "105.BGLC",
+      "asof": "2026-12-18"
     },
     "EUDA": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 77.73,
+      "chg20d": -73.97,
+      "secid": "105.EUDA",
+      "asof": "2026-12-18"
     },
     "NWCL": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 69.86,
+      "chg20d": -15.88,
+      "secid": "105.NWCL",
+      "asof": "2026-12-18"
     },
     "LIS": {
       "chg5d": null,
@@ -310,82 +310,82 @@
       "asof": null
     },
     "TKLF": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 70.54,
+      "chg20d": 52.78,
+      "secid": "105.TKLF",
+      "asof": "2026-12-18"
     },
     "CABO": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": -5.1,
+      "chg20d": 37.45,
+      "secid": "106.CABO",
+      "asof": "2026-12-18"
     },
     "ZDGE": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 28.63,
+      "chg20d": 13.58,
+      "secid": "107.ZDGE",
+      "asof": "2026-12-18"
     },
     "AIFC": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 70.24,
+      "chg20d": -55.86,
+      "secid": "105.AIFC",
+      "asof": "2026-12-18"
     },
     "HCAI": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": -94.25,
+      "chg20d": -94.14,
+      "secid": "105.HCAI",
+      "asof": "2026-12-18"
     },
     "FFTT": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": -91.79,
+      "chg20d": -85.9,
+      "secid": "105.FFTT",
+      "asof": "2026-12-18"
     },
     "TROO": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": -71.14,
+      "chg20d": -53.6,
+      "secid": "105.TROO",
+      "asof": "2026-12-18"
     },
     "EJH": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": -76.6,
+      "chg20d": -78.09,
+      "secid": "105.EJH",
+      "asof": "2026-12-18"
     },
     "MODD": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": -48.95,
+      "chg20d": -59.89,
+      "secid": "105.MODD",
+      "asof": "2026-12-18"
     },
     "AAPL": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": -0.25,
+      "chg20d": -4.17,
+      "secid": "105.AAPL",
+      "asof": "2026-12-18"
     },
     "GOOGL": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 5.08,
+      "chg20d": 0.1,
+      "secid": "105.GOOGL",
+      "asof": "2026-12-18"
     },
     "GOOG": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 5.19,
+      "chg20d": -0.13,
+      "secid": "105.GOOG",
+      "asof": "2026-12-18"
     },
     "NVDA": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 10.82,
+      "chg20d": -6.3,
+      "secid": "105.NVDA",
+      "asof": "2026-12-18"
     },
     "MSFT": {
       "chg5d": 2.8,
@@ -394,16 +394,16 @@
       "asof": "2026-12-18"
     },
     "AMZN": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 4.75,
+      "chg20d": -1.25,
+      "secid": "105.AMZN",
+      "asof": "2026-12-18"
     },
     "SPCX": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 6.39,
+      "chg20d": 7.32,
+      "secid": "105.SPCX",
+      "asof": "2026-12-18"
     },
     "ANT": {
       "chg5d": null,
@@ -412,73 +412,21 @@
       "asof": null
     },
     "AVGO": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 11.43,
+      "chg20d": 10.45,
+      "secid": "105.AVGO",
+      "asof": "2026-12-18"
     },
     "META": {
-      "chg5d": null,
-      "chg20d": null,
-      "secid": null,
-      "asof": null
+      "chg5d": 3.69,
+      "chg20d": 15.69,
+      "secid": "105.META",
+      "asof": "2026-12-18"
     }
   },
   "failed": [
-    "000852.SH",
-    "932000.CSI",
-    "399006.SZ",
-    "000688.SH",
-    "HSI.HK",
-    "HSTECH.HK",
-    "HSCE.HK",
-    "300078",
-    "300086",
-    "300056",
-    "300518",
-    "301030",
-    "300730",
-    "300050",
-    "002514",
-    "000010",
-    "600868",
-    "300081",
-    "300427",
-    "688130",
-    "301287",
-    "300044",
-    "601398",
-    "601939",
-    "688825",
-    "601288",
-    "600941",
-    "600519",
-    "600938",
-    "601088",
-    "JUNS",
-    "BDRX",
-    "BGLC",
-    "EUDA",
-    "NWCL",
     "LIS",
-    "TKLF",
-    "CABO",
-    "ZDGE",
-    "AIFC",
-    "HCAI",
-    "FFTT",
-    "TROO",
-    "EJH",
-    "MODD",
-    "AAPL",
-    "GOOGL",
-    "GOOG",
-    "NVDA",
-    "AMZN",
-    "SPCX",
     "ANT",
-    "AVGO",
-    "META",
     "TOPIX.T",
     "NIFTY.GI"
   ]
