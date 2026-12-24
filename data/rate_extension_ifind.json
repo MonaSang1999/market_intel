@@ -1,6 +1,6 @@
 {
   "_note": "央行利率线尾部补全数据，由 iFinD 官方序列查询后落地（iFinD 为 MCP 工具，无公开 REST 供 Python 直连）。每次 iFinD 刷新时应同步更新本文件。所有数值为真实官方观测，无估算。",
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "series": {
     "ECB / Euro area": {
       "source": "Euribor 3M (European Banking Federation via iFinD)",
@@ -12,7 +12,7 @@
       },
       "method": "direct",
       "monthly": {
-        "2026-12": 2.915
+        "2026-12": 2.939
       }
     },
     "BoJ / Japan": {
