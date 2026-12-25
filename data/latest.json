@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:27:21+08:00",
+  "generated_at": "2026-12-25T08:35:55+08:00",
   "timezone": "Asia/Shanghai",
   "sources": [
     {
@@ -39,60 +39,60 @@
       "name_en": "Dow Jones Industrial Average",
       "name_zh": "道琼斯工业平均指数",
       "region": "us",
-      "price": 50106.46,
-      "change": 325.23,
-      "change_pct": 0.65,
-      "asof": "2026-12-24 10:27"
+      "price": 50539.15,
+      "change": 432.69,
+      "change_pct": 0.86,
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "NDX",
       "name_en": "Nasdaq 100",
       "name_zh": "纳斯达克100指数",
       "region": "us",
-      "price": 25028.96,
-      "change": 282.98,
-      "change_pct": 1.14,
-      "asof": "2026-12-24 10:27"
+      "price": 25187.15,
+      "change": 158.19,
+      "change_pct": 0.63,
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "SPX",
       "name_en": "S&P 500",
       "name_zh": "标普500指数",
       "region": "us",
-      "price": 7378.44,
-      "change": 60.37,
-      "change_pct": 0.82,
-      "asof": "2026-12-24 10:27"
+      "price": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71,
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "N225",
       "name_en": "Nikkei 225",
       "name_zh": "日经225指数",
       "region": "asia",
-      "price": 60514.0,
-      "change": 317.37,
-      "change_pct": 0.53,
-      "asof": "2026-12-24 10:27"
+      "price": 60345.17,
+      "change": -270.22,
+      "change_pct": -0.45,
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "HSI",
       "name_en": "Hang Seng Index",
       "name_zh": "恒生指数",
       "region": "asia",
-      "price": 22587.94,
-      "change": -5.55,
-      "change_pct": -0.02,
-      "asof": "2026-12-24 10:27"
+      "price": 22697.41,
+      "change": 103.92,
+      "change_pct": 0.46,
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "FTSE",
       "name_en": "FTSE 100",
       "name_zh": "英国富时100指数",
       "region": "europe",
-      "price": 10907.42,
-      "change": 105.1,
-      "change_pct": 0.97,
-      "asof": "2026-12-24 10:27"
+      "price": 10946.32,
+      "change": 38.9,
+      "change_pct": 0.36,
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "GDAXI",
@@ -102,37 +102,37 @@
       "price": 26305.62,
       "change": 365.69,
       "change_pct": 1.41,
-      "asof": "2026-12-24 10:27"
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "000001",
       "name_en": "Shanghai Composite",
       "name_zh": "上证指数",
       "region": "asia",
-      "price": 3571.33,
-      "change": -7.3,
-      "change_pct": -0.2,
-      "asof": "2026-12-24 10:27"
+      "price": 3583.72,
+      "change": 5.09,
+      "change_pct": 0.14,
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "399001",
       "name_en": "Shenzhen Component",
       "name_zh": "深证成指",
       "region": "asia",
-      "price": 10445.95,
-      "change": 8.66,
-      "change_pct": 0.08,
-      "asof": "2026-12-24 10:27"
+      "price": 9924.58,
+      "change": -512.71,
+      "change_pct": -4.91,
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "399006",
       "name_en": "ChiNext",
       "name_zh": "创业板指",
       "region": "asia",
-      "price": 2236.57,
-      "change": 9.24,
-      "change_pct": 0.41,
-      "asof": "2026-12-24 10:27"
+      "price": 1801.2,
+      "change": -426.13,
+      "change_pct": -19.13,
+      "asof": "2026-12-25 08:36"
     }
   ],
   "assets": [
@@ -141,40 +141,40 @@
       "name_en": "COMEX Gold",
       "name_zh": "COMEX黄金",
       "region": "commodity",
-      "price": 3639.2,
-      "change": 20.6,
-      "change_pct": 0.57,
-      "asof": "2026-12-24 10:27"
+      "price": 3651.5,
+      "change": 32.9,
+      "change_pct": 0.91,
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "CL00Y",
       "name_en": "NYMEX WTI Crude",
       "name_zh": "WTI原油",
       "region": "commodity",
-      "price": 81.24,
-      "change": -0.05,
-      "change_pct": -0.06,
-      "asof": "2026-12-24 10:27"
+      "price": 80.63,
+      "change": -0.66,
+      "change_pct": -0.81,
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "USDCNH",
       "name_en": "USD / offshore CNY",
       "name_zh": "美元兑离岸人民币",
       "region": "fx",
-      "price": 6.6941,
-      "change": -0.015,
-      "change_pct": -0.22,
-      "asof": "2026-12-24 10:27"
+      "price": 6.6809,
+      "change": 0.001,
+      "change_pct": 0.01,
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "UDI",
       "name_en": "US Dollar Index",
       "name_zh": "美元指数",
       "region": "fx",
-      "price": 106.2,
-      "change": -0.13,
-      "change_pct": -0.12,
-      "asof": "2026-12-24 10:27"
+      "price": 106.11,
+      "change": -0.02,
+      "change_pct": -0.02,
+      "asof": "2026-12-25 08:36"
     }
   ],
   "etfs": [
@@ -183,60 +183,60 @@
       "name_en": "CSI 300 ETF (China)",
       "name_zh": "沪深300ETF",
       "region": "etf",
-      "price": 3.999,
-      "change": -0.004,
-      "change_pct": -0.1,
-      "asof": "2026-12-24 10:27"
+      "price": 4.006,
+      "change": 0.003,
+      "change_pct": 0.07,
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "510050",
       "name_en": "SSE 50 ETF (China)",
       "name_zh": "上证50ETF",
       "region": "etf",
-      "price": 2.826,
-      "change": -0.012,
-      "change_pct": -0.42,
-      "asof": "2026-12-24 10:27"
+      "price": 2.83,
+      "change": -0.008,
+      "change_pct": -0.28,
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "159915",
       "name_en": "ChiNext ETF (China)",
       "name_zh": "创业板ETF",
       "region": "etf",
-      "price": 3.017,
-      "change": -0.118,
-      "change_pct": -3.76,
-      "asof": "2026-12-24 10:27"
+      "price": 3.095,
+      "change": -0.04,
+      "change_pct": -1.28,
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "518880",
       "name_en": "Gold ETF (China)",
       "name_zh": "黄金ETF",
       "region": "etf",
-      "price": 7.418,
-      "change": 0.043,
-      "change_pct": 0.58,
-      "asof": "2026-12-24 10:27"
+      "price": 7.471,
+      "change": 0.096,
+      "change_pct": 1.3,
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "QQQ",
       "name_en": "Invesco QQQ Trust",
       "name_zh": "纳斯达克100ETF（美国）",
       "region": "etf",
-      "price": 677.26,
-      "change": 8.07,
-      "change_pct": 1.21,
-      "asof": "2026-12-24 10:27"
+      "price": 680.84,
+      "change": 3.58,
+      "change_pct": 0.53,
+      "asof": "2026-12-25 08:36"
     },
     {
       "id": "TLT",
       "name_en": "iShares 20+Y Treasury",
       "name_zh": "美国20年期国债ETF",
       "region": "etf",
-      "price": 79.89,
-      "change": 0.01,
-      "change_pct": 0.01,
-      "asof": "2026-12-24 10:27"
+      "price": 79.67,
+      "change": -0.22,
+      "change_pct": -0.28,
+      "asof": "2026-12-25 08:36"
     }
   ],
   "fred": [
@@ -507,14 +507,10 @@
     {
       "id": "DFEDTARU",
       "value": 4.25,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "prev": 4.25,
       "change": 0.0,
       "history": [
-        {
-          "d": "2026-11-24",
-          "v": 4.0
-        },
         {
           "d": "2026-11-25",
           "v": 4.0
@@ -630,6 +626,10 @@
         {
           "d": "2026-12-23",
           "v": 4.25
+        },
+        {
+          "d": "2026-12-24",
+          "v": 4.25
         }
       ],
       "name_en": "Fed Funds Target",
@@ -638,15 +638,11 @@
     },
     {
       "id": "VIXCLS",
-      "value": 17.35,
-      "date": "2026-12-22",
-      "prev": 17.0,
-      "change": 0.35,
+      "value": 15.68,
+      "date": "2026-12-23",
+      "prev": 17.35,
+      "change": -1.67,
       "history": [
-        {
-          "d": "2026-11-11",
-          "v": 17.49
-        },
         {
           "d": "2026-11-12",
           "v": 18.7
@@ -762,6 +758,10 @@
         {
           "d": "2026-12-22",
           "v": 17.35
+        },
+        {
+          "d": "2026-12-23",
+          "v": 15.68
         }
       ],
       "name_en": "VIX Volatility Index",
@@ -770,15 +770,11 @@
     },
     {
       "id": "BAMLC0A0CM",
-      "value": 0.97,
-      "date": "2026-12-22",
-      "prev": 0.96,
-      "change": 0.01,
+      "value": 0.96,
+      "date": "2026-12-23",
+      "prev": 0.97,
+      "change": -0.01,
       "history": [
-        {
-          "d": "2026-11-11",
-          "v": 0.9
-        },
         {
           "d": "2026-11-12",
           "v": 0.89
@@ -894,6 +890,10 @@
         {
           "d": "2026-12-22",
           "v": 0.97
+        },
+        {
+          "d": "2026-12-23",
+          "v": 0.96
         }
       ],
       "name_en": "IG Credit Spread",
@@ -902,15 +902,11 @@
     },
     {
       "id": "BAMLH0A0HYM2",
-      "value": 3.58,
-      "date": "2026-12-22",
-      "prev": 3.57,
-      "change": 0.01,
+      "value": 3.55,
+      "date": "2026-12-23",
+      "prev": 3.58,
+      "change": -0.03,
       "history": [
-        {
-          "d": "2026-11-11",
-          "v": 3.3
-        },
         {
           "d": "2026-11-12",
           "v": 3.2
@@ -1026,6 +1022,10 @@
         {
           "d": "2026-12-22",
           "v": 3.58
+        },
+        {
+          "d": "2026-12-23",
+          "v": 3.55
         }
       ],
       "name_en": "HY Credit Spread",
@@ -1791,15 +1791,11 @@
     },
     {
       "id": "NASDAQCOM",
-      "value": 24745.98,
-      "date": "2026-12-22",
-      "prev": 25017.28,
-      "change": -271.3,
+      "value": 25028.96,
+      "date": "2026-12-23",
+      "prev": 24745.98,
+      "change": 282.98,
       "history": [
-        {
-          "d": "2026-11-10",
-          "v": 25065.87
-        },
         {
           "d": "2026-11-11",
           "v": 25466.19
@@ -1915,6 +1911,10 @@
         {
           "d": "2026-12-22",
           "v": 24745.98
+        },
+        {
+          "d": "2026-12-23",
+          "v": 25028.96
         }
       ],
       "name_en": "Nasdaq Composite",
@@ -1923,15 +1923,11 @@
     },
     {
       "id": "DJIA",
-      "value": 50106.46,
-      "date": "2026-12-23",
-      "prev": 49781.23,
-      "change": 325.23,
+      "value": 50539.15,
+      "date": "2026-12-24",
+      "prev": 50106.46,
+      "change": 432.69,
       "history": [
-        {
-          "d": "2026-11-11",
-          "v": 52486.49
-        },
         {
           "d": "2026-11-12",
           "v": 52297.09
@@ -2047,6 +2043,10 @@
         {
           "d": "2026-12-23",
           "v": 50106.46
+        },
+        {
+          "d": "2026-12-24",
+          "v": 50539.15
         }
       ],
       "name_en": "Dow Jones (FRED)",
@@ -2055,15 +2055,11 @@
     },
     {
       "id": "NIKKEI225",
-      "value": 60196.63,
-      "date": "2026-12-23",
-      "prev": 61013.6,
-      "change": -816.97,
+      "value": 60615.39,
+      "date": "2026-12-24",
+      "prev": 60196.63,
+      "change": 418.76,
       "history": [
-        {
-          "d": "2026-11-11",
-          "v": 61248.59
-        },
         {
           "d": "2026-11-12",
           "v": 60819.36
@@ -2179,6 +2175,10 @@
         {
           "d": "2026-12-23",
           "v": 60196.63
+        },
+        {
+          "d": "2026-12-24",
+          "v": 60615.39
         }
       ],
       "name_en": "Nikkei 225 (FRED)",
@@ -2227,16 +2227,12 @@
       "id": "AUD",
       "name_en": "AUD / USD",
       "name_zh": "澳元兑美元",
-      "value": 0.6496,
-      "date": "2026-12-23",
+      "value": 0.6517,
+      "date": "2026-12-24",
       "base": "USD",
-      "change_pct_1d": 0.015,
-      "change_pct_5d": 1.484,
+      "change_pct_1d": 0.323,
+      "change_pct_5d": 1.196,
       "history": [
-        {
-          "d": "2026-12-10",
-          "v": 0.6585
-        },
         {
           "d": "2026-12-11",
           "v": 0.6533
@@ -2272,6 +2268,10 @@
         {
           "d": "2026-12-23",
           "v": 0.6496
+        },
+        {
+          "d": "2026-12-24",
+          "v": 0.6517
         }
       ]
     },
@@ -2279,16 +2279,12 @@
       "id": "CNY",
       "name_en": "USD / CNY",
       "name_zh": "美元兑人民币",
-      "value": 6.703,
-      "date": "2026-12-23",
+      "value": 6.6791,
+      "date": "2026-12-24",
       "base": "USD",
-      "change_pct_1d": -0.052,
-      "change_pct_5d": -0.131,
+      "change_pct_1d": -0.357,
+      "change_pct_5d": -0.388,
       "history": [
-        {
-          "d": "2026-12-10",
-          "v": 6.6722
-        },
         {
           "d": "2026-12-11",
           "v": 6.6806
@@ -2324,6 +2320,10 @@
         {
           "d": "2026-12-23",
           "v": 6.703
+        },
+        {
+          "d": "2026-12-24",
+          "v": 6.6791
         }
       ]
     },
@@ -2331,16 +2331,12 @@
       "id": "EUR",
       "name_en": "EUR / USD",
       "name_zh": "欧元兑美元",
-      "value": 1.0678,
-      "date": "2026-12-23",
+      "value": 1.0695,
+      "date": "2026-12-24",
       "base": "USD",
-      "change_pct_1d": -0.112,
-      "change_pct_5d": -0.243,
+      "change_pct_1d": 0.159,
+      "change_pct_5d": -0.149,
       "history": [
-        {
-          "d": "2026-12-10",
-          "v": 1.0855
-        },
         {
           "d": "2026-12-11",
           "v": 1.082
@@ -2376,6 +2372,10 @@
         {
           "d": "2026-12-23",
           "v": 1.0678
+        },
+        {
+          "d": "2026-12-24",
+          "v": 1.0695
         }
       ]
     },
@@ -2383,16 +2383,12 @@
       "id": "GBP",
       "name_en": "GBP / USD",
       "name_zh": "英镑兑美元",
-      "value": 1.2762,
-      "date": "2026-12-23",
+      "value": 1.2775,
+      "date": "2026-12-24",
       "base": "USD",
-      "change_pct_1d": -0.188,
-      "change_pct_5d": 0.016,
+      "change_pct_1d": 0.102,
+      "change_pct_5d": 0.008,
       "history": [
-        {
-          "d": "2026-12-10",
-          "v": 1.3013
-        },
         {
           "d": "2026-12-11",
           "v": 1.2957
@@ -2428,6 +2424,10 @@
         {
           "d": "2026-12-23",
           "v": 1.2762
+        },
+        {
+          "d": "2026-12-24",
+          "v": 1.2775
         }
       ]
     },
@@ -2435,16 +2435,12 @@
       "id": "JPY",
       "name_en": "USD / JPY",
       "name_zh": "美元兑日元",
-      "value": 161.76,
-      "date": "2026-12-23",
+      "value": 161.95,
+      "date": "2026-12-24",
       "base": "USD",
-      "change_pct_1d": 0.049,
-      "change_pct_5d": -0.154,
+      "change_pct_1d": 0.117,
+      "change_pct_5d": 0.471,
       "history": [
-        {
-          "d": "2026-12-10",
-          "v": 161.2
-        },
         {
           "d": "2026-12-11",
           "v": 161.2
@@ -2480,6 +2476,10 @@
         {
           "d": "2026-12-23",
           "v": 161.76
+        },
+        {
+          "d": "2026-12-24",
+          "v": 161.95
         }
       ]
     }
@@ -3782,58 +3782,58 @@
       "points": [
         {
           "tenor": "1M",
-          "value": 0.9273,
-          "date": "2026-12-23"
+          "value": 0.8984,
+          "date": "2026-12-24"
         },
         {
           "tenor": "3M",
-          "value": 0.9759,
-          "date": "2026-12-23"
+          "value": 0.9631,
+          "date": "2026-12-24"
         },
         {
           "tenor": "6M",
-          "value": 1.0403,
-          "date": "2026-12-23"
+          "value": 1.0425,
+          "date": "2026-12-24"
         },
         {
           "tenor": "1Y",
-          "value": 1.0424,
-          "date": "2026-12-23"
+          "value": 1.0431,
+          "date": "2026-12-24"
         },
         {
           "tenor": "2Y",
-          "value": 1.1054,
-          "date": "2026-12-23"
+          "value": 1.1195,
+          "date": "2026-12-24"
         },
         {
           "tenor": "3Y",
-          "value": 1.1168,
-          "date": "2026-12-23"
+          "value": 1.1208,
+          "date": "2026-12-24"
         },
         {
           "tenor": "5Y",
-          "value": 1.2756,
-          "date": "2026-12-23"
+          "value": 1.2752,
+          "date": "2026-12-24"
         },
         {
           "tenor": "7Y",
-          "value": 1.3453,
-          "date": "2026-12-23"
+          "value": 1.348,
+          "date": "2026-12-24"
         },
         {
           "tenor": "10Y",
-          "value": 1.5211,
-          "date": "2026-12-23"
+          "value": 1.5367,
+          "date": "2026-12-24"
         },
         {
           "tenor": "20Y",
-          "value": 1.9425,
-          "date": "2026-12-23"
+          "value": 1.9495,
+          "date": "2026-12-24"
         },
         {
           "tenor": "30Y",
-          "value": 1.94,
-          "date": "2026-12-23"
+          "value": 1.948,
+          "date": "2026-12-24"
         }
       ]
     },
@@ -3849,7 +3849,7 @@
         },
         {
           "tenor": "6M",
-          "value": 2.96975,
+          "value": 2.9301,
           "date": "2026-12-22"
         },
         {
@@ -3901,52 +3901,52 @@
       "points": [
         {
           "tenor": "3M",
-          "value": 1.368,
+          "value": 1.324,
           "date": "2026-12-24"
         },
         {
           "tenor": "6M",
-          "value": 1.448,
+          "value": 1.446,
           "date": "2026-12-24"
         },
         {
           "tenor": "1Y",
-          "value": 1.796,
+          "value": 1.818,
           "date": "2026-12-24"
         },
         {
           "tenor": "2Y",
-          "value": 1.879,
+          "value": 1.888,
           "date": "2026-12-24"
         },
         {
           "tenor": "3Y",
-          "value": 1.995,
+          "value": 2.01,
           "date": "2026-12-24"
         },
         {
           "tenor": "5Y",
-          "value": 2.146,
+          "value": 2.159,
           "date": "2026-12-24"
         },
         {
           "tenor": "7Y",
-          "value": 2.511,
+          "value": 2.512,
           "date": "2026-12-24"
         },
         {
           "tenor": "10Y",
-          "value": 2.727,
+          "value": 2.733,
           "date": "2026-12-24"
         },
         {
           "tenor": "20Y",
-          "value": 3.641,
+          "value": 3.654,
           "date": "2026-12-24"
         },
         {
           "tenor": "30Y",
-          "value": 3.979,
+          "value": 3.995,
           "date": "2026-12-24"
         }
       ]

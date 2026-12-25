@@ -1,320 +1,365 @@
 {
-  "generated_at": "2026-12-24T10:37:26+08:00",
+  "generated_at": "2026-12-25T08:44:27+08:00",
   "movers": {
     "cn_gainers": [
       {
-        "code": "300394",
-        "name": "天孚通信",
-        "name_en": "天孚通信",
-        "name_zh": "天孚通信",
-        "price": 160.22,
+        "code": "688265",
+        "name": "南模生物",
+        "name_en": "南模生物",
+        "name_zh": "南模生物",
+        "price": 47.56,
+        "change_pct": 20.01,
+        "mktcap": 3707944678
+      },
+      {
+        "code": "301261",
+        "name": "恒工精密",
+        "name_en": "恒工精密",
+        "name_zh": "恒工精密",
+        "price": 88.2,
         "change_pct": 20.0,
-        "mktcap": 174580533500
+        "mktcap": 9309785449
       },
       {
-        "code": "300041",
-        "name": "回天新材",
-        "name_en": "回天新材",
-        "name_zh": "回天新材",
-        "price": 11.65,
-        "change_pct": 19.98,
-        "mktcap": 6517514410
+        "code": "301160",
+        "name": "翔楼新材",
+        "name_en": "翔楼新材",
+        "name_zh": "翔楼新材",
+        "price": 36.42,
+        "change_pct": 20.0,
+        "mktcap": 6148632395
       },
       {
-        "code": "300374",
-        "name": "中铁装配",
-        "name_en": "中铁装配",
-        "name_zh": "中铁装配",
-        "price": 9.55,
-        "change_pct": 19.97,
-        "mktcap": 2348462818
+        "code": "301550",
+        "name": "斯菱智驱",
+        "name_en": "斯菱智驱",
+        "name_zh": "斯菱智驱",
+        "price": 138.92,
+        "change_pct": 20.0,
+        "mktcap": 46586648350
       },
       {
-        "code": "688836",
-        "name": "宇树科技",
-        "name_en": "宇树科技",
-        "name_zh": "宇树科技",
-        "price": 739.1,
-        "change_pct": 10.32,
-        "mktcap": 298939593694
+        "code": "301119",
+        "name": "正强股份",
+        "name_en": "正强股份",
+        "name_zh": "正强股份",
+        "price": 32.36,
+        "change_pct": 19.99,
+        "mktcap": 4711616000
       },
       {
-        "code": "603122",
-        "name": "全天三九",
-        "name_en": "全天三九",
-        "name_zh": "全天三九",
-        "price": 12.06,
-        "change_pct": 10.04,
-        "mktcap": 4800514754
+        "code": "300488",
+        "name": "恒锋工具",
+        "name_en": "恒锋工具",
+        "name_zh": "恒锋工具",
+        "price": 48.21,
+        "change_pct": 19.15,
+        "mktcap": 9218754623
       },
       {
-        "code": "603348",
-        "name": "文灿股份",
-        "name_en": "文灿股份",
-        "name_zh": "文灿股份",
-        "price": 15.04,
-        "change_pct": 10.02,
-        "mktcap": 4729736968
+        "code": "300953",
+        "name": "震裕科技",
+        "name_en": "震裕科技",
+        "name_zh": "震裕科技",
+        "price": 120.25,
+        "change_pct": 17.88,
+        "mktcap": 29479636466
       },
       {
-        "code": "603976",
-        "name": "正川股份",
-        "name_en": "正川股份",
-        "name_zh": "正川股份",
-        "price": 21.2,
-        "change_pct": 10.02,
-        "mktcap": 3638228015
+        "code": "688343",
+        "name": "云天励飞-U",
+        "name_en": "云天励飞-U",
+        "name_zh": "云天励飞-U",
+        "price": 56.49,
+        "change_pct": 17.79,
+        "mktcap": 20560315627
       },
       {
-        "code": "600721",
-        "name": "*ST百花",
-        "name_en": "*ST百花",
-        "name_zh": "*ST百花",
-        "price": 9.01,
-        "change_pct": 10.01,
-        "mktcap": 3464774191
+        "code": "688433",
+        "name": "华曙高科",
+        "name_en": "华曙高科",
+        "name_zh": "华曙高科",
+        "price": 65.82,
+        "change_pct": 17.68,
+        "mktcap": 27398913845
       },
       {
-        "code": "603284",
-        "name": "林平发展",
-        "name_en": "林平发展",
-        "name_zh": "林平发展",
-        "price": 37.26,
-        "change_pct": 10.01,
-        "mktcap": 2809955448
-      },
-      {
-        "code": "600114",
-        "name": "东睦股份",
-        "name_en": "东睦股份",
-        "name_zh": "东睦股份",
-        "price": 23.09,
-        "change_pct": 10.0,
-        "mktcap": 15893505573
+        "code": "301229",
+        "name": "纽泰格",
+        "name_en": "纽泰格",
+        "name_zh": "纽泰格",
+        "price": 13.3,
+        "change_pct": 16.56,
+        "mktcap": 2432758395
       }
     ],
     "cn_losers": [
       {
-        "code": "301273",
-        "name": "瑞晨环保",
-        "name_en": "瑞晨环保",
-        "name_zh": "瑞晨环保",
-        "price": 32.23,
-        "change_pct": -20.0,
-        "mktcap": 3232620913
+        "code": "301639",
+        "name": "C优邦",
+        "name_en": "C优邦",
+        "name_zh": "C优邦",
+        "price": 64.0,
+        "change_pct": -22.72,
+        "mktcap": 6826666688
       },
       {
-        "code": "301075",
-        "name": "多瑞医药",
-        "name_en": "多瑞医药",
-        "name_zh": "多瑞医药",
-        "price": 30.02,
-        "change_pct": -19.99,
-        "mktcap": 2401600000
+        "code": "300056",
+        "name": "中创环保",
+        "name_en": "中创环保",
+        "name_zh": "中创环保",
+        "price": 9.38,
+        "change_pct": -19.97,
+        "mktcap": 3615900355
+      },
+      {
+        "code": "688130",
+        "name": "*ST晶华",
+        "name_en": "*ST晶华",
+        "name_zh": "*ST晶华",
+        "price": 2.79,
+        "change_pct": -18.42,
+        "mktcap": 337286152
+      },
+      {
+        "code": "300044",
+        "name": "*ST赛为",
+        "name_en": "*ST赛为",
+        "name_zh": "*ST赛为",
+        "price": 0.48,
+        "change_pct": -12.73,
+        "mktcap": 366657229
       },
       {
         "code": "688066",
-        "name": "航天宏图",
-        "name_en": "航天宏图",
-        "name_zh": "航天宏图",
-        "price": 0.67,
-        "change_pct": -16.25,
-        "mktcap": 205591872
-      },
-      {
-        "code": "600537",
-        "name": "亿晶光电",
-        "name_en": "亿晶光电",
-        "name_zh": "亿晶光电",
-        "price": 0.35,
-        "change_pct": -10.26,
-        "mktcap": 414300256
-      },
-      {
-        "code": "600439",
-        "name": "瑞贝卡",
-        "name_en": "瑞贝卡",
-        "name_zh": "瑞贝卡",
-        "price": 1.14,
-        "change_pct": -10.24,
-        "mktcap": 1290463402
+        "name": "*ST航图",
+        "name_en": "*ST航图",
+        "name_zh": "*ST航图",
+        "price": 0.7,
+        "change_pct": -12.5,
+        "mktcap": 214797479
       }
     ],
     "cn_largecap": [
-      {
-        "code": "001011",
-        "name": "主测1DR-UWVD",
-        "name_en": "主测1DR-UWVD",
-        "name_zh": "主测1DR-UWVD",
-        "price": 403.53,
-        "change_pct": 9.92,
-        "mktcap": 43506880358277
-      },
-      {
-        "code": "001012",
-        "name": "C特测存1-UWVD",
-        "name_en": "C特测存1-UWVD",
-        "name_zh": "C特测存1-UWVD",
-        "price": 70.17,
-        "change_pct": 1.55,
-        "mktcap": 7190253551739
-      },
       {
         "code": "601398",
         "name": "工商银行",
         "name_en": "ICBC",
         "name_zh": "工商银行",
-        "price": 8.8,
-        "change_pct": -0.11,
-        "mktcap": 3136375062383
+        "price": 8.83,
+        "change_pct": 0.23,
+        "mktcap": 3147067250096
       },
       {
         "code": "601939",
         "name": "建设银行",
         "name_en": "China Construction Bank",
         "name_zh": "建设银行",
-        "price": 11.58,
-        "change_pct": -1.11,
-        "mktcap": 3029332417295
+        "price": 11.6,
+        "change_pct": -0.94,
+        "mktcap": 3034564424924
       },
       {
         "code": "601288",
         "name": "农业银行",
         "name_en": "Agricultural Bank of China",
         "name_zh": "农业银行",
-        "price": 7.48,
-        "change_pct": -0.4,
-        "mktcap": 2617873093370
+        "price": 7.53,
+        "change_pct": 0.27,
+        "mktcap": 2635372245064
       },
       {
         "code": "688825",
         "name": "长鑫科技",
         "name_en": "ChangXin Memory",
         "name_zh": "长鑫科技",
-        "price": 37.23,
-        "change_pct": 0.03,
-        "mktcap": 2527325008637
+        "price": 37.41,
+        "change_pct": 0.51,
+        "mktcap": 2539544146471
       },
       {
         "code": "601857",
         "name": "中国石油",
         "name_en": "PetroChina",
         "name_zh": "中国石油",
-        "price": 12.58,
-        "change_pct": -1.56,
-        "mktcap": 2302403900950
+        "price": 12.51,
+        "change_pct": -2.11,
+        "mktcap": 2289592432503
+      },
+      {
+        "code": "600941",
+        "name": "中国移动",
+        "name_en": "China Mobile",
+        "name_zh": "中国移动",
+        "price": 104.27,
+        "change_pct": -1.29,
+        "mktcap": 2263463809455
       },
       {
         "code": "601988",
         "name": "中国银行",
         "name_en": "Bank of China",
         "name_zh": "中国银行",
-        "price": 6.84,
-        "change_pct": -0.58,
-        "mktcap": 2203932896808
+        "price": 6.88,
+        "change_pct": 0.0,
+        "mktcap": 2216821393280
       },
       {
         "code": "600519",
         "name": "贵州茅台",
         "name_en": "Kweichow Moutai",
         "name_zh": "贵州茅台",
-        "price": 1527.2,
-        "change_pct": -0.56,
-        "mktcap": 1909124621047
+        "price": 1526.75,
+        "change_pct": -0.59,
+        "mktcap": 1908562084327
       },
       {
-        "code": "309811",
-        "name": "创测1DR-UVD",
-        "name_en": "创测1DR-UVD",
-        "name_zh": "创测1DR-UVD",
-        "price": 13.12,
-        "change_pct": 0.0,
-        "mktcap": 1414677494497
+        "code": "600938",
+        "name": "中国海油",
+        "name_en": "CNOOC",
+        "name_zh": "中国海油",
+        "price": 30.43,
+        "change_pct": -1.3,
+        "mktcap": 1446336499733
+      },
+      {
+        "code": "601088",
+        "name": "中国神华",
+        "name_en": "China Shenhua",
+        "name_zh": "中国神华",
+        "price": 51.37,
+        "change_pct": -1.15,
+        "mktcap": 1123278730196
       }
     ],
     "us_gainers": [
       {
-        "code": "HTCR",
-        "name": "HeartCore Enterprises Inc",
-        "name_en": "HeartCore Enterprises Inc",
-        "name_zh": "HeartCore Enterprises Inc",
-        "price": 2.66,
-        "change_pct": 141.42,
-        "mktcap": 4131799
+        "code": "SGLY",
+        "name": "Compower Ltd",
+        "name_en": "Compower Ltd",
+        "name_zh": "Compower Ltd",
+        "price": 4.24,
+        "change_pct": 126.74,
+        "mktcap": 2291207
       },
       {
-        "code": "EHGO",
-        "name": "一修哥",
-        "name_en": "一修哥",
-        "name_zh": "一修哥",
-        "price": 2.81,
-        "change_pct": 95.14,
-        "mktcap": 3296692
+        "code": "CLRB",
+        "name": "Cellectar Biosciences Inc",
+        "name_en": "Cellectar Biosciences Inc",
+        "name_zh": "Cellectar Biosciences Inc",
+        "price": 1.2,
+        "change_pct": 105.66,
+        "mktcap": 12047020
       },
       {
-        "code": "HIHO",
-        "name": "骇维金属加工",
-        "name_en": "骇维金属加工",
-        "name_zh": "骇维金属加工",
-        "price": 0.987,
-        "change_pct": 58.33,
-        "mktcap": 4556198
+        "code": "XIFR",
+        "name": "XPLR Infrastructure LP",
+        "name_en": "XPLR Infrastructure LP",
+        "name_zh": "XPLR Infrastructure LP",
+        "price": 10.78,
+        "change_pct": 95.64,
+        "mktcap": 1016260730
       },
       {
-        "code": "NCPL",
-        "name": "Netcapital Inc",
-        "name_en": "Netcapital Inc",
-        "name_zh": "Netcapital Inc",
-        "price": 0.471,
-        "change_pct": 58.07,
-        "mktcap": 3808618
+        "code": "WNW",
+        "name": "知食谷",
+        "name_en": "知食谷",
+        "name_zh": "知食谷",
+        "price": 1.05,
+        "change_pct": 82.42,
+        "mktcap": 27646995
       },
       {
-        "code": "GPRO",
-        "name": "GoPro Inc-A",
-        "name_en": "GoPro Inc-A",
-        "name_zh": "GoPro Inc-A",
-        "price": 0.73,
-        "change_pct": 56.12,
-        "mktcap": 161211508
+        "code": "AXNX",
+        "name": "Axonex AI Group Ltd-A",
+        "name_en": "Axonex AI Group Ltd-A",
+        "name_zh": "Axonex AI Group Ltd-A",
+        "price": 1.63,
+        "change_pct": 81.01,
+        "mktcap": 10362057
       },
       {
-        "code": "VRAX",
-        "name": "Virax Biolabs Group Ltd",
-        "name_en": "Virax Biolabs Group Ltd",
-        "name_zh": "Virax Biolabs Group Ltd",
-        "price": 0.566,
-        "change_pct": 53.22,
-        "mktcap": 190417
+        "code": "TEAD",
+        "name": "Teads Holding Co",
+        "name_en": "Teads Holding Co",
+        "name_zh": "Teads Holding Co",
+        "price": 0.183,
+        "change_pct": 70.33,
+        "mktcap": 18081682
+      },
+      {
+        "code": "TAOP",
+        "name": "淘屏",
+        "name_en": "淘屏",
+        "name_zh": "淘屏",
+        "price": 0.293,
+        "change_pct": 64.47,
+        "mktcap": 2809897
+      },
+      {
+        "code": "FBLG",
+        "name": "FibroBiologics Inc",
+        "name_en": "FibroBiologics Inc",
+        "name_zh": "FibroBiologics Inc",
+        "price": 0.032,
+        "change_pct": 58.0,
+        "mktcap": 284067
+      },
+      {
+        "code": "NUCL",
+        "name": "Eagle Nuclear Energy Corp",
+        "name_en": "Eagle Nuclear Energy Corp",
+        "name_zh": "Eagle Nuclear Energy Corp",
+        "price": 3.54,
+        "change_pct": 48.12,
+        "mktcap": 105081240
+      },
+      {
+        "code": "REBN",
+        "name": "Reborn Coffee Inc",
+        "name_en": "Reborn Coffee Inc",
+        "name_zh": "Reborn Coffee Inc",
+        "price": 1.02,
+        "change_pct": 47.61,
+        "mktcap": 8792524
       }
     ],
     "us_losers": [
       {
-        "code": "MNOV",
-        "name": "美第奇新星生物技术",
-        "name_en": "美第奇新星生物技术",
-        "name_zh": "美第奇新星生物技术",
-        "price": 0.559,
-        "change_pct": -60.38,
-        "mktcap": 28623692
+        "code": "RETO",
+        "name": "瑞图生态",
+        "name_en": "瑞图生态",
+        "name_zh": "瑞图生态",
+        "price": 0.31,
+        "change_pct": -93.8,
+        "mktcap": 281023
       },
       {
-        "code": "NNOX",
-        "name": "Nano-X Imaging Ltd",
-        "name_en": "Nano-X Imaging Ltd",
-        "name_zh": "Nano-X Imaging Ltd",
-        "price": 0.128,
-        "change_pct": -39.29,
-        "mktcap": 10040244
+        "code": "AXG",
+        "name": "华赢控股",
+        "name_en": "华赢控股",
+        "name_zh": "华赢控股",
+        "price": 0.143,
+        "change_pct": -72.5,
+        "mktcap": 1925511
       },
       {
-        "code": "TDTH",
-        "name": "Trident Digital Tech Holdings L",
-        "name_en": "Trident Digital Tech Holdings L",
-        "name_zh": "Trident Digital Tech Holdings L",
-        "price": 0.081,
-        "change_pct": -38.53,
-        "mktcap": 4784385
+        "code": "NCI",
+        "name": "Neo-Concept International Group",
+        "name_en": "Neo-Concept International Group",
+        "name_zh": "Neo-Concept International Group",
+        "price": 2.51,
+        "change_pct": -51.73,
+        "mktcap": 2661303
+      },
+      {
+        "code": "MIRA",
+        "name": "MIRA Pharmaceuticals Inc",
+        "name_en": "MIRA Pharmaceuticals Inc",
+        "name_zh": "MIRA Pharmaceuticals Inc",
+        "price": 0.051,
+        "change_pct": -38.63,
+        "mktcap": 2143126
       }
     ],
     "us_largecap": [
@@ -323,93 +368,93 @@
         "name": "苹果",
         "name_en": "Apple",
         "name_zh": "苹果",
-        "price": 342.43,
-        "change_pct": 0.26,
-        "mktcap": 4976255082260
+        "price": 345.67,
+        "change_pct": 0.95,
+        "mktcap": 5023339351940
       },
       {
         "code": "GOOGL",
         "name": "谷歌-A",
         "name_en": "Alphabet A",
         "name_zh": "谷歌-A",
-        "price": 289.42,
-        "change_pct": -0.17,
-        "mktcap": 3558129480000
+        "price": 292.91,
+        "change_pct": 1.21,
+        "mktcap": 3601035540000
       },
       {
         "code": "GOOG",
         "name": "谷歌-C",
         "name_en": "Alphabet C",
         "name_zh": "谷歌-C",
-        "price": 285.5,
-        "change_pct": -0.18,
-        "mktcap": 3509937000000
+        "price": 289.2,
+        "change_pct": 1.3,
+        "mktcap": 3555424800000
       },
       {
         "code": "MSFT",
         "name": "微软",
         "name_en": "Microsoft",
         "name_zh": "微软",
-        "price": 460.21,
-        "change_pct": 0.28,
-        "mktcap": 3417608994776
+        "price": 466.63,
+        "change_pct": 1.4,
+        "mktcap": 3465285163800
       },
       {
         "code": "NVDA",
         "name": "英伟达",
         "name_en": "NVIDIA",
         "name_zh": "英伟达",
-        "price": 140.81,
-        "change_pct": 4.36,
-        "mktcap": 3379440000000
+        "price": 141.83,
+        "change_pct": 0.72,
+        "mktcap": 3403920000000
       },
       {
         "code": "AMZN",
         "name": "亚马逊",
         "name_en": "Amazon",
         "name_zh": "亚马逊",
-        "price": 273.24,
-        "change_pct": 0.15,
-        "mktcap": 2954581910731
+        "price": 274.21,
+        "change_pct": 0.36,
+        "mktcap": 2965070654888
       },
       {
         "code": "SPCX",
         "name": "SpaceX",
         "name_en": "SpaceX",
         "name_zh": "SpaceX",
-        "price": 154.91,
-        "change_pct": 3.03,
-        "mktcap": 2103842579161
+        "price": 155.15,
+        "change_pct": 0.15,
+        "mktcap": 2107102034451
       },
       {
         "code": "ANT",
         "name": "Anthropic",
         "name_en": "Anthropic",
         "name_zh": "Anthropic",
-        "price": 152.91,
-        "change_pct": 10.92,
-        "mktcap": 2021415500423
-      },
-      {
-        "code": "AVGO",
-        "name": "博通",
-        "name_en": "Broadcom",
-        "name_zh": "博通",
-        "price": 399.65,
-        "change_pct": 2.75,
-        "mktcap": 1911916129494
+        "price": 157.05,
+        "change_pct": 2.71,
+        "mktcap": 2076144819446
       },
       {
         "code": "META",
         "name": "Meta Platforms Inc-A",
         "name_en": "Meta Platforms",
         "name_zh": "Meta Platforms",
-        "price": 730.22,
-        "change_pct": -0.25,
-        "mktcap": 1895827287766
+        "price": 736.89,
+        "change_pct": 0.91,
+        "mktcap": 1913144216923
+      },
+      {
+        "code": "AVGO",
+        "name": "博通",
+        "name_en": "Broadcom",
+        "name_zh": "博通",
+        "price": 398.38,
+        "change_pct": -0.32,
+        "mktcap": 1905840479589
       }
     ],
-    "asof": "2026-12-24 10:31"
+    "asof": "2026-12-25 08:39"
   },
   "us_curve_3t": {
     "points": [
@@ -419,12 +464,12 @@
           "value": 4.34
         },
         "week": {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "value": 4.31
         },
         "month": {
-          "date": "2026-11-24",
-          "value": 4.21
+          "date": "2026-11-25",
+          "value": 4.27
         },
         "asof": "2026-12-22",
         "tenor": "1M"
@@ -435,12 +480,12 @@
           "value": 4.45
         },
         "week": {
-          "date": "2026-12-17",
-          "value": 4.4
+          "date": "2026-12-18",
+          "value": 4.42
         },
         "month": {
-          "date": "2026-11-24",
-          "value": 4.36
+          "date": "2026-11-25",
+          "value": 4.34
         },
         "asof": "2026-12-22",
         "tenor": "3M"
@@ -451,12 +496,12 @@
           "value": 4.65
         },
         "week": {
-          "date": "2026-12-17",
-          "value": 4.6
+          "date": "2026-12-18",
+          "value": 4.61
         },
         "month": {
-          "date": "2026-11-24",
-          "value": 4.46
+          "date": "2026-11-25",
+          "value": 4.44
         },
         "asof": "2026-12-22",
         "tenor": "6M"
@@ -467,12 +512,12 @@
           "value": 4.74
         },
         "week": {
-          "date": "2026-12-17",
-          "value": 4.73
+          "date": "2026-12-18",
+          "value": 4.74
         },
         "month": {
-          "date": "2026-11-24",
-          "value": 4.59
+          "date": "2026-11-25",
+          "value": 4.56
         },
         "asof": "2026-12-22",
         "tenor": "1Y"
@@ -483,12 +528,12 @@
           "value": 4.85
         },
         "week": {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "value": 4.81
         },
         "month": {
-          "date": "2026-11-24",
-          "value": 4.63
+          "date": "2026-11-25",
+          "value": 4.61
         },
         "asof": "2026-12-22",
         "tenor": "2Y"
@@ -499,12 +544,12 @@
           "value": 4.85
         },
         "week": {
-          "date": "2026-12-17",
-          "value": 4.81
+          "date": "2026-12-18",
+          "value": 4.82
         },
         "month": {
-          "date": "2026-11-24",
-          "value": 4.67
+          "date": "2026-11-25",
+          "value": 4.64
         },
         "asof": "2026-12-22",
         "tenor": "3Y"
@@ -515,12 +560,12 @@
           "value": 4.86
         },
         "week": {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "value": 4.82
         },
         "month": {
-          "date": "2026-11-24",
-          "value": 4.69
+          "date": "2026-11-25",
+          "value": 4.65
         },
         "asof": "2026-12-22",
         "tenor": "5Y"
@@ -531,12 +576,12 @@
           "value": 4.92
         },
         "week": {
-          "date": "2026-12-17",
-          "value": 4.89
+          "date": "2026-12-18",
+          "value": 4.88
         },
         "month": {
-          "date": "2026-11-24",
-          "value": 4.79
+          "date": "2026-11-25",
+          "value": 4.74
         },
         "asof": "2026-12-22",
         "tenor": "7Y"
@@ -547,12 +592,12 @@
           "value": 5.02
         },
         "week": {
-          "date": "2026-12-17",
-          "value": 4.99
+          "date": "2026-12-18",
+          "value": 4.98
         },
         "month": {
-          "date": "2026-11-24",
-          "value": 4.91
+          "date": "2026-11-25",
+          "value": 4.85
         },
         "asof": "2026-12-22",
         "tenor": "10Y"
@@ -563,12 +608,12 @@
           "value": 5.44
         },
         "week": {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "value": 5.41
         },
         "month": {
-          "date": "2026-11-24",
-          "value": 5.33
+          "date": "2026-11-25",
+          "value": 5.28
         },
         "asof": "2026-12-22",
         "tenor": "20Y"
@@ -579,12 +624,12 @@
           "value": 5.41
         },
         "week": {
-          "date": "2026-12-17",
-          "value": 5.38
+          "date": "2026-12-18",
+          "value": 5.37
         },
         "month": {
-          "date": "2026-11-24",
-          "value": 5.3
+          "date": "2026-11-25",
+          "value": 5.24
         },
         "asof": "2026-12-22",
         "tenor": "30Y"
@@ -592,7 +637,7 @@
     ],
     "source": "FRED H.15 constant maturity",
     "source_zh": "FRED H.15 固定期限",
-    "asof": "2026-12-24"
+    "asof": "2026-12-25"
   },
   "oas": {
     "ig": {
@@ -600,22 +645,18 @@
       "name_en": "US IG OAS",
       "name_zh": "美国投资级 OAS",
       "today": {
-        "date": "2026-12-22",
-        "value": 0.97
+        "date": "2026-12-23",
+        "value": 0.96
       },
       "week": {
-        "date": "2026-12-17",
-        "value": 0.99
+        "date": "2026-12-18",
+        "value": 0.97
       },
       "month": {
-        "date": "2026-11-24",
-        "value": 0.98
+        "date": "2026-11-25",
+        "value": 0.99
       },
       "history": [
-        {
-          "d": "2026-11-11",
-          "v": 0.9
-        },
         {
           "d": "2026-11-12",
           "v": 0.89
@@ -731,6 +772,10 @@
         {
           "d": "2026-12-22",
           "v": 0.97
+        },
+        {
+          "d": "2026-12-23",
+          "v": 0.96
         }
       ],
       "unit": "%"
@@ -740,22 +785,18 @@
       "name_en": "US HY OAS",
       "name_zh": "美国高收益 OAS",
       "today": {
-        "date": "2026-12-22",
-        "value": 3.58
+        "date": "2026-12-23",
+        "value": 3.55
       },
       "week": {
-        "date": "2026-12-17",
-        "value": 3.71
+        "date": "2026-12-18",
+        "value": 3.65
       },
       "month": {
-        "date": "2026-11-24",
-        "value": 3.72
+        "date": "2026-11-25",
+        "value": 3.77
       },
       "history": [
-        {
-          "d": "2026-11-11",
-          "v": 3.3
-        },
         {
           "d": "2026-11-12",
           "v": 3.2
@@ -871,6 +912,10 @@
         {
           "d": "2026-12-22",
           "v": 3.58
+        },
+        {
+          "d": "2026-12-23",
+          "v": 3.55
         }
       ],
       "unit": "%"
@@ -880,22 +925,18 @@
       "name_en": "US CCC OAS",
       "name_zh": "美国 CCC 级 OAS",
       "today": {
-        "date": "2026-12-22",
-        "value": 13.41
+        "date": "2026-12-23",
+        "value": 13.32
       },
       "week": {
-        "date": "2026-12-17",
-        "value": 13.54
+        "date": "2026-12-18",
+        "value": 13.49
       },
       "month": {
-        "date": "2026-11-24",
-        "value": 14.05
+        "date": "2026-11-25",
+        "value": 14.17
       },
       "history": [
-        {
-          "d": "2026-11-11",
-          "v": 13.3
-        },
         {
           "d": "2026-11-12",
           "v": 13.14
@@ -1011,6 +1052,10 @@
         {
           "d": "2026-12-22",
           "v": 13.41
+        },
+        {
+          "d": "2026-12-23",
+          "v": 13.32
         }
       ],
       "unit": "%"
@@ -1242,12 +1287,12 @@
           },
           {
             "d": "2026-12-01",
-            "v": 2.939
+            "v": 2.948
           }
         ],
         "latest": {
           "d": "2026-12-01",
-          "v": 2.939
+          "v": 2.948
         }
       },
       {
@@ -1590,12 +1635,12 @@
           },
           {
             "d": "2026-12-01",
-            "v": 1.46
+            "v": 1.459
           }
         ],
         "latest": {
           "d": "2026-12-01",
-          "v": 1.46
+          "v": 1.459
         }
       }
     ],
@@ -1607,76 +1652,76 @@
       {
         "tenor": "1Y",
         "today": {
-          "date": "2026-12-23",
-          "value": 1.0424
+          "date": "2026-12-24",
+          "value": 1.0431
         },
         "week": {
-          "date": "2026-12-16",
-          "value": 1.0604
+          "date": "2026-12-17",
+          "value": 1.0444
         },
         "month": {
-          "date": "2026-11-23",
-          "value": 1.1757
+          "date": "2026-11-24",
+          "value": 1.1788
         }
       },
       {
         "tenor": "2Y",
         "today": {
-          "date": "2026-12-23",
-          "value": 1.1054
+          "date": "2026-12-24",
+          "value": 1.1195
         },
         "week": {
-          "date": "2026-12-16",
-          "value": 1.0698
+          "date": "2026-12-17",
+          "value": 1.0551
         },
         "month": {
-          "date": "2026-11-23",
-          "value": 1.2351
+          "date": "2026-11-24",
+          "value": 1.2304
         }
       },
       {
         "tenor": "5Y",
         "today": {
-          "date": "2026-12-23",
-          "value": 1.2756
+          "date": "2026-12-24",
+          "value": 1.2752
         },
         "week": {
-          "date": "2026-12-16",
-          "value": 1.2394
+          "date": "2026-12-17",
+          "value": 1.2248
         },
         "month": {
-          "date": "2026-11-23",
-          "value": 1.3262
+          "date": "2026-11-24",
+          "value": 1.3259
         }
       },
       {
         "tenor": "10Y",
         "today": {
-          "date": "2026-12-23",
-          "value": 1.5211
+          "date": "2026-12-24",
+          "value": 1.5367
         },
         "week": {
-          "date": "2026-12-16",
-          "value": 1.5018
+          "date": "2026-12-17",
+          "value": 1.4908
         },
         "month": {
-          "date": "2026-11-23",
-          "value": 1.5861
+          "date": "2026-11-24",
+          "value": 1.5853
         }
       },
       {
         "tenor": "30Y",
         "today": {
-          "date": "2026-12-23",
-          "value": 1.94
+          "date": "2026-12-24",
+          "value": 1.948
         },
         "week": {
-          "date": "2026-12-16",
-          "value": 1.9643
+          "date": "2026-12-17",
+          "value": 1.95
         },
         "month": {
-          "date": "2026-11-23",
-          "value": 2.0499
+          "date": "2026-11-24",
+          "value": 2.045
         }
       }
     ]
