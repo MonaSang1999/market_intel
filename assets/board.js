@@ -38,10 +38,12 @@
     return '<th class="bd-num">' + bi('5D %', '5日涨跌') + '</th>' +
       '<th class="bd-num">' + bi('20D %', '20日涨跌') + '</th>';
   }
-  function retCells(code) {
+  function retCells(code, row) {
     var r = ((RETURNS && RETURNS.data || {})[code]) || {};
-    return '<td class="bd-num">' + chg(r.chg5d) + '</td>' +
-      '<td class="bd-num">' + chg(r.chg20d) + '</td>';
+    var r5 = row && row.chg5d != null ? row.chg5d : r.chg5d;
+    var r20 = row && row.chg20d != null ? row.chg20d : r.chg20d;
+    return '<td class="bd-num">' + chg(r5) + '</td>' +
+      '<td class="bd-num">' + chg(r20) + '</td>';
   }
   function quoteGroup(g, withTurnover) {
     var head = '<tr><th>' + bi('Instrument', '标的') + '</th><th>' + bi('Code', '代码') + '</th>' +
@@ -52,7 +54,7 @@
       return '<tr><td>' + bi(r.en, r.zh) + '</td><td class="bd-code">' + esc(r.code) + '</td>' +
         '<td class="bd-num">' + num(r.value, 2) + '</td><td class="bd-num">' + chg(r.chg) + '</td>' +
         (withTurnover ? '<td class="bd-num">' + (r.turnover == null ? '—' : num(r.turnover, 0)) + '</td>' : '') +
-        retCells(r.code) + '</tr>';
+        retCells(r.code, r) + '</tr>';
     }).join('');
     return '<div class="bd-group"><div class="bd-group-title">' + bi(g.en, g.zh) + '</div>' +
       '<table class="bd-table"><thead>' + head + '</thead><tbody>' + body + '</tbody></table></div>';
@@ -152,8 +154,8 @@
   }
   function excludedNote() {
     return '<div class="bd-note">' + bi(
-      'Excluded because reliable data could not be retrieved: Russell 2000, STOXX 600, MSCI EM / Asia ex-Japan, style and sector indices, valuation and earnings estimates, market breadth, fund flows and volatility; TIPS, 5Y breakeven, 5Y5Y forward inflation, Fed Funds / SOFR / OIS, IG / HY OAS and European credit spreads; CNH-CNY basis and EM currencies; natural gas, crack spreads, silver, aluminium, nickel, lithium and agricultural products; policy bank bonds, repo volumes, credit spreads and LGFV bonds; China sector indices, margin financing and Stock Connect flows; policy records, balance-of-payments detail, fiscal deficit and Treasury issuance.',
-      '以下因无法稳定获取而排除：罗素2000、STOXX 600、MSCI 新兴市场/亚洲除日本、风格与行业指数、估值与盈利预期、市场广度、资金流与波动率；TIPS、5年期盈亏平衡通胀、5Y5Y 远期通胀、联邦基金/SOFR/OIS 期货、IG/HY OAS 与欧洲信用利差；CNH-CNY 价差与新兴市场货币；天然气、裂解价差、白银、铝、镍、锂及农产品；政策性金融债、回购成交量、信用利差与城投债；中国行业指数、两融与沪深港通资金；政策结构化记录、国际收支明细、财政赤字与国债发行。') + '</div>';
+      'Excluded because reliable data could not be retrieved: Russell 2000, STOXX 600, MSCI EM / Asia ex-Japan, style indices, valuation and earnings estimates, market breadth, fund flows and volatility; TIPS, 5Y breakeven, 5Y5Y forward inflation, Fed Funds / SOFR / OIS, IG / HY OAS and European credit spreads; CNH-CNY basis and EM currencies; natural gas, crack spreads, silver, aluminium, nickel, lithium and agricultural products; policy bank bonds, repo volumes, credit spreads and LGFV bonds; margin financing and Stock Connect flows; policy records, balance-of-payments detail, fiscal deficit and Treasury issuance.',
+      '以下因无法稳定获取而排除：罗素2000、STOXX 600、MSCI 新兴市场/亚洲除日本、风格指数、估值与盈利预期、市场广度、资金流与波动率；TIPS、5年期盈亏平衡通胀、5Y5Y 远期通胀、联邦基金/SOFR/OIS 期货、IG/HY OAS 与欧洲信用利差；CNH-CNY 价差与新兴市场货币；天然气、裂解价差、白银、铝、镍、锂及农产品；政策性金融债、回购成交量、信用利差与城投债；两融与沪深港通资金；政策结构化记录、国际收支明细、财政赤字与国债发行。') + '</div>';
   }
 
   /* ===== Detailed monitors (moved from the main page) ===== */
@@ -237,7 +239,7 @@
             '<td class="bd-num">' + num(r.price, 2) + '</td>' +
             '<td class="bd-num"><span class="' + cls(r.change_pct) + '">' + sign(r.change_pct, 2, '%') + '</span></td>' +
             '<td class="bd-num">' + capText(r.mktcap, us) + '</td>' +
-            retCells(r.code) + '</tr>';
+            retCells(r.code, r) + '</tr>';
         }).join('');
     return '<div class="bd-group"><div class="bd-group-title">' + bi(titleEn, titleZh) + '</div>' +
       '<table class="bd-table"><thead>' + head + '</thead><tbody>' + body + '</tbody></table></div>';
@@ -364,7 +366,35 @@
       moverGroup('United States · Top 10 by market cap', '美国 · 市值前十', m.us_largecap, true) +
       '</div>', 'bd-movers');
   }
-  function renderBoard(d, latest, extra, returns, root) {
+  function sectorMarketBlock(m, titleEn, titleZh) {
+    if (!m || !(m.groups || []).length) return '';
+    var groups = (m.groups || []).map(function (g) {
+      var copy = Object.assign({}, g);
+      copy.rows = (g.rows || []).slice().sort(function (a, b) {
+        var av = a.chg == null ? -Infinity : Number(a.chg);
+        var bv = b.chg == null ? -Infinity : Number(b.chg);
+        return bv - av;
+      });
+      return copy;
+    });
+    return '<div class="bd-sector-market">' +
+      '<div class="bd-sector-head"><h4>' + bi(titleEn, titleZh) + '</h4>' +
+      meta(m.asof || '', m.source_en, m.source_zh) + '</div>' +
+      (m.note_en || m.note_zh ? '<div class="bd-note">' + bi(m.note_en || '', m.note_zh || '') + '</div>' : '') +
+      '<div class="bd-sector-stack">' + groups.map(function (g) { return quoteGroup(g, true); }).join('') + '</div>' +
+      '</div>';
+  }
+  function sectorsSection(s) {
+    if (!s) return '';
+    return section('Industry performance', '行业涨跌幅',
+      meta('', 'Daily close · sorted by change', '每日收盘 · 按涨跌幅排序'),
+      '<div class="bd-note">' + bi(
+        'China uses all 31 Shenwan Level-1 industries plus a separate technology split. The US uses liquid sector and technology ETF proxies because official GICS index turnover is not publicly available. Parent and supplementary categories overlap; do not sum them.',
+        '中国展示申万一级全部31个行业，并单列科技细分。美国因 GICS 官方行业指数成交额无公开免费来源，采用流动性较高的行业与科技 ETF 代理。上级行业与补充分类重叠，不可加总。') + '</div>' +
+      sectorMarketBlock(s.china, 'China · industries', '中国 · 行业') +
+      sectorMarketBlock(s.us, 'United States · industries', '美国 · 行业'), 'bd-sectors');
+  }
+  function renderBoard(d, latest, extra, returns, sectors, root) {
     RETURNS = returns || {};
     var html = '';
     html += '<div class="bd-note">' + bi(d.note_en, d.note_zh) + '</div>';
@@ -378,6 +408,7 @@
       '<div class="bd-groups">' + (ce.groups || []).map(function (g) { return quoteGroup(g, true); }).join('') + '</div>', 'bd-china-eq');
 
     html += moversSection(extra);
+    html += sectorsSection(sectors);
 
     var usCurve = (latest.yield_curves && latest.yield_curves.USA) || {};
     var cnLive = (latest.yield_curves && latest.yield_curves.CHN && latest.yield_curves.CHN.coverage === 'full') ? latest.yield_curves.CHN : null;
@@ -481,13 +512,14 @@
       fetchJSON('data/board.json', 'board'),
       fetchJSON('data/latest.json', 'latest'),
       fetchJSON('data/extra.json', 'extra'),
-      fetchJSON('data/returns.json', 'returns')
+      fetchJSON('data/returns.json', 'returns'),
+      fetchJSON('data/sectors.json', 'sectors')
     ]).then(function (res) {
       if (!res[0]) {
         boardRoot.innerHTML = '<div class="bd-error">Unable to load market data.</div>';
         return;
       }
-      renderBoard(res[0], res[1] || {}, res[2], res[3] || {}, boardRoot);
+      renderBoard(res[0], res[1] || {}, res[2], res[3] || {}, res[4], boardRoot);
     }).catch(function (e) {
       boardRoot.innerHTML = '<div class="bd-error">' + esc(e.message) + '</div>';
     });

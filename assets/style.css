@@ -599,3 +599,12 @@ body[data-board-dark] .bd-error{
   .tm-flow{gap:150px}
 }
 .tm-section-title{font-size:16px;font-weight:800;color:var(--ink);margin:22px 0 4px;letter-spacing:.01em}
+
+/* Industry performance: full-width tables keep all seven columns readable. */
+.bd-sector-market{margin-top:14px}
+.bd-sector-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 8px}
+.bd-sector-head h4{margin:0;font-size:13px;color:var(--blue)}
+.bd-sector-stack{display:flex;flex-direction:column;gap:10px}
+.bd-sector-stack .bd-group{width:100%}
+.bd-sector-stack .bd-table{min-width:760px}
+.bd-sector-stack .bd-group{overflow-x:auto}

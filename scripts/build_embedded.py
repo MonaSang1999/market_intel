@@ -13,7 +13,7 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 OUT = os.path.join(DATA, "embedded.js")
-FILES = ["latest", "board", "brief", "commentary", "extra", "returns"]
+FILES = ["latest", "board", "brief", "commentary", "extra", "returns", "sectors"]
 
 payload = []
 for key in FILES:
