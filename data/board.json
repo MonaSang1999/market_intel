@@ -1,10 +1,10 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "provider": "同花顺 iFinD",
  "note_en": "All figures below were retrieved from iFinD and are shown with source and as-of date. Indicators that could not be retrieved reliably are excluded rather than estimated.",
  "note_zh": "以下数值均取自同花顺 iFinD，并标注来源与时点。无法稳定获取的指标直接排除，不做估算或填充。",
  "global_equities": {
-  "asof": "2026-12-25",
+  "asof": "2026-12-28",
   "source_en": "iFinD · daily close",
   "source_zh": "同花顺 iFinD · 日频收盘",
   "groups": [
@@ -16,22 +16,22 @@
       "code": "SPX.GI",
       "en": "S&P 500",
       "zh": "标普500",
-      "value": 7430.93,
-      "chg": 0.7114
+      "value": 7418.97,
+      "chg": -0.1609
      },
      {
       "code": "NDX.GI",
       "en": "Nasdaq 100",
       "zh": "纳斯达克100",
-      "value": 28003.5117,
-      "chg": 0.4969
+      "value": 27924.6348,
+      "chg": -0.2817
      },
      {
       "code": "DJI.GI",
       "en": "Dow Jones",
       "zh": "道琼斯工业",
-      "value": 50539.15,
-      "chg": 0.8635
+      "value": 50481.92,
+      "chg": -0.1132
      }
     ]
    },
@@ -43,21 +43,21 @@
       "code": "GDAXI.GI",
       "en": "DAX",
       "zh": "德国DAX",
-      "value": 26305.62
+      "value": 26454.58,
+      "chg": 0.5663
      },
      {
       "code": "FCHI.GI",
       "en": "CAC 40",
       "zh": "法国CAC40",
-      "value": 8382.2,
-      "chg": 0.3174
+      "value": 8401.16,
+      "chg": 0.2262
      },
      {
       "code": "FTSE.GI",
       "en": "FTSE 100",
       "zh": "英国富时100",
-      "value": 10946.32,
-      "chg": 0.3566
+      "value": 10946.32
      }
     ]
    },
@@ -69,15 +69,15 @@
       "code": "N225.GI",
       "en": "Nikkei 225",
       "zh": "日经225",
-      "value": 60245.04,
-      "chg": -0.611
+      "value": 59947.27,
+      "chg": -0.4943
      },
      {
       "code": "TOPIX.T",
       "en": "TOPIX",
       "zh": "东证指数",
-      "value": 3910.96,
-      "chg": -0.3661
+      "value": 3916.57,
+      "chg": 0.1434
      }
     ]
    },
@@ -89,22 +89,22 @@
       "code": "KS11.GI",
       "en": "KOSPI",
       "zh": "韩国KOSPI",
-      "value": 5246.43,
-      "chg": 0.4401
+      "value": 5139.09,
+      "chg": -2.046
      },
      {
       "code": "NIFTY.GI",
       "en": "Nifty 50",
       "zh": "印度Nifty50",
-      "value": 25280.4,
-      "chg": -0.9622
+      "value": 25390.65,
+      "chg": 0.4361
      }
     ]
    }
   ]
  },
  "china_equities": {
-  "asof": "2026-12-25",
+  "asof": "2026-12-28",
   "source_en": "iFinD · daily close",
   "source_zh": "同花顺 iFinD · 日频收盘",
   "groups": [
@@ -116,41 +116,41 @@
       "code": "000001.SH",
       "en": "Shanghai Composite",
       "zh": "上证指数",
-      "value": 3557.7365,
-      "chg": -0.7252,
-      "turnover": 5563.863
+      "value": 3553.6697,
+      "chg": -0.1143,
+      "turnover": 5205.2846
      },
      {
       "code": "000300.SH",
       "en": "CSI 300",
       "zh": "沪深300",
-      "value": 3902.8422,
-      "chg": -0.6783,
-      "turnover": 3054.8098
+      "value": 3899.9587,
+      "chg": -0.0739,
+      "turnover": 3083.3844
      },
      {
       "code": "000905.SH",
       "en": "CSI 500",
       "zh": "中证500",
-      "value": 6317.7717,
-      "chg": -1.4642,
-      "turnover": 2025.9682
+      "value": 6311.9601,
+      "chg": -0.092,
+      "turnover": 2030.0003
      },
      {
       "code": "000852.SH",
       "en": "CSI 1000",
       "zh": "中证1000",
-      "value": 5930.476,
-      "chg": -2.2079,
-      "turnover": 2619.7759
+      "value": 5897.7095,
+      "chg": -0.5525,
+      "turnover": 2382.6538
      },
      {
       "code": "932000.CSI",
       "en": "CSI 2000",
       "zh": "中证2000",
-      "value": 2479.6938,
-      "chg": -3.5509,
-      "turnover": 2676.3433
+      "value": 2467.3318,
+      "chg": -0.4985,
+      "turnover": 2267.8445
      }
     ]
    },
@@ -162,17 +162,17 @@
       "code": "399006.SZ",
       "en": "ChiNext",
       "zh": "创业板指",
-      "value": 2189.3339,
-      "chg": -2.1764,
-      "turnover": 3073.8521
+      "value": 2194.403,
+      "chg": 0.2315,
+      "turnover": 2780.2693
      },
      {
       "code": "000688.SH",
       "en": "STAR 50",
       "zh": "科创50",
-      "value": 1234.6207,
-      "chg": -2.2515,
-      "turnover": 726.6533
+      "value": 1212.0668,
+      "chg": -1.8268,
+      "turnover": 611.2531
      }
     ]
    },
@@ -184,79 +184,82 @@
       "code": "HSI.HK",
       "en": "Hang Seng",
       "zh": "恒生指数",
-      "value": 22697.41
+      "value": 22383.55,
+      "chg": -1.3828
      },
      {
       "code": "HSTECH.HK",
       "en": "Hang Seng Tech",
       "zh": "恒生科技",
-      "value": 3621.78
+      "value": 3495.72,
+      "chg": -3.4806
      },
      {
       "code": "HSCE.HK",
       "en": "HSCEI",
       "zh": "恒生中国企业",
-      "value": 7748.94
+      "value": 7609.85,
+      "chg": -1.795
      }
     ]
    }
   ]
  },
  "cn_yield_curve": {
-  "asof": "2026-12-25",
+  "asof": "2026-12-28",
   "source_en": "ChinaBond via iFinD · daily",
   "source_zh": "中国债券信息网（经 iFinD）· 日频",
   "unit": "%",
   "points": [
    {
     "tenor": "1Y",
-    "value": 1.0499
+    "value": 1.0443
    },
    {
     "tenor": "2Y",
-    "value": 1.121
+    "value": 1.117
    },
    {
     "tenor": "5Y",
-    "value": 1.2819
+    "value": 1.2648
    },
    {
     "tenor": "10Y",
-    "value": 1.5497
+    "value": 1.5456
    },
    {
     "tenor": "30Y",
-    "value": 1.9613
+    "value": 1.9337
    }
   ]
  },
  "us_breakeven_10y": {
   "value": 2.17,
   "unit": "%",
-  "asof": "2026-12-24",
+  "asof": "2026-12-28",
   "source_en": "St. Louis Fed via iFinD",
   "source_zh": "圣路易斯联储（经 iFinD）"
  },
  "cn_money": {
-  "asof": "2026-12-25",
+  "asof": "2026-12-28",
   "source_en": "CFETS / NIFC via iFinD",
   "source_zh": "CFETS / 全国银行间同业拆借中心（经 iFinD）",
   "rows": [
    {
     "en": "DR007",
     "zh": "DR007",
-    "value": 1.2935,
+    "value": 1.3324,
     "unit": "%",
-    "asof": "2026-12-25",
+    "asof": "2026-12-28",
     "source_en": "CFETS",
     "source_zh": "CFETS"
    },
    {
     "en": "Shibor O/N",
     "zh": "Shibor 隔夜",
-    "value": 1.238,
+    "value": 1.253,
     "unit": "%",
-    "asof": "2026-12-25",
+    "asof": "2026-12-28",
     "source_en": "CFETS",
     "source_zh": "中国外汇交易中心"
    },
@@ -272,14 +275,14 @@
   ]
  },
  "commodity_cn": {
-  "asof": "2026-12-25",
+  "asof": "2026-12-28",
   "source_en": "ShengYiShe via iFinD",
   "source_zh": "生意社（经 iFinD）",
   "rows": [
    {
     "en": "Copper spot",
     "zh": "铜现货",
-    "value": 99268.33,
+    "value": 101340,
     "unit": "CNY/t",
     "unit_zh": "元/吨"
    }
