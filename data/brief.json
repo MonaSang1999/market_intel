@@ -1,33 +1,33 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "headline": {
-  "en": "Post-holiday rotation: US and European equities dip, China stabilises, copper tops CNY 100k and gold slides",
-  "zh": "假期后轮动：欧美股市小幅回落、中国企稳，铜价破10万元、黄金下挫"
+  "en": "Asia leads into year-end as Fed minutes loom; China tech rebounds, gold slips below 3,560 and copper retreats from CNY 100k",
+  "zh": "美联储纪要前夕亚太领涨；中国科技反弹，黄金跌破3,560、铜价自10万元回落"
  },
  "summary": {
-  "en": "At the 28 December close, US equities edged lower (S&P 500 7,418.97 -0.16%, Nasdaq 100 27,924.63 -0.28%, Dow 50,481.92 -0.11%); Europe was mixed with DAX +0.57% to 26,454.58 and CAC 40 +0.23% to 8,401.16 while FTSE 100 held at 10,946.32. Japan slipped (Nikkei 225 59,947.27 -0.49%, TOPIX +0.14%), Korea fell 2.05% and India rose 0.44%. Mainland China was broadly stable (Shanghai 3,553.67 -0.11%, CSI 300 -0.07%, ChiNext +0.23%) while Hong Kong dropped (Hang Seng 22,383.55 -1.38%, Hang Seng Tech -3.48%). The Fed's 9 December 25bp hike to 4.00%-4.25% remains the policy anchor: November core PCE 3.4% / headline 3.8% keeps CME odds of a January 2027 +25bp at 85% (62.4% for +50bp by March), with December FOMC minutes due 31 December (03:00 Beijing time). US 2Y/10Y stood at 4.85%/5.04% (24 December) with 10Y breakeven 2.17% (28 December); China's 10-year eased to 1.5456% (28 December) from 1.5497%, JPN 10Y 2.720% and EAQ 10Y 3.8962% (24 December). As of 29 December 08:49 Beijing time, COMEX gold was 3,615.5 (+0.34%) after spot gold briefly broke below 3,590 on 28 December (year-to-date loss >17%, worst since 2013), WTI 80.05 (+0.20%), USD/CNH 6.6811 (-0.02%) and the dollar index 106.36 (-0.07%). Chinese copper spot surged past CNY 100,000/t to CNY 101,340/t (28 December) from 99,268.33/t; bitcoin 49,226.34 and ether 1,576.97 (27 December).",
-  "zh": "12月28日收盘，美股小幅回落（标普500报7,418.97点、-0.16%，纳斯达克100报27,924.63点、-0.28%，道指报50,481.92点、-0.11%）；欧洲分化，德国DAX涨0.57%至26,454.58点、法国CAC40涨0.23%至8,401.16点，英国富时100维持10,946.32点。日本走弱（日经225报59,947.27点、-0.49%，东证+0.14%），韩国KOSPI跌2.05%、印度Nifty50涨0.44%。中国内地总体企稳（上证3,553.67点、-0.11%，沪深300 -0.07%，创业板指+0.23%），香港回落（恒生22,383.55点、-1.38%，恒生科技-3.48%）。美联储12月9日加息25个基点至4.00%-4.25%仍是政策锚点：11月核心PCE同比3.4%、整体3.8%，CME定价2027年1月再加息25个基点概率85%、3月底前累计+50bp概率62.4%，12月会议纪要将于12月31日北京时间凌晨3点公布。美债2年/10年期为4.85%/5.04%（12月24日），10年期盈亏平衡通胀率2.17%（12月28日）；中国10年期国债由1.5497%回落至1.5456%（12月28日），日本10年期2.720%、欧元区10年期3.8962%（12月24日）。截至12月29日北京时间08:49，COMEX黄金3,615.5（+0.34%）；此前12月28日现货黄金盘中一度跌破3,590美元（年内跌超17%，创2013年以来最差年度表现）；WTI原油80.05（+0.20%）、美元兑离岸人民币6.6811（-0.02%）、美元指数106.36（-0.07%）。中国铜现货由99,268.33元/吨跃升至101,340元/吨（12月28日），突破10万元关口；比特币49,226.34、以太坊1,576.97（12月27日）。"
+  "en": "At the 29 December close, US equities eased (S&P 500 7,393.40 -0.34%, Nasdaq 100 27,755.77 -0.60%, Dow 50,455.94 -0.05%), while Europe was mixed (DAX 26,493.64 +0.15%, CAC 40 8,396.09 -0.06%, FTSE 100 10,945.47 -0.01%). Asia outperformed: Nikkei 225 60,755.81 (+1.35%), TOPIX 3,956.62 (+1.02%), KOSPI 5,238.44 (+1.93%) and Nifty 50 25,274.85 (-0.46%). Mainland China advanced (Shanghai 3,562.50 +0.25%, CSI 300 +0.31%, ChiNext +0.23%, STAR 50 +0.38%) and Hong Kong recovered (Hang Seng 22,496.09 +0.50%, Hang Seng Tech +0.48%). China's 10-year yield rose to 1.5313% from 1.5456% earlier in the week, while the US 10-year held at 5.04% with 10-year breakeven at 2.18%; 30 December morning quotes showed COMEX gold 3,556.0 (-0.23%), WTI 78.68 (-0.32%), USD/CNH 6.6703 (-0.02%) and the dollar index 106.77 (-0.02%). All eyes turn to the 9 December FOMC minutes due 31 December Beijing time, after the Fed's 25bp hike took rates to 4.00%-4.25%.",
+  "zh": "12月29日收盘，美股小幅回落（标普500 7,393.40，-0.34%；纳斯达克100 27,755.77，-0.60%；道指50,455.94，-0.05%），欧洲涨跌互现（德国DAX 26,493.64，+0.15%；法国CAC40 8,396.09，-0.06%；富时100 10,945.47，-0.01%）。亚太明显走强：日经225 60,755.81（+1.35%）、东证指数3,956.62（+1.02%）、韩国KOSPI 5,238.44（+1.93%），印度Nifty50 25,274.85（-0.46%）。内地股市上行（上证3,562.50，+0.25%；沪深300 +0.31%；创业板指+0.23%；科创50 +0.38%），中国香港市场反弹（恒生22,496.09，+0.50%；恒生科技+0.48%）。中国10年期国债收益率报1.5313%（本周稍早为1.5456%），美国10年期维持5.04%、10年期盈亏平衡通胀2.18%；12月30日早盘COMEX黄金3,556.0（-0.23%）、WTI 78.68（-0.32%）、美元兑离岸人民币6.6703（-0.02%）、美元指数106.77（-0.02%）。市场聚焦北京时间12月31日凌晨公布的12月9日FOMC会议纪要——此前美联储加息25个基点至4.00%-4.25%。"
  },
  "watchlist": [
   {
-   "en": "Fed 4.00%-4.25% (9 Dec, +25bp); CME prices 85% odds of a January 2027 +25bp to 4.25%-4.50% and 62.4% for +50bp by March; Dec minutes due 31 Dec",
-   "zh": "美联储4.00%-4.25%（12月9日，+25bp）；CME定价2027年1月加息25bp至4.25%-4.50%概率85%、3月底前累计+50bp概率62.4%；12月纪要12月31日公布"
+   "en": "Fed 4.00%-4.25% (9 Dec, +25bp, 12-0 vote); CME prices 85% odds of a January 2027 +25bp to 4.25%-4.50% and 62.4% for +50bp by March; Dec minutes due 31 Dec Beijing time",
+   "zh": "美联储4.00%-4.25%（12月9日，+25bp，12:0全票通过）；CME定价2027年1月加息25bp至4.25%-4.50%概率85%、3月底前累计+50bp概率62.4%；12月纪要北京时间12月31日凌晨公布"
   },
   {
-   "en": "Last close (28 Dec): S&P 500 7,418.97 (-0.16%), Nikkei 59,947.27 (-0.49%), Shanghai 3,553.67 (-0.11%), Hang Seng 22,383.55 (-1.38%)",
-   "zh": "最近收盘（12月28日）：标普500 7,418.97（-0.16%）、日经59,947.27（-0.49%）、上证3,553.67（-0.11%）、恒生22,383.55（-1.38%）"
+   "en": "Last close (29 Dec): S&P 500 7,393.40 (-0.34%), Nikkei 60,755.81 (+1.35%), Shanghai 3,562.50 (+0.25%), Hang Seng 22,496.09 (+0.50%)",
+   "zh": "最近收盘（12月29日）：标普500 7,393.40（-0.34%）、日经60,755.81（+1.35%）、上证3,562.50（+0.25%）、恒生22,496.09（+0.50%）"
   },
   {
-   "en": "Risk gauge: VIX 14.82, IG OAS 0.96%, HY OAS 3.53%, CCC OAS 13.36% (24 Dec)",
-   "zh": "风险指标：VIX 14.82、投资级OAS 0.96%、高收益OAS 3.53%、CCC级OAS 13.36%（12月24日）"
+   "en": "Risk gauge: VIX 15.43, IG OAS 0.96%, HY OAS 3.52%, CCC OAS 13.39% (28 Dec)",
+   "zh": "风险指标：VIX 15.43、投资级OAS 0.96%、高收益OAS 3.52%、CCC OAS 13.39%（12月28日）"
   },
   {
-   "en": "2Y 4.85% vs 10Y 5.04% — +19bp slope; 10Y breakeven 2.17%; China 10Y 1.5456%; JPN 10Y 2.720%; EAQ 10Y 3.8962%",
-   "zh": "2年期4.85%对10年期5.04%——期限利差+19bp；10年期盈亏平衡通胀率2.17%；中国10年期1.5456%；日本10年期2.720%；欧元区10年期3.8962%"
+   "en": "2Y 4.85% vs 10Y 5.04% — +19bp slope; 10Y breakeven 2.18%; China 10Y 1.5313%; JPN 10Y 2.806%; EAQ 10Y 3.9184%",
+   "zh": "2年期4.85%对10年期5.04%——陡峭度+19bp；10年期盈亏平衡通胀2.18%；中国10年期1.5313%；日本10年期2.806%；欧元区10年期3.9184%"
   },
   {
-   "en": "Gold 3,615.5 (+0.34%) / WTI 80.05 (+0.20%) on 29 Dec morning; copper CNY 101,340/t (28 Dec); BTC 49,226.34, ETH 1,576.97 (27 Dec)",
-   "zh": "12月29日早盘黄金3,615.5（+0.34%）/WTI 80.05（+0.20%）；铜101,340元/吨（12月28日）；比特币49,226.34、以太坊1,576.97（12月27日）"
+   "en": "Gold 3,556.0 (-0.23%) / WTI 78.68 (-0.32%) on 30 Dec morning; copper CNY 99,540/t (29 Dec); BTC 48,806.21, ETH 1,567.80 (28 Dec)",
+   "zh": "12月30日早盘黄金3,556.0（-0.23%）/ WTI 78.68（-0.32%）；铜99,540元/吨（12月29日）；比特币48,806.21、以太坊1,567.80（12月28日）"
   }
  ],
  "items": [
@@ -35,96 +35,72 @@
    "tag": "EQUITIES",
    "tag_zh": "股票",
    "title": {
-    "en": "Year-end rotation: US dips, DAX leads Europe, Hong Kong lags",
-    "zh": "年末轮动：美股小幅回落、德国DAX领涨欧洲、香港落后"
+    "en": "Asia outperforms into year-end; US slips ahead of FOMC minutes",
+    "zh": "亚太年末领跑，美股在FOMC纪要前小幅回落"
    },
    "body": {
-    "en": "On 28 December the S&P 500 fell 0.16% to 7,418.97, Nasdaq 100 0.28% to 27,924.63 and Dow 0.11% to 50,481.92. In Europe DAX rose 0.57% to 26,454.58 and CAC 40 0.23% to 8,401.16, while FTSE 100 was unchanged at 10,946.32. Japan's Nikkei 225 slipped 0.49% to 59,947.27 with TOPIX +0.14% to 3,916.57; Korea's KOSPI dropped 2.05% to 5,139.09 and India's Nifty 50 gained 0.44% to 25,390.65. Hong Kong weakened, with Hang Seng -1.38% to 22,383.55, Hang Seng Tech -3.48% to 3,495.72 and HSCEI -1.80% to 7,609.85. (iFinD, 28 December)",
-    "zh": "12月28日标普500跌0.16%至7,418.97点，纳斯达克100跌0.28%至27,924.63点，道指跌0.11%至50,481.92点。欧洲方面，德国DAX涨0.57%至26,454.58点、法国CAC40涨0.23%至8,401.16点，英国富时100持平于10,946.32点。日本日经225跌0.49%至59,947.27点、东证涨0.14%至3,916.57点；韩国KOSPI跌2.05%至5,139.09点，印度Nifty50涨0.44%至25,390.65点。中国香港走弱：恒生指数跌1.38%至22,383.55点、恒生科技跌3.48%至3,495.72点、恒生中国企业跌1.80%至7,609.85点。（iFinD，12月28日）"
-   },
-   "why": {
-    "en": "Why it matters: with the January Fed hike 85% priced, equity moves are increasingly driven by regional rate differentials and positioning rather than a single global risk appetite signal.",
-    "zh": "为何重要：1月美联储加息已被定价85%，股指表现更多受区域利差与仓位调整驱动，而非单一全球风险偏好信号。"
+    "en": "On 29 December the S&P 500 fell 0.34% to 7,393.40, Nasdaq 100 0.60% to 27,755.77 and Dow 0.05% to 50,455.94. In Europe DAX added 0.15% to 26,493.64 while CAC 40 eased 0.06% to 8,396.09 and FTSE 100 was flat at 10,945.47 (-0.01%). Japan led gains with Nikkei 225 +1.35% to 60,755.81 and TOPIX +1.02% to 3,956.62; Korea's KOSPI rose 1.93% to 5,238.44 and India's Nifty 50 slipped 0.46% to 25,274.85. Hong Kong rebounded: Hang Seng +0.50% to 22,496.09, Hang Seng Tech +0.48% to 3,512.56, HSCEI +0.48% to 7,646.54. US markets close on 1 January for New Year's Day; thin volumes and year-end rebalancing dominate. (iFinD, 29 December)",
+    "zh": "12月29日标普500下跌0.34%至7,393.40，纳斯达克100下跌0.60%至27,755.77，道指下跌0.05%至50,455.94。欧洲方面德国DAX上涨0.15%至26,493.64，法国CAC40回落0.06%至8,396.09，富时100基本持平于10,945.47（-0.01%）。日本领涨：日经225上涨1.35%至60,755.81，东证指数上涨1.02%至3,956.62；韩国KOSPI上涨1.93%至5,238.44，印度Nifty50回落0.46%至25,274.85。中国香港市场反弹，恒生指数上涨0.50%至22,496.09，恒生科技+0.48%至3,512.56，恒生中国企业+0.48%至7,646.54。美国市场1月1日元旦休市，清淡交投与年末再平衡主导盘面。（iFinD，12月29日）"
    }
   },
   {
    "tag": "RATES",
    "tag_zh": "利率",
    "title": {
-    "en": "China's 10-year eases to 1.5456%; US 10Y at 5.04%, breakeven 2.17%",
-    "zh": "中国10年期回落至1.5456%；美债10年期5.04%、盈亏平衡通胀2.17%"
+    "en": "China 10Y backs up to 1.5313%; US 10Y 5.04% and breakeven 2.18%",
+    "zh": "中国10年期回升至1.5313%；美债10年期5.04%、盈亏平衡通胀2.18%"
    },
    "body": {
-    "en": "US 2Y/10Y were 4.85%/5.04% on 24 December (2s10s +19bp), with the 30-year at 5.43% and 10-year breakeven at 2.17% on 28 December. China's 28 December curve was 1M 0.8996%, 3M 0.9865%, 6M 1.0445%, 1Y 1.0443%, 2Y 1.117%, 5Y 1.2648%, 7Y 1.3357%, 10Y 1.5456% and 30Y 1.9337%; the 10-year eased 4.41bp from 1.5497% on 25 December while the 30-year fell 2.76bp from 1.9613%. Euro-area 10-year spot was 3.8962% (24 December, 6M/20Y interpolated) and Japan's 10-year 2.720% (28 December, 30Y 4.027%). Money-market rates firmed: DR007 1.3324% and Shibor O/N 1.253% (28 December), with LPR 1Y at 3.00% (21 December).",
-    "zh": "12月24日美债2年期/10年期为4.85%/5.04%（2s10s +19bp），30年期5.43%；12月28日10年期盈亏平衡通胀率2.17%。中国12月28日曲线为：1月期0.8996%、3月期0.9865%、6月期1.0445%、1年期1.0443%、2年期1.117%、5年期1.2648%、7年期1.3357%、10年期1.5456%、30年期1.9337%；10年期较12月25日的1.5497%回落4.41bp，30年期较1.9613%回落2.76bp。欧元区10年期即期利率3.8962%（12月24日，6M/20Y为插值），日本10年期2.720%（12月28日，30年期4.027%）。资金面小幅收敛：12月28日DR007为1.3324%、Shibor隔夜1.253%，LPR 1年期3.00%（12月21日）。"
-   },
-   "why": {
-    "en": "Why it matters: China's long-end relief after last week's sell-off and a firmer DR007 point to a balanced liquidity stance, while the +19bp US slope keeps the trans-Pacific rate gap near 350bp at the 10-year.",
-    "zh": "为何重要：中国长端在上周抛售后企稳、DR007小幅回升，显示流动性立场均衡；美债+19bp的期限利差令中美10年期利差维持在约350bp。"
+    "en": "US 2Y/10Y/30Y stood at 4.85%/5.04%/5.44% on 28 December (2s10s +19bp), with 10-year breakeven inflation at 2.18% on 29 December and the Fed funds upper bound at 4.25%. China's 29 December curve was 1M 0.8421%, 3M 0.9314%, 6M 1.0423%, 1Y 1.0369%, 2Y 1.1045%, 3Y 1.1546%, 5Y 1.2598%, 7Y 1.3360%, 10Y 1.5313%, 20Y 1.9199% and 30Y 1.9100%; the 10-year was 1.5456% on 28 December. Euro-area 10-year spot was 3.9184% (28 December, 6M/20Y interpolated) and Japan's 10-year 2.806% (29 December, 30Y 4.112%). DR007 was 1.356% and Shibor O/N 1.256% on 29 December, with LPR 1Y at 3.00%. (iFinD)",
+    "zh": "12月28日美债2年/10年/30年期为4.85%/5.04%/5.44%（2s10s +19bp），12月29日10年期盈亏平衡通胀率2.18%，联邦基金利率上限4.25%。中国12月29日曲线：1月0.8421%、3月0.9314%、6月1.0423%、1年1.0369%、2年1.1045%、3年1.1546%、5年1.2598%、7年1.3360%、10年1.5313%、20年1.9199%、30年1.9100%；12月28日10年期为1.5456%。欧元区10年期即期利率3.9184%（12月28日，6M/20Y插值），日本10年期2.806%（12月29日，30年期4.112%）。12月29日DR007为1.356%、Shibor隔夜1.256%，1年期LPR为3.00%。（iFinD）"
    }
   },
   {
    "tag": "ASIA",
-   "tag_zh": "亚洲",
+   "tag_zh": "亚太",
    "title": {
-    "en": "China stabilises as telecoms and utilities lead; tech hardware remains under pressure",
-    "zh": "中国企稳，通信与公用事业领涨；科技硬件仍承压"
+    "en": "China tech leads a broad rebound; computers, software and IT services top the board",
+    "zh": "中国科技领涨反弹，计算机、软件与IT服务居前"
    },
    "body": {
-    "en": "Mainland China was little changed on 28 December: Shanghai Composite 3,553.67 (-0.11%), CSI 300 3,899.96 (-0.07%), CSI 500 6,311.96 (-0.09%), CSI 1000 5,897.71 (-0.55%), CSI 2000 2,467.33 (-0.50%), ChiNext 2,194.40 (+0.23%) and STAR 50 1,212.07 (-1.83%). Shanghai turnover was CNY 520.53bn and ChiNext CNY 278.03bn. Among SW Level-1 industries, telecommunications (+1.34%), utilities (+0.69%) and transportation (+0.57%) led, while electronics (-0.97%) and computer (-1.24%) lagged; over five sessions electronics fell 10.42%, telecommunications 11.07% and the semiconductor proxy 11.17%, while software development gained 2.02%.",
-    "zh": "12月28日中国内地总体平稳：上证指数3,553.67点（-0.11%）、沪深300报3,899.96点（-0.07%）、中证500跌0.09%、中证1000跌0.55%、中证2000跌0.50%、创业板指2,194.40点（+0.23%）、科创50报1,212.07点（-1.83%）。沪市成交5,205.28亿元、创业板成交2,780.27亿元。申万一级行业中，通信（+1.34%）、公用事业（+0.69%）、交通运输（+0.57%）领涨，电子（-0.97%）与计算机（-1.24%）落后；近5日电子跌10.42%、通信跌11.07%、半导体代理跌11.17%，而软件开发涨2.02%。"
-   },
-   "why": {
-    "en": "Why it matters: defensive and telecom names are absorbing rotation out of crowded AI hardware trades, a divergence that also showed up in Hong Kong tech's -3.48% drop.",
-    "zh": "为何重要：防御性与通信板块承接了拥挤AI硬件交易的轮出资金，这一分化亦体现在恒生科技-3.48%的回调中。"
+    "en": "Mainland equities rose on 29 December: Shanghai Composite +0.25% to 3,562.50, CSI 300 +0.31% to 3,912.01, CSI 500 +0.06%, CSI 1000 +0.61%, CSI 2000 +1.15%, ChiNext +0.23% and STAR 50 +0.38%. Among the 31 SW Level-1 industries, computer gained 2.45% and telecommunications 1.87%, while power equipment fell 1.25% and beauty care 1.37%; supplementary technology splits were led by high & new technology +3.01%, IT services +2.87% and computer equipment +2.51% (overlapping with parent industries, not additive). Semiconductor ETF proxy in the US fell 1.85% while US energy rose 1.30% on 29 December. (iFinD, Eastmoney)",
+    "zh": "12月29日内地股市普涨：上证指数+0.25%至3,562.50，沪深300 +0.31%至3,912.01，中证500 +0.06%，中证1000 +0.61%，中证2000 +1.15%，创业板指+0.23%，科创50 +0.38%。申万一级31个行业中计算机上涨2.45%、通信上涨1.87%，电力设备下跌1.25%、美容护理下跌1.37%；科技细分中高新技术+3.01%、IT服务+2.87%、计算机设备+2.51%（与上级行业重叠，不可加总）。美股12月29日行业ETF代理中半导体下跌1.85%，能源上涨1.30%。（iFinD、东方财富）"
    }
   },
   {
    "tag": "RISK",
    "tag_zh": "风险",
    "title": {
-    "en": "VIX cools to 14.82; credit spreads near cycle tights; bitcoin holds 49,226",
-    "zh": "VIX回落至14.82；信用利差接近周期低位；比特币守在49,226"
+    "en": "VIX at 15.43, credit spreads near cycle tights; bitcoin at 48,806",
+    "zh": "VIX报15.43，信用利差处于周期低位；比特币48,806"
    },
    "body": {
-    "en": "The VIX was 14.82 on 24 December, down from 15.68 on 23 December. US credit spreads stayed tight: IG OAS 0.96%, HY OAS 3.53% and CCC OAS 13.36% (24 December), versus 0.97%, 3.58% and 13.41% on 22 December. Bitcoin was 49,226.34 and ether 1,576.97 (27 December), unchanged from the prior reading but still well below late-November levels near 59,500.",
-    "zh": "12月24日VIX为14.82，低于12月23日的15.68。美国信用利差维持偏窄：投资级OAS 0.96%、高收益OAS 3.53%、CCC级OAS 13.36%（12月24日），对比12月22日的0.97%、3.58%与13.41%。比特币49,226.34、以太坊1,576.97（12月27日），与上一次读数持平，但仍显著低于11月末接近59,500的水平。"
-   },
-   "why": {
-    "en": "Why it matters: holiday-thin volatility and near-cycle-tight spreads leave limited cushion if the 31 December FOMC minutes reinforce a January hike or signal a faster 2027 path.",
-    "zh": "为何重要：假期清淡波动与接近周期低位的利差缓冲有限，若12月31日FOMC纪要强化1月加息或更快2027紧缩路径，市场易出现重新定价。"
+    "en": "VIX was 15.43 on 28 December, well below the September spike, while US IG OAS stayed at 0.96%, HY OAS eased to 3.52% and CCC OAS stood at 13.39% (28 December). Risk appetite is being tested by thin year-end liquidity and the upcoming FOMC minutes rather than by credit stress. Bitcoin was 48,806.21 and Ethereum 1,567.80 on 28 December, both little changed over the past week. (FRED, Coinbase)",
+    "zh": "12月28日VIX报15.43，显著低于9月高点；美国投资级OAS维持0.96%，高收益OAS回落至3.52%，CCC OAS为13.39%。年末流动性偏薄与即将公布的FOMC纪要而非信用压力，是当前风险偏好的主要考验。12月28日比特币报48,806.21、以太坊1,567.80，近一周变动有限。（FRED、Coinbase）"
    }
   },
   {
    "tag": "MACRO",
    "tag_zh": "宏观",
    "title": {
-    "en": "US core PCE 3.4% keeps tightening bias; China activity stays soft",
-    "zh": "美国核心PCE 3.4%维持紧缩倾向；中国内需仍偏弱"
+    "en": "US core PCE 3.4% keeps tightening bias; China data still soft",
+    "zh": "美国核心PCE 3.4%维持紧缩倾向；中国数据仍偏弱"
    },
    "body": {
-    "en": "US November core PCE rose 3.4% YoY (headline 3.8%), a three-year high; other US readings: CPI 3.7% and core CPI 2.9% (November), ISM manufacturing PMI 55.4 (November), retail sales +6.81% YoY (October), unemployment 4.0% and nonfarm payrolls -6.0k (November), debt/GDP 121.48% (Q2 2026). China: CPI +0.6%, PPI +5.3%, manufacturing PMI 49.4, retail sales +0.5%, surveyed unemployment 5.1%, M1 +4.2% and M2 +7.1% (all November), GDP +4.6% YTD (Q3). Euro-area HICP 3.63% (November) and Japan's unemployment 2.4% (October).",
-    "zh": "美国11月核心PCE同比3.4%（整体3.8%），创三年新高；其他读数：11月CPI 3.7%、核心CPI 2.9%，11月ISM制造业PMI 55.4，10月零售销售同比+6.81%，11月失业率4.0%、非农就业-6.0千，二季度债务/GDP 121.48%。中国：11月CPI +0.6%、PPI +5.3%、制造业PMI 49.4、社零同比+0.5%、城镇调查失业率5.1%、M1 +4.2%、M2 +7.1%，三季度GDP累计同比+4.6%。欧元区11月HICP 3.63%，日本10月失业率2.4%。"
-   },
-   "why": {
-    "en": "Why it matters: sticky US inflation against soft Chinese demand continues to widen the trans-Pacific policy gap, anchoring a strong dollar and high US term yields.",
-    "zh": "为何重要：美国通胀黏性与中国内需偏弱并存，跨太平洋政策分化延续，支撑强美元与美债高期限收益率。"
+    "en": "US November core PCE rose 3.4% YoY (headline 3.8%), a three-year high, alongside CPI 3.7% and core CPI 2.9%; ISM manufacturing PMI was 55.4 in November and seasonally adjusted retail sales +6.8104% YoY in October, with unemployment at 4.0%. China's November CPI +0.6%, PPI +5.3%, manufacturing PMI 49.4, retail sales +0.5%, surveyed unemployment 5.1%, M1 +4.2% and M2 +7.1%, with Q3 GDP +4.6% YTD. The divergence between firm US inflation and soft Chinese activity keeps the US yield premium wide and supports the dollar. (iFinD, BEA, NBS, PBOC)",
+    "zh": "美国11月核心PCE同比3.4%（整体3.8%），创三年新高；11月CPI同比3.7%、核心CPI 2.9%，11月ISM制造业PMI 55.4，10月季调零售销售同比+6.8104%，失业率4.0%。中国11月CPI +0.6%、PPI +5.3%、制造业PMI 49.4、社零同比+0.5%、城镇调查失业率5.1%、M1 +4.2%、M2 +7.1%，三季度GDP累计同比+4.6%。美国通胀偏韧与中国内需偏弱的分化，令美债收益率溢价维持高位并支撑美元。（iFinD、美国经济分析局、国家统计局、中国人民银行）"
    }
   },
   {
    "tag": "FX & COMMODITIES",
-   "tag_zh": "外汇与商品",
+   "tag_zh": "外汇与大宗商品",
    "title": {
-    "en": "Copper breaks CNY 100,000/t while gold slides; yen weakens past 162",
-    "zh": "铜价突破10万元/吨、黄金下挫；日元跌破162"
+    "en": "Dollar firm near 106.8; gold slips below 3,560, copper retreats from CNY 100k",
+    "zh": "美元稳于106.8附近；黄金跌破3,560，铜价自10万元回落"
    },
    "body": {
-    "en": "On 28 December USD/CNY was 6.6831 (+0.060% 1d, -0.309% 5d), EUR/USD 1.0677 (-0.168% 1d, -0.252% 5d), USD/JPY 162.57 (+0.383% 1d, +0.663% 5d), GBP/USD 1.2781 (+0.047% 1d, -0.125% 5d) and AUD/USD 0.6501 (-0.246% 1d, +0.510% 5d). On 29 December morning USD/CNH was 6.6811 (-0.02%) and the dollar index 106.36 (-0.07%). COMEX gold was 3,615.5 (+0.34%) on 29 December morning after spot gold fell below 3,590 intraday on 28 December (low 3,581.53; down more than 17% YTD, worst since 2013), while WTI was 80.05 (+0.20%); FRED WTI 86.64 and Brent 93.05 (22 December). Chinese copper spot jumped to CNY 101,340/t (28 December) from 99,268.33/t, clearing the CNY 100,000 mark.",
-    "zh": "12月28日美元兑人民币6.6831（近1日+0.060%、近5日-0.309%），欧元兑美元1.0677（近1日-0.168%、近5日-0.252%），美元兑日元162.57（近1日+0.383%、近5日+0.663%），英镑兑美元1.2781（近1日+0.047%、近5日-0.125%），澳元兑美元0.6501（近1日-0.246%、近5日+0.510%）。12月29日早盘美元兑离岸人民币6.6811（-0.02%）、美元指数106.36（-0.07%）。12月29日早盘COMEX黄金3,615.5（+0.34%）；12月28日现货黄金盘中一度跌破3,590美元（低点3,581.53，年内跌超17%、创2013年以来最差年度表现）；WTI原油80.05（+0.20%）；FRED口径12月22日WTI为86.64、布伦特93.05。中国铜现货由99,268.33元/吨升至101,340元/吨（12月28日），突破10万元/吨。"
-   },
-   "why": {
-    "en": "Why it matters: gold's sensitivity to the hawkish Fed repricing contrasts with copper's breakout, pointing to supply-driven industrial metals strength even as the dollar and 5.04% US 10-year yield weigh on precious metals.",
-    "zh": "为何重要：黄金对鹰派美联储重定价高度敏感，与铜价突破形成反差，显示工业金属更多受供给驱动，而强美元与5.04%的美债10年期收益率压制贵金属。"
+    "en": "On 29 December USD/CNY was 6.6726 (-0.157% 1d, -0.471% 5d), EUR/USD 1.0662 (-0.140%, -0.420%), GBP/USD 1.2782 (+0.008%, -0.031%), USD/JPY 162.79 (+0.135%, +0.724%) and AUD/USD 0.6507 (+0.092%, +0.370%). On 30 December morning USD/CNH was 6.6703 (-0.02%) and the dollar index 106.77 (-0.02%). COMEX gold fell to 3,556.0 (-0.23%) and NYMEX WTI to 78.68 (-0.32%); Chinese copper spot eased to CNY 99,540/t on 29 December from 101,340/t a day earlier, after briefly breaking CNY 100,000/t. Higher-for-longer US rates and a firm dollar continue to cap non-yielding assets. (ECB/Frankfurter, Eastmoney, iFinD)",
+    "zh": "12月29日美元兑人民币6.6726（近1日-0.157%、近5日-0.471%），欧元兑美元1.0662（-0.140%、-0.420%），英镑兑美元1.2782（+0.008%、-0.031%），美元兑日元162.79（+0.135%、+0.724%），澳元兑美元0.6507（+0.092%、+0.370%）。12月30日早盘美元兑离岸人民币6.6703（-0.02%）、美元指数106.77（-0.02%）。COMEX黄金跌至3,556.0（-0.23%），NYMEX WTI报78.68（-0.32%）；中国铜现货由12月28日101,340元/吨回落至12月29日99,540元/吨，此前一度突破10万元/吨。更高更久的美国利率与偏强美元继续压制无息资产。（ECB/Frankfurter、东方财富、iFinD）"
    }
   },
   {
@@ -135,28 +111,20 @@
     "zh": "美联储利率4.00%-4.25%；12月31日纪要前1月加息概率85%"
    },
    "body": {
-    "en": "The Fed hiked 25bp to 4.00%-4.25% on 9 December (12-0 vote), its second hike of 2026, with the dot plot implying two more 25bp moves in 2027. CME FedWatch prices an 85% probability of a January 2027 +25bp to 4.25%-4.50% and 62.4% odds of +50bp by March; December FOMC minutes are due 31 December (03:00 Beijing time).Societe Generale and Danske Bank expect the minutes to confirm support for consecutive January/March hikes, while Citi argues the Fed may pivot to cuts by late 2027 as high policy rates weigh on AI-driven investment. The ECB hiked to a 2.75% deposit rate on 17 December, the BoJ to 1.5% on 18 December (31-year high), and the BoE held at 4% on a 5-4 vote, with Commerzbank not ruling out a February 2027 hike.",
-    "zh": "美联储12月9日以12:0投票加息25个基点至4.00%-4.25%，为年内第二次加息，点阵图暗示2027年还将加息两次各25个基点。CME FedWatch定价2027年1月加息25个基点至4.25%-4.50%概率85%、3月底前累计加息50个基点概率62.4%；12月FOMC会议纪要将于12月31日北京时间凌晨3点公布。法兴银行与丹斯克银行预计纪要将确认委员支持1月、3月连续加息；花旗则认为高政策利率已足以拖累AI相关投资，美联储或于2027年末转向降息。欧央行12月17日加息至存款利率2.75%，日央行12月18日加息至1.5%（31年新高），英央行以5:4维持4%，德国商业银行不排除2027年2月再度加息。"
-   },
-   "why": {
-    "en": "Why it matters: the minutes and Q4 earnings season will decide whether early 2027 trades the 'final hike' or 'extended tightening' narrative, with gold and credit spreads most exposed to either surprise.",
-    "zh": "为何重要：纪要与四季度财报季将决定2027年初市场交易「最后加息」还是「延长紧缩」，黄金与信用利差对任一意外最为敏感。"
+    "en": "The FOMC voted 12-0 on 9 December to raise the federal funds target range by 25bp to 4.00%-4.25%, with the dot plot median for end-2027 at 4.6% implying two further hikes. CME FedWatch prices an 85% chance of a +25bp move in January 2027 and 62.4% for a cumulative +50bp by March. Minutes of the December meeting are due on 31 December Beijing time; investors will parse internal divisions between inflation hawks and those concerned about AI-related valuations. Citi argues the policy rate is already restrictive enough to slow AI investment and sees cuts by late 2027, while the Trump administration continues to press for lower rates. The US Treasury also auctions USD 183bn of medium-term notes this week. (Fed, CME, media reports)",
+    "zh": "FOMC于12月9日以12:0全票通过加息25个基点，将联邦基金目标区间上调至4.00%-4.25%；点阵图对2027年底利率中值4.6%，隐含还有两次25bp加息。CME FedWatch定价2027年1月加息25bp概率85%、3月底前累计+50bp概率62.4%。12月会议纪要将于北京时间12月31日凌晨公布，市场将关注通胀鹰派与担忧AI估值阵营的内部分歧。花旗认为政策利率已足以放缓AI投资、预计2027年底前转向降息；特朗普政府则持续施压降息。美国财政部本周还将拍卖1,830亿美元中期国债。（美联储、CME、媒体报道）"
    }
   },
   {
    "tag": "TECH",
    "tag_zh": "科技",
    "title": {
-    "en": "Nvidia's $115.8bn quarter underscores AI demand; EUV and HBM bottlenecks tighten",
-    "zh": "英伟达单季营收1,158亿美元印证AI需求；EUV与HBM瓶颈收紧"
+    "en": "Nvidia's USD 70bn AI investment web and the ASIC challenge",
+    "zh": "英伟达700亿美元AI投资网络与ASIC路线挑战"
    },
    "body": {
-    "en": "Nvidia's FY2027 Q3 revenue reached $115.84bn (+103.2% YoY), with data centre revenue $107.6bn (+110%); next-quarter guidance midpoint is $130bn and Vera Rubin NVL72 contributed nearly $20bn in its first shipping quarter. Yet the stock closed at $141.83 on 25 December, down 24.90% YTD after export-control headlines and leadership changes, though up 13.76% over the past week. Epoch AI estimates Nvidia's AI chips consumed 5.8%-8.9% of global EUV lithography capacity in 2026 (about 1% three years ago), with 58% of that EUV use from HBM production — a structural supply constraint as Rubin increases exposure counts. Reports of a potential ~$250bn SpaceX Nvidia chip purchase in 2027 remain unconfirmed, while US chip-export controls and restricted overseas compute rental continue to push Chinese hyperscalers toward domestic alternatives; JPMorgan's AI Tracker estimates ~43.86GW of announced 2026+ frontier-lab compute capacity.",
-    "zh": "英伟达2027财年三季度营收达1,158.4亿美元（同比+103.2%），数据中心业务1,076亿美元（同比+110%）；下一季度营收指引中值1,300亿美元，Vera Rubin NVL72在出货首季贡献近200亿美元。但股价12月25日收报141.83美元，受出口管制消息与领导层变动影响年初至今下跌24.90%，近一周反弹13.76%。Epoch AI估算英伟达AI芯片2026年占用全球EUV光刻产能的5.8%-8.9%（三年前约1%），其中约58%来自HBM生产；随着Rubin架构曝光次数增加，供给约束呈结构性。媒体所称SpaceX拟在2027年采购约2,500亿美元英伟达芯片仍未获证实；美国芯片出口管制与海外算力租赁限制继续推动中国头部厂商转向国产替代。摩根大通AI Tracker统计前沿AI实验室已公布的2026年及以后算力规划容量约43.86GW。"
-   },
-   "why": {
-    "en": "Why it matters: demand remains robust but the binding constraint has shifted upstream to EUV/HBM capacity and export licences, extending the AI capex cycle while raising financing and supply-chain risk.",
-    "zh": "为何重要：需求依然强劲，但约束已上移至EUV/HBM产能与出口许可，AI资本开支周期被拉长，同时融资与供应链风险上升。"
+    "en": "CNBC reported Nvidia invested at least USD 70bn in 2026 across 148 funding rounds — including OpenAI, Anthropic, xAI, CoreWeave, Nebius and Nscale — to support GPU demand, with equity securities purchases of USD 58.1bn in the first nine months of FY2027. Musk clarified that SpaceX pays the same prices as other Nvidia customers, dismissing reports of special discounts tied to a potential USD 250bn 2027 chip order. Michael Burry closed Nvidia call options and bought Broadcom shares and LEAPS, arguing custom ASICs from hyperscalers are eroding GPU dominance. Nvidia also restructured its system-level test division as chip complexity rises, while a US chip-export bill faces a 1 January decision deadline. (CNBC, media reports)",
+    "zh": "据CNBC报道，英伟达2026年参与148轮融资、对外投资至少700亿美元，覆盖OpenAI、Anthropic、xAI、CoreWeave、Nebius与Nscale等，以支撑GPU需求；2027财年前九个月购入股权证券达581亿美元。马斯克澄清SpaceX采购英伟达芯片与其他客户价格一致，否认与传言中2027年约2,500亿美元订单相关的特惠待遇。迈克尔·伯里清仓英伟达看涨期权并买入博通现货及长期看涨期权，认为超大厂商自研ASIC正削弱GPU统治力。英伟达同期重组系统级测试部门以应对芯片复杂度上升；美国芯片出口法案需在1月1日前完成决策。（CNBC、媒体报道）"
    }
   }
  ]

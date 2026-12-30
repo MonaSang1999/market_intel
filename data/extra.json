@@ -1,1756 +1,1523 @@
 {
-  "generated_at": "2026-12-29T08:57:37+08:00",
-  "movers": {
-    "cn_gainers": [
-      {
-        "code": "300001",
-        "name": "特锐德",
-        "name_en": "特锐德",
-        "name_zh": "特锐德",
-        "price": 32.26,
-        "change_pct": 20.01,
-        "mktcap": 34044872021
-      },
-      {
-        "code": "301273",
-        "name": "瑞晨环保",
-        "name_en": "瑞晨环保",
-        "name_zh": "瑞晨环保",
-        "price": 47.87,
-        "change_pct": 20.01,
-        "mktcap": 4801289578
-      },
-      {
-        "code": "688635",
-        "name": "长进光子",
-        "name_en": "长进光子",
-        "name_zh": "长进光子",
-        "price": 157.27,
-        "change_pct": 20.0,
-        "mktcap": 14731480900
-      },
-      {
-        "code": "300886",
-        "name": "华业香料",
-        "name_en": "华业香料",
-        "name_zh": "华业香料",
-        "price": 24.31,
-        "change_pct": 19.99,
-        "mktcap": 1826118580
-      },
-      {
-        "code": "301030",
-        "name": "*ST仕净",
-        "name_en": "*ST仕净",
-        "name_zh": "*ST仕净",
-        "price": 3.43,
-        "change_pct": 19.93,
-        "mktcap": 694174822
-      },
-      {
-        "code": "688066",
-        "name": "航天宏图",
-        "name_en": "航天宏图",
-        "name_zh": "航天宏图",
-        "price": 0.67,
-        "change_pct": 19.64,
-        "mktcap": 205591872
-      },
-      {
-        "code": "600491",
-        "name": "龙元建设",
-        "name_en": "龙元建设",
-        "name_zh": "龙元建设",
-        "price": 0.95,
-        "change_pct": 10.47,
-        "mktcap": 1453270057
-      },
-      {
-        "code": "002088",
-        "name": "鲁阳节能",
-        "name_en": "鲁阳节能",
-        "name_zh": "鲁阳节能",
-        "price": 6.88,
-        "change_pct": 10.08,
-        "mktcap": 3496862760
-      },
-      {
-        "code": "000011",
-        "name": "深物业A",
-        "name_en": "深物业A",
-        "name_zh": "深物业A",
-        "price": 6.67,
-        "change_pct": 10.07,
-        "mktcap": 3975180544
-      },
-      {
-        "code": "600120",
-        "name": "浙江东方",
-        "name_en": "浙江东方",
-        "name_zh": "浙江东方",
-        "price": 5.25,
-        "change_pct": 10.06,
-        "mktcap": 17930752833
-      }
-    ],
-    "cn_losers": [
-      {
-        "code": "300152",
-        "name": "*ST动力",
-        "name_en": "*ST动力",
-        "name_zh": "*ST动力",
-        "price": 0.7,
-        "change_pct": -20.45,
-        "mktcap": 498960000
-      },
-      {
-        "code": "300758",
-        "name": "七彩化学",
-        "name_en": "七彩化学",
-        "name_zh": "七彩化学",
-        "price": 7.68,
-        "change_pct": -20.0,
-        "mktcap": 3065208054
-      },
-      {
-        "code": "300589",
-        "name": "江龙船艇",
-        "name_en": "江龙船艇",
-        "name_zh": "江龙船艇",
-        "price": 7.94,
-        "change_pct": -19.96,
-        "mktcap": 2998683888
-      },
-      {
-        "code": "600734",
-        "name": "实达集团",
-        "name_en": "实达集团",
-        "name_zh": "实达集团",
-        "price": 1.34,
-        "change_pct": -10.07,
-        "mktcap": 2918926162
-      },
-      {
-        "code": "600467",
-        "name": "好当家",
-        "name_en": "好当家",
-        "name_zh": "好当家",
-        "price": 2.69,
-        "change_pct": -10.03,
-        "mktcap": 3930074678
-      }
-    ],
-    "cn_largecap": [
-      {
-        "code": "001011",
-        "name": "主测1DR-UWVD",
-        "name_en": "主测1DR-UWVD",
-        "name_zh": "主测1DR-UWVD",
-        "price": 488.0,
-        "change_pct": 9.87,
-        "mktcap": 52618954014720
-      },
-      {
-        "code": "001012",
-        "name": "C特测存1-UWVD",
-        "name_en": "C特测存1-UWVD",
-        "name_zh": "C特测存1-UWVD",
-        "price": 66.93,
-        "change_pct": -5.92,
-        "mktcap": 6858923003904
-      },
-      {
-        "code": "601398",
-        "name": "工商银行",
-        "name_en": "ICBC",
-        "name_zh": "工商银行",
-        "price": 8.9,
-        "change_pct": -0.67,
-        "mktcap": 3172015688092
-      },
-      {
-        "code": "601939",
-        "name": "建设银行",
-        "name_en": "China Construction Bank",
-        "name_zh": "建设银行",
-        "price": 11.72,
-        "change_pct": 0.09,
-        "mktcap": 3065956470699
-      },
-      {
-        "code": "601288",
-        "name": "农业银行",
-        "name_en": "Agricultural Bank of China",
-        "name_zh": "农业银行",
-        "price": 7.63,
-        "change_pct": -0.78,
-        "mktcap": 2670370548451
-      },
-      {
-        "code": "688825",
-        "name": "长鑫科技",
-        "name_en": "ChangXin Memory",
-        "name_zh": "长鑫科技",
-        "price": 36.44,
-        "change_pct": -1.46,
-        "mktcap": 2473696570366
-      },
-      {
-        "code": "601857",
-        "name": "中国石油",
-        "name_en": "PetroChina",
-        "name_zh": "中国石油",
-        "price": 12.89,
-        "change_pct": 1.82,
-        "mktcap": 2359140404074
-      },
-      {
-        "code": "601988",
-        "name": "中国银行",
-        "name_en": "Bank of China",
-        "name_zh": "中国银行",
-        "price": 6.94,
-        "change_pct": -0.57,
-        "mktcap": 2236154137989
-      },
-      {
-        "code": "600519",
-        "name": "贵州茅台",
-        "name_en": "Kweichow Moutai",
-        "name_zh": "贵州茅台",
-        "price": 1528.0,
-        "change_pct": -0.23,
-        "mktcap": 1910124686328
-      },
-      {
-        "code": "309811",
-        "name": "创测1DR-UVD",
-        "name_en": "创测1DR-UVD",
-        "name_zh": "创测1DR-UVD",
-        "price": 15.74,
-        "change_pct": 0.0,
-        "mktcap": 1697339063091
-      }
-    ],
-    "us_gainers": [
-      {
-        "code": "SXTC",
-        "name": "苏轩堂",
-        "name_en": "苏轩堂",
-        "name_zh": "苏轩堂",
-        "price": 0.788,
-        "change_pct": 91.73,
-        "mktcap": 1115811
-      },
-      {
-        "code": "BDAI",
-        "name": "Biddance AI Systems Inc-A",
-        "name_en": "Biddance AI Systems Inc-A",
-        "name_zh": "Biddance AI Systems Inc-A",
-        "price": 2.41,
-        "change_pct": 82.58,
-        "mktcap": 31310383
-      },
-      {
-        "code": "UCAR",
-        "name": "优品车",
-        "name_en": "优品车",
-        "name_zh": "优品车",
-        "price": 6.92,
-        "change_pct": 70.86,
-        "mktcap": 12282917
-      },
-      {
-        "code": "CTW",
-        "name": "CTW-A",
-        "name_en": "CTW-A",
-        "name_zh": "CTW-A",
-        "price": 1.69,
-        "change_pct": 65.69,
-        "mktcap": 105674091
-      },
-      {
-        "code": "BIII_U",
-        "name": "Black Spade Acquisition III Co ",
-        "name_en": "Black Spade Acquisition III Co ",
-        "name_zh": "Black Spade Acquisition III Co ",
-        "price": 19.0,
-        "change_pct": 62.39,
-        "mktcap": 437000000
-      },
-      {
-        "code": "COOT",
-        "name": "Australian Oilseeds Holdings Lt",
-        "name_en": "Australian Oilseeds Holdings Lt",
-        "name_zh": "Australian Oilseeds Holdings Lt",
-        "price": 1.66,
-        "change_pct": 59.62,
-        "mktcap": 1460979
-      },
-      {
-        "code": "FFR",
-        "name": "FF EAI Robotics Ecosystem Inc",
-        "name_en": "FF EAI Robotics Ecosystem Inc",
-        "name_zh": "FF EAI Robotics Ecosystem Inc",
-        "price": 1.06,
-        "change_pct": 48.19,
-        "mktcap": 29334754
-      },
-      {
-        "code": "BODI",
-        "name": "The Beachbody Co Inc-A",
-        "name_en": "The Beachbody Co Inc-A",
-        "name_zh": "The Beachbody Co Inc-A",
-        "price": 2.9,
-        "change_pct": 47.58,
-        "mktcap": 21184671
-      },
-      {
-        "code": "GLU_A",
-        "name": "The Gabelli Global Utility & In",
-        "name_en": "The Gabelli Global Utility & In",
-        "name_zh": "The Gabelli Global Utility & In",
-        "price": 206.1,
-        "change_pct": 44.57,
-        "mktcap": 2262360
-      },
-      {
-        "code": "MWG",
-        "name": "Multi Ways Holdings Ltd-A",
-        "name_en": "Multi Ways Holdings Ltd-A",
-        "name_zh": "Multi Ways Holdings Ltd-A",
-        "price": 2.09,
-        "change_pct": 42.66,
-        "mktcap": 10746830
-      }
-    ],
-    "us_losers": [
-      {
-        "code": "RETO",
-        "name": "瑞图生态",
-        "name_en": "瑞图生态",
-        "name_zh": "瑞图生态",
-        "price": 0.128,
-        "change_pct": -58.68,
-        "mktcap": 116110
-      },
-      {
-        "code": "DAIC",
-        "name": "CID HoldCo Inc",
-        "name_en": "CID HoldCo Inc",
-        "name_zh": "CID HoldCo Inc",
-        "price": 0.161,
-        "change_pct": -55.18,
-        "mktcap": 866739
-      },
-      {
-        "code": "SVAQU",
-        "name": "Silicon Valley Acquisition Corp",
-        "name_en": "Silicon Valley Acquisition Corp",
-        "name_zh": "Silicon Valley Acquisition Corp",
-        "price": 7.13,
-        "change_pct": -45.15,
-        "mktcap": 209058374
-      },
-      {
-        "code": "ATER",
-        "name": "Aterian Inc",
-        "name_en": "Aterian Inc",
-        "name_zh": "Aterian Inc",
-        "price": 1.345,
-        "change_pct": -41.27,
-        "mktcap": 352231858
-      },
-      {
-        "code": "BQ",
-        "name": "波奇宠物",
-        "name_en": "波奇宠物",
-        "name_zh": "波奇宠物",
-        "price": 0.448,
-        "change_pct": -40.86,
-        "mktcap": 6655639
-      }
-    ],
-    "us_largecap": [
-      {
-        "code": "AAPL",
-        "name": "苹果",
-        "name_en": "Apple",
-        "name_zh": "苹果",
-        "price": 343.76,
-        "change_pct": -0.55,
-        "mktcap": 4995582884320
-      },
-      {
-        "code": "GOOGL",
-        "name": "谷歌-A",
-        "name_en": "Alphabet A",
-        "name_zh": "谷歌-A",
-        "price": 290.16,
-        "change_pct": -0.94,
-        "mktcap": 3567227040000
-      },
-      {
-        "code": "GOOG",
-        "name": "谷歌-C",
-        "name_en": "Alphabet C",
-        "name_zh": "谷歌-C",
-        "price": 285.76,
-        "change_pct": -1.19,
-        "mktcap": 3513133440000
-      },
-      {
-        "code": "MSFT",
-        "name": "微软",
-        "name_en": "Microsoft",
-        "name_zh": "微软",
-        "price": 463.73,
-        "change_pct": -0.62,
-        "mktcap": 3443749199599
-      },
-      {
-        "code": "NVDA",
-        "name": "英伟达",
-        "name_en": "NVIDIA",
-        "name_zh": "英伟达",
-        "price": 141.85,
-        "change_pct": 0.01,
-        "mktcap": 3404400000000
-      },
-      {
-        "code": "AMZN",
-        "name": "亚马逊",
-        "name_en": "Amazon",
-        "name_zh": "亚马逊",
-        "price": 274.04,
-        "change_pct": -0.06,
-        "mktcap": 2963232421376
-      },
-      {
-        "code": "SPCX",
-        "name": "SpaceX",
-        "name_en": "SpaceX",
-        "name_zh": "SpaceX",
-        "price": 154.47,
-        "change_pct": -0.44,
-        "mktcap": 2097866911129
-      },
-      {
-        "code": "ANT",
-        "name": "Anthropic",
-        "name_en": "Anthropic",
-        "name_zh": "Anthropic",
-        "price": 154.16,
-        "change_pct": -1.84,
-        "mktcap": 2037940053268
-      },
-      {
-        "code": "AVGO",
-        "name": "博通",
-        "name_en": "Broadcom",
-        "name_zh": "博通",
-        "price": 404.12,
-        "change_pct": 1.44,
-        "mktcap": 1933300503568
-      },
-      {
-        "code": "META",
-        "name": "Meta Platforms Inc-A",
-        "name_en": "Meta Platforms",
-        "name_zh": "Meta Platforms",
-        "price": 729.11,
-        "change_pct": -1.06,
-        "mktcap": 1892945459975
-      }
-    ],
-    "asof": "2026-12-29 08:51"
-  },
-  "us_curve_3t": {
-    "points": [
-      {
-        "today": {
-          "date": "2026-12-24",
-          "value": 4.35
-        },
-        "week": {
-          "date": "2026-12-22",
-          "value": 4.34
-        },
-        "month": {
-          "date": "2026-11-30",
-          "value": 4.28
-        },
-        "asof": "2026-12-24",
-        "tenor": "1M"
-      },
-      {
-        "today": {
-          "date": "2026-12-24",
-          "value": 4.46
-        },
-        "week": {
-          "date": "2026-12-22",
-          "value": 4.45
-        },
-        "month": {
-          "date": "2026-11-30",
-          "value": 4.32
-        },
-        "asof": "2026-12-24",
-        "tenor": "3M"
-      },
-      {
-        "today": {
-          "date": "2026-12-24",
-          "value": 4.66
-        },
-        "week": {
-          "date": "2026-12-22",
-          "value": 4.65
-        },
-        "month": {
-          "date": "2026-11-30",
-          "value": 4.5
-        },
-        "asof": "2026-12-24",
-        "tenor": "6M"
-      },
-      {
-        "today": {
-          "date": "2026-12-24",
-          "value": 4.77
-        },
-        "week": {
-          "date": "2026-12-22",
-          "value": 4.74
-        },
-        "month": {
-          "date": "2026-11-30",
-          "value": 4.64
-        },
-        "asof": "2026-12-24",
-        "tenor": "1Y"
-      },
-      {
-        "today": {
-          "date": "2026-12-24",
-          "value": 4.85
-        },
-        "week": {
-          "date": "2026-12-22",
-          "value": 4.85
-        },
-        "month": {
-          "date": "2026-11-30",
-          "value": 4.74
-        },
-        "asof": "2026-12-24",
-        "tenor": "2Y"
-      },
-      {
-        "today": {
-          "date": "2026-12-24",
-          "value": 4.85
-        },
-        "week": {
-          "date": "2026-12-22",
-          "value": 4.85
-        },
-        "month": {
-          "date": "2026-11-30",
-          "value": 4.74
-        },
-        "asof": "2026-12-24",
-        "tenor": "3Y"
-      },
-      {
-        "today": {
-          "date": "2026-12-24",
-          "value": 4.86
-        },
-        "week": {
-          "date": "2026-12-22",
-          "value": 4.86
-        },
-        "month": {
-          "date": "2026-11-30",
-          "value": 4.76
-        },
-        "asof": "2026-12-24",
-        "tenor": "5Y"
-      },
-      {
-        "today": {
-          "date": "2026-12-24",
-          "value": 4.93
-        },
-        "week": {
-          "date": "2026-12-22",
-          "value": 4.92
-        },
-        "month": {
-          "date": "2026-11-30",
-          "value": 4.83
-        },
-        "asof": "2026-12-24",
-        "tenor": "7Y"
-      },
-      {
-        "today": {
-          "date": "2026-12-24",
-          "value": 5.04
-        },
-        "week": {
-          "date": "2026-12-22",
-          "value": 5.02
-        },
-        "month": {
-          "date": "2026-11-30",
-          "value": 4.93
-        },
-        "asof": "2026-12-24",
-        "tenor": "10Y"
-      },
-      {
-        "today": {
-          "date": "2026-12-24",
-          "value": 5.46
-        },
-        "week": {
-          "date": "2026-12-22",
-          "value": 5.44
-        },
-        "month": {
-          "date": "2026-11-30",
-          "value": 5.35
-        },
-        "asof": "2026-12-24",
-        "tenor": "20Y"
-      },
-      {
-        "today": {
-          "date": "2026-12-24",
-          "value": 5.43
-        },
-        "week": {
-          "date": "2026-12-22",
-          "value": 5.41
-        },
-        "month": {
-          "date": "2026-11-30",
-          "value": 5.31
-        },
-        "asof": "2026-12-24",
-        "tenor": "30Y"
-      }
-    ],
-    "source": "FRED H.15 constant maturity",
-    "source_zh": "FRED H.15 固定期限",
-    "asof": "2026-12-29"
-  },
-  "oas": {
-    "ig": {
-      "id": "BAMLC0A0CM",
-      "name_en": "US IG OAS",
-      "name_zh": "美国投资级 OAS",
-      "today": {
-        "date": "2026-12-24",
-        "value": 0.96
-      },
-      "week": {
-        "date": "2026-12-22",
-        "value": 0.97
-      },
-      "month": {
-        "date": "2026-11-30",
-        "value": 0.96
-      },
-      "history": [
-        {
-          "d": "2026-11-16",
-          "v": 0.9
-        },
-        {
-          "d": "2026-11-17",
-          "v": 0.92
-        },
-        {
-          "d": "2026-11-18",
-          "v": 0.93
-        },
-        {
-          "d": "2026-11-19",
-          "v": 0.94
-        },
-        {
-          "d": "2026-11-20",
-          "v": 0.98
-        },
-        {
-          "d": "2026-11-23",
-          "v": 0.97
-        },
-        {
-          "d": "2026-11-24",
-          "v": 0.98
-        },
-        {
-          "d": "2026-11-25",
-          "v": 0.99
-        },
-        {
-          "d": "2026-11-26",
-          "v": 0.99
-        },
-        {
-          "d": "2026-11-27",
-          "v": 0.97
-        },
-        {
-          "d": "2026-11-30",
-          "v": 0.96
-        },
-        {
-          "d": "2026-12-01",
-          "v": 0.95
-        },
-        {
-          "d": "2026-12-02",
-          "v": 0.94
-        },
-        {
-          "d": "2026-12-03",
-          "v": 0.93
-        },
-        {
-          "d": "2026-12-04",
-          "v": 0.94
-        },
-        {
-          "d": "2026-12-07",
-          "v": 0.96
-        },
-        {
-          "d": "2026-12-08",
-          "v": 0.95
-        },
-        {
-          "d": "2026-12-09",
-          "v": 0.95
-        },
-        {
-          "d": "2026-12-10",
-          "v": 0.97
-        },
-        {
-          "d": "2026-12-11",
-          "v": 0.99
-        },
-        {
-          "d": "2026-12-14",
-          "v": 1.01
-        },
-        {
-          "d": "2026-12-15",
-          "v": 1.03
-        },
-        {
-          "d": "2026-12-16",
-          "v": 1.03
-        },
-        {
-          "d": "2026-12-17",
-          "v": 0.99
-        },
-        {
-          "d": "2026-12-18",
-          "v": 0.97
-        },
-        {
-          "d": "2026-12-21",
-          "v": 0.96
-        },
-        {
-          "d": "2026-12-22",
-          "v": 0.97
-        },
-        {
-          "d": "2026-12-23",
-          "v": 0.96
-        },
-        {
-          "d": "2026-12-24",
-          "v": 0.96
-        }
-      ],
-      "unit": "%"
+ "generated_at": "2026-12-30T08:57:57+08:00",
+ "movers": {
+  "cn_gainers": [],
+  "cn_losers": [],
+  "cn_largecap": [],
+  "us_gainers": [
+   {
+    "code": "SEED",
+    "name": "奥瑞金种业",
+    "name_en": "奥瑞金种业",
+    "name_zh": "奥瑞金种业",
+    "price": 1.06,
+    "change_pct": 161.21,
+    "mktcap": 14993261
+   },
+   {
+    "code": "WTF",
+    "name": "华通证券国际",
+    "name_en": "华通证券国际",
+    "name_zh": "华通证券国际",
+    "price": 1.59,
+    "change_pct": 118.71,
+    "mktcap": 76697580
+   },
+   {
+    "code": "RMSG",
+    "name": "Real Messenger Corp-A",
+    "name_en": "Real Messenger Corp-A",
+    "name_zh": "Real Messenger Corp-A",
+    "price": 0.176,
+    "change_pct": 95.78,
+    "mktcap": 2848920
+   },
+   {
+    "code": "ENRD",
+    "name": "Einride AB ADR",
+    "name_en": "Einride AB ADR",
+    "name_zh": "Einride AB ADR",
+    "price": 0.8,
+    "change_pct": 90.45,
+    "mktcap": 117336778
+   },
+   {
+    "code": "AUC",
+    "name": "阿提夫控股",
+    "name_en": "阿提夫控股",
+    "name_zh": "阿提夫控股",
+    "price": 2.45,
+    "change_pct": 66.67,
+    "mktcap": 54214526
+   },
+   {
+    "code": "YDDL",
+    "name": "One and one Green Technologies ",
+    "name_en": "One and one Green Technologies ",
+    "name_zh": "One and one Green Technologies ",
+    "price": 1.33,
+    "change_pct": 66.25,
+    "mktcap": 74524333
+   },
+   {
+    "code": "LNKS",
+    "name": "Linkers Industries Ltd-A",
+    "name_en": "Linkers Industries Ltd-A",
+    "name_zh": "Linkers Industries Ltd-A",
+    "price": 1.02,
+    "change_pct": 64.49,
+    "mktcap": 1806778
+   },
+   {
+    "code": "CSAI",
+    "name": "Cloudastructure Inc-A",
+    "name_en": "Cloudastructure Inc-A",
+    "name_zh": "Cloudastructure Inc-A",
+    "price": 4.07,
+    "change_pct": 57.75,
+    "mktcap": 4923601
+   },
+   {
+    "code": "SNTI",
+    "name": "Senti Biosciences Holdings Inc",
+    "name_en": "Senti Biosciences Holdings Inc",
+    "name_zh": "Senti Biosciences Holdings Inc",
+    "price": 1.84,
+    "change_pct": 55.93,
+    "mktcap": 4778896
+   },
+   {
+    "code": "OWLS",
+    "name": "奥丁丁",
+    "name_en": "奥丁丁",
+    "name_zh": "奥丁丁",
+    "price": 0.597,
+    "change_pct": 49.25,
+    "mktcap": 52751165
+   }
+  ],
+  "us_losers": [
+   {
+    "code": "NEXR",
+    "name": "Nexera Technologies Ltd",
+    "name_en": "Nexera Technologies Ltd",
+    "name_zh": "Nexera Technologies Ltd",
+    "price": 0.648,
+    "change_pct": -54.99,
+    "mktcap": 341894
+   },
+   {
+    "code": "MAAS",
+    "name": "麦思智能",
+    "name_en": "麦思智能",
+    "name_zh": "麦思智能",
+    "price": 12.07,
+    "change_pct": -40.63,
+    "mktcap": 5337059226
+   },
+   {
+    "code": "BIII_U",
+    "name": "Black Spade Acquisition III Co ",
+    "name_en": "Black Spade Acquisition III Co ",
+    "name_zh": "Black Spade Acquisition III Co ",
+    "price": 11.85,
+    "change_pct": -37.63,
+    "mktcap": 272550000
+   }
+  ],
+  "us_largecap": [
+   {
+    "code": "AAPL",
+    "name": "苹果",
+    "name_en": "Apple",
+    "name_zh": "苹果",
+    "price": 343.4,
+    "change_pct": -0.1,
+    "mktcap": 4990351298800
+   },
+   {
+    "code": "GOOGL",
+    "name": "谷歌-A",
+    "name_en": "Alphabet A",
+    "name_zh": "谷歌-A",
+    "price": 285.55,
+    "change_pct": -1.59,
+    "mktcap": 3510551700000
+   },
+   {
+    "code": "GOOG",
+    "name": "谷歌-C",
+    "name_en": "Alphabet C",
+    "name_zh": "谷歌-C",
+    "price": 281.75,
+    "change_pct": -1.4,
+    "mktcap": 3463834500000
+   },
+   {
+    "code": "MSFT",
+    "name": "微软",
+    "name_en": "Microsoft",
+    "name_zh": "微软",
+    "price": 461.84,
+    "change_pct": -0.41,
+    "mktcap": 3429713691896
+   },
+   {
+    "code": "NVDA",
+    "name": "英伟达",
+    "name_en": "NVIDIA",
+    "name_zh": "英伟达",
+    "price": 140.11,
+    "change_pct": -1.23,
+    "mktcap": 3362640000000
+   },
+   {
+    "code": "AMZN",
+    "name": "亚马逊",
+    "name_en": "Amazon",
+    "name_zh": "亚马逊",
+    "price": 273.99,
+    "change_pct": -0.02,
+    "mktcap": 2962691764461
+   },
+   {
+    "code": "SPCX",
+    "name": "SpaceX",
+    "name_en": "SpaceX",
+    "name_zh": "SpaceX",
+    "price": 154.5,
+    "change_pct": 0.02,
+    "mktcap": 2098274343041
+   },
+   {
+    "code": "ANT",
+    "name": "Anthropic",
+    "name_en": "Anthropic",
+    "name_zh": "Anthropic",
+    "price": 150.34,
+    "change_pct": -2.48,
+    "mktcap": 2009540999774
+   },
+   {
+    "code": "AVGO",
+    "name": "博通",
+    "name_en": "Broadcom",
+    "name_zh": "博通",
+    "price": 397.98,
+    "change_pct": -1.52,
+    "mktcap": 1903926889068
+   },
+   {
+    "code": "META",
+    "name": "Meta Platforms Inc-A",
+    "name_en": "Meta Platforms",
+    "name_zh": "Meta Platforms",
+    "price": 722.07,
+    "change_pct": -0.97,
+    "mktcap": 1874667921554
+   }
+  ],
+  "asof": "2026-12-30 08:54"
+ },
+ "us_curve_3t": {
+  "points": [
+   {
+    "today": {
+     "date": "2026-12-28",
+     "value": 4.36
     },
-    "hy": {
-      "id": "BAMLH0A0HYM2",
-      "name_en": "US HY OAS",
-      "name_zh": "美国高收益 OAS",
-      "today": {
-        "date": "2026-12-24",
-        "value": 3.53
-      },
-      "week": {
-        "date": "2026-12-22",
-        "value": 3.58
-      },
-      "month": {
-        "date": "2026-11-30",
-        "value": 3.6
-      },
-      "history": [
-        {
-          "d": "2026-11-16",
-          "v": 3.34
-        },
-        {
-          "d": "2026-11-17",
-          "v": 3.43
-        },
-        {
-          "d": "2026-11-18",
-          "v": 3.47
-        },
-        {
-          "d": "2026-11-19",
-          "v": 3.52
-        },
-        {
-          "d": "2026-11-20",
-          "v": 3.76
-        },
-        {
-          "d": "2026-11-23",
-          "v": 3.63
-        },
-        {
-          "d": "2026-11-24",
-          "v": 3.72
-        },
-        {
-          "d": "2026-11-25",
-          "v": 3.77
-        },
-        {
-          "d": "2026-11-26",
-          "v": 3.77
-        },
-        {
-          "d": "2026-11-27",
-          "v": 3.68
-        },
-        {
-          "d": "2026-11-30",
-          "v": 3.6
-        },
-        {
-          "d": "2026-12-01",
-          "v": 3.51
-        },
-        {
-          "d": "2026-12-02",
-          "v": 3.48
-        },
-        {
-          "d": "2026-12-03",
-          "v": 3.48
-        },
-        {
-          "d": "2026-12-04",
-          "v": 3.55
-        },
-        {
-          "d": "2026-12-07",
-          "v": 3.63
-        },
-        {
-          "d": "2026-12-08",
-          "v": 3.6
-        },
-        {
-          "d": "2026-12-09",
-          "v": 3.65
-        },
-        {
-          "d": "2026-12-10",
-          "v": 3.76
-        },
-        {
-          "d": "2026-12-11",
-          "v": 3.8
-        },
-        {
-          "d": "2026-12-14",
-          "v": 3.85
-        },
-        {
-          "d": "2026-12-15",
-          "v": 3.91
-        },
-        {
-          "d": "2026-12-16",
-          "v": 3.89
-        },
-        {
-          "d": "2026-12-17",
-          "v": 3.71
-        },
-        {
-          "d": "2026-12-18",
-          "v": 3.65
-        },
-        {
-          "d": "2026-12-21",
-          "v": 3.57
-        },
-        {
-          "d": "2026-12-22",
-          "v": 3.58
-        },
-        {
-          "d": "2026-12-23",
-          "v": 3.55
-        },
-        {
-          "d": "2026-12-24",
-          "v": 3.53
-        }
-      ],
-      "unit": "%"
+    "week": {
+     "date": "2026-12-23",
+     "value": 4.35
     },
-    "ccc": {
-      "id": "BAMLH0A3HYC",
-      "name_en": "US CCC OAS",
-      "name_zh": "美国 CCC 级 OAS",
-      "today": {
-        "date": "2026-12-24",
-        "value": 13.36
-      },
-      "week": {
-        "date": "2026-12-22",
-        "value": 13.41
-      },
-      "month": {
-        "date": "2026-11-30",
-        "value": 13.71
-      },
-      "history": [
-        {
-          "d": "2026-11-16",
-          "v": 13.1
-        },
-        {
-          "d": "2026-11-17",
-          "v": 13.29
-        },
-        {
-          "d": "2026-11-18",
-          "v": 13.53
-        },
-        {
-          "d": "2026-11-19",
-          "v": 13.61
-        },
-        {
-          "d": "2026-11-20",
-          "v": 14.02
-        },
-        {
-          "d": "2026-11-23",
-          "v": 13.87
-        },
-        {
-          "d": "2026-11-24",
-          "v": 14.05
-        },
-        {
-          "d": "2026-11-25",
-          "v": 14.17
-        },
-        {
-          "d": "2026-11-26",
-          "v": 14.17
-        },
-        {
-          "d": "2026-11-27",
-          "v": 14.09
-        },
-        {
-          "d": "2026-11-30",
-          "v": 13.71
-        },
-        {
-          "d": "2026-12-01",
-          "v": 13.53
-        },
-        {
-          "d": "2026-12-02",
-          "v": 13.46
-        },
-        {
-          "d": "2026-12-03",
-          "v": 13.5
-        },
-        {
-          "d": "2026-12-04",
-          "v": 13.58
-        },
-        {
-          "d": "2026-12-07",
-          "v": 13.64
-        },
-        {
-          "d": "2026-12-08",
-          "v": 13.59
-        },
-        {
-          "d": "2026-12-09",
-          "v": 13.69
-        },
-        {
-          "d": "2026-12-10",
-          "v": 13.81
-        },
-        {
-          "d": "2026-12-11",
-          "v": 13.8
-        },
-        {
-          "d": "2026-12-14",
-          "v": 13.74
-        },
-        {
-          "d": "2026-12-15",
-          "v": 13.7
-        },
-        {
-          "d": "2026-12-16",
-          "v": 13.7
-        },
-        {
-          "d": "2026-12-17",
-          "v": 13.54
-        },
-        {
-          "d": "2026-12-18",
-          "v": 13.49
-        },
-        {
-          "d": "2026-12-21",
-          "v": 13.42
-        },
-        {
-          "d": "2026-12-22",
-          "v": 13.41
-        },
-        {
-          "d": "2026-12-23",
-          "v": 13.32
-        },
-        {
-          "d": "2026-12-24",
-          "v": 13.36
-        }
-      ],
-      "unit": "%"
+    "month": {
+     "date": "2026-11-30",
+     "value": 4.28
+    },
+    "asof": "2026-12-28",
+    "tenor": "1M"
+   },
+   {
+    "today": {
+     "date": "2026-12-28",
+     "value": 4.5
+    },
+    "week": {
+     "date": "2026-12-23",
+     "value": 4.46
+    },
+    "month": {
+     "date": "2026-11-30",
+     "value": 4.32
+    },
+    "asof": "2026-12-28",
+    "tenor": "3M"
+   },
+   {
+    "today": {
+     "date": "2026-12-28",
+     "value": 4.64
+    },
+    "week": {
+     "date": "2026-12-23",
+     "value": 4.66
+    },
+    "month": {
+     "date": "2026-11-30",
+     "value": 4.5
+    },
+    "asof": "2026-12-28",
+    "tenor": "6M"
+   },
+   {
+    "today": {
+     "date": "2026-12-28",
+     "value": 4.75
+    },
+    "week": {
+     "date": "2026-12-23",
+     "value": 4.75
+    },
+    "month": {
+     "date": "2026-11-30",
+     "value": 4.64
+    },
+    "asof": "2026-12-28",
+    "tenor": "1Y"
+   },
+   {
+    "today": {
+     "date": "2026-12-28",
+     "value": 4.85
+    },
+    "week": {
+     "date": "2026-12-23",
+     "value": 4.86
+    },
+    "month": {
+     "date": "2026-11-30",
+     "value": 4.74
+    },
+    "asof": "2026-12-28",
+    "tenor": "2Y"
+   },
+   {
+    "today": {
+     "date": "2026-12-28",
+     "value": 4.85
+    },
+    "week": {
+     "date": "2026-12-23",
+     "value": 4.86
+    },
+    "month": {
+     "date": "2026-11-30",
+     "value": 4.74
+    },
+    "asof": "2026-12-28",
+    "tenor": "3Y"
+   },
+   {
+    "today": {
+     "date": "2026-12-28",
+     "value": 4.87
+    },
+    "week": {
+     "date": "2026-12-23",
+     "value": 4.87
+    },
+    "month": {
+     "date": "2026-11-30",
+     "value": 4.76
+    },
+    "asof": "2026-12-28",
+    "tenor": "5Y"
+   },
+   {
+    "today": {
+     "date": "2026-12-28",
+     "value": 4.94
+    },
+    "week": {
+     "date": "2026-12-23",
+     "value": 4.93
+    },
+    "month": {
+     "date": "2026-11-30",
+     "value": 4.83
+    },
+    "asof": "2026-12-28",
+    "tenor": "7Y"
+   },
+   {
+    "today": {
+     "date": "2026-12-28",
+     "value": 5.04
+    },
+    "week": {
+     "date": "2026-12-23",
+     "value": 5.03
+    },
+    "month": {
+     "date": "2026-11-30",
+     "value": 4.93
+    },
+    "asof": "2026-12-28",
+    "tenor": "10Y"
+   },
+   {
+    "today": {
+     "date": "2026-12-28",
+     "value": 5.47
+    },
+    "week": {
+     "date": "2026-12-23",
+     "value": 5.45
+    },
+    "month": {
+     "date": "2026-11-30",
+     "value": 5.35
+    },
+    "asof": "2026-12-28",
+    "tenor": "20Y"
+   },
+   {
+    "today": {
+     "date": "2026-12-28",
+     "value": 5.44
+    },
+    "week": {
+     "date": "2026-12-23",
+     "value": 5.42
+    },
+    "month": {
+     "date": "2026-11-30",
+     "value": 5.31
+    },
+    "asof": "2026-12-28",
+    "tenor": "30Y"
+   }
+  ],
+  "source": "FRED H.15 constant maturity",
+  "source_zh": "FRED H.15 固定期限",
+  "asof": "2026-12-30"
+ },
+ "oas": {
+  "ig": {
+   "id": "BAMLC0A0CM",
+   "name_en": "US IG OAS",
+   "name_zh": "美国投资级 OAS",
+   "today": {
+    "date": "2026-12-28",
+    "value": 0.96
+   },
+   "week": {
+    "date": "2026-12-23",
+    "value": 0.96
+   },
+   "month": {
+    "date": "2026-11-30",
+    "value": 0.96
+   },
+   "history": [
+    {
+     "d": "2026-11-16",
+     "v": 0.9
+    },
+    {
+     "d": "2026-11-17",
+     "v": 0.92
+    },
+    {
+     "d": "2026-11-18",
+     "v": 0.93
+    },
+    {
+     "d": "2026-11-19",
+     "v": 0.94
+    },
+    {
+     "d": "2026-11-20",
+     "v": 0.98
+    },
+    {
+     "d": "2026-11-23",
+     "v": 0.97
+    },
+    {
+     "d": "2026-11-24",
+     "v": 0.98
+    },
+    {
+     "d": "2026-11-25",
+     "v": 0.99
+    },
+    {
+     "d": "2026-11-26",
+     "v": 0.99
+    },
+    {
+     "d": "2026-11-27",
+     "v": 0.97
+    },
+    {
+     "d": "2026-11-30",
+     "v": 0.96
+    },
+    {
+     "d": "2026-12-01",
+     "v": 0.95
+    },
+    {
+     "d": "2026-12-02",
+     "v": 0.94
+    },
+    {
+     "d": "2026-12-03",
+     "v": 0.93
+    },
+    {
+     "d": "2026-12-04",
+     "v": 0.94
+    },
+    {
+     "d": "2026-12-07",
+     "v": 0.96
+    },
+    {
+     "d": "2026-12-08",
+     "v": 0.95
+    },
+    {
+     "d": "2026-12-09",
+     "v": 0.95
+    },
+    {
+     "d": "2026-12-10",
+     "v": 0.97
+    },
+    {
+     "d": "2026-12-11",
+     "v": 0.99
+    },
+    {
+     "d": "2026-12-14",
+     "v": 1.01
+    },
+    {
+     "d": "2026-12-15",
+     "v": 1.03
+    },
+    {
+     "d": "2026-12-16",
+     "v": 1.03
+    },
+    {
+     "d": "2026-12-17",
+     "v": 0.99
+    },
+    {
+     "d": "2026-12-18",
+     "v": 0.97
+    },
+    {
+     "d": "2026-12-21",
+     "v": 0.96
+    },
+    {
+     "d": "2026-12-22",
+     "v": 0.97
+    },
+    {
+     "d": "2026-12-23",
+     "v": 0.96
+    },
+    {
+     "d": "2026-12-24",
+     "v": 0.96
+    },
+    {
+     "d": "2026-12-28",
+     "v": 0.96
     }
+   ],
+   "unit": "%"
   },
-  "central_banks": {
-    "series": [
-      {
-        "id": "IR3TIB01USM156N",
-        "name_en": "Fed / US",
-        "name_zh": "美联储 / 美国",
-        "color": "#1f6f8b",
-        "points": [
-          {
-            "d": "2024-11-01",
-            "v": 4.53
-          },
-          {
-            "d": "2024-12-01",
-            "v": 4.46
-          },
-          {
-            "d": "2025-01-01",
-            "v": 4.33
-          },
-          {
-            "d": "2025-02-01",
-            "v": 4.34
-          },
-          {
-            "d": "2025-03-01",
-            "v": 4.29
-          },
-          {
-            "d": "2025-04-01",
-            "v": 4.32
-          },
-          {
-            "d": "2025-05-01",
-            "v": 4.29
-          },
-          {
-            "d": "2025-06-01",
-            "v": 4.31
-          },
-          {
-            "d": "2025-07-01",
-            "v": 4.28
-          },
-          {
-            "d": "2025-08-01",
-            "v": 4.22
-          },
-          {
-            "d": "2025-09-01",
-            "v": 4.1
-          },
-          {
-            "d": "2025-10-01",
-            "v": 3.98
-          },
-          {
-            "d": "2025-11-01",
-            "v": 3.86
-          },
-          {
-            "d": "2025-12-01",
-            "v": 3.74
-          },
-          {
-            "d": "2026-01-01",
-            "v": 3.63
-          },
-          {
-            "d": "2026-02-01",
-            "v": 3.66
-          },
-          {
-            "d": "2026-03-01",
-            "v": 3.69
-          },
-          {
-            "d": "2026-04-01",
-            "v": 3.77
-          },
-          {
-            "d": "2026-05-01",
-            "v": 3.72
-          },
-          {
-            "d": "2026-06-01",
-            "v": 3.77
-          },
-          {
-            "d": "2026-07-01",
-            "v": 3.82
-          },
-          {
-            "d": "2026-08-01",
-            "v": 3.82
-          },
-          {
-            "d": "2026-09-01",
-            "v": 3.94
-          },
-          {
-            "d": "2026-10-01",
-            "v": 4.12
-          },
-          {
-            "d": "2026-11-01",
-            "v": 4.19
-          },
-          {
-            "d": "2026-12-01",
-            "v": 4.388
-          }
-        ],
-        "latest": {
-          "d": "2026-12-01",
-          "v": 4.388
-        }
-      },
-      {
-        "id": "IR3TIB01EZM156N",
-        "name_en": "ECB / Euro area",
-        "name_zh": "欧洲央行 / 欧元区",
-        "color": "#c0392b",
-        "points": [
-          {
-            "d": "2024-11-01",
-            "v": 3.007
-          },
-          {
-            "d": "2024-12-01",
-            "v": 2.816
-          },
-          {
-            "d": "2025-01-01",
-            "v": 2.703
-          },
-          {
-            "d": "2025-02-01",
-            "v": 2.525
-          },
-          {
-            "d": "2025-03-01",
-            "v": 2.442
-          },
-          {
-            "d": "2025-04-01",
-            "v": 2.248
-          },
-          {
-            "d": "2025-05-01",
-            "v": 2.091
-          },
-          {
-            "d": "2025-06-01",
-            "v": 1.984
-          },
-          {
-            "d": "2025-07-01",
-            "v": 1.986
-          },
-          {
-            "d": "2025-08-01",
-            "v": 2.021
-          },
-          {
-            "d": "2025-09-01",
-            "v": 2.027
-          },
-          {
-            "d": "2025-10-01",
-            "v": 2.034
-          },
-          {
-            "d": "2025-11-01",
-            "v": 2.042
-          },
-          {
-            "d": "2025-12-01",
-            "v": 2.046
-          },
-          {
-            "d": "2026-01-01",
-            "v": 2.028
-          },
-          {
-            "d": "2026-02-01",
-            "v": 2.011
-          },
-          {
-            "d": "2026-03-01",
-            "v": 2.109
-          },
-          {
-            "d": "2026-04-01",
-            "v": 2.175
-          },
-          {
-            "d": "2026-05-01",
-            "v": 2.226
-          },
-          {
-            "d": "2026-06-01",
-            "v": 2.339
-          },
-          {
-            "d": "2026-07-01",
-            "v": 2.425
-          },
-          {
-            "d": "2026-08-01",
-            "v": 2.513
-          },
-          {
-            "d": "2026-09-01",
-            "v": 2.635
-          },
-          {
-            "d": "2026-10-01",
-            "v": 2.635
-          },
-          {
-            "d": "2026-11-01",
-            "v": 2.787
-          },
-          {
-            "d": "2026-12-01",
-            "v": 2.971
-          }
-        ],
-        "latest": {
-          "d": "2026-12-01",
-          "v": 2.971
-        }
-      },
-      {
-        "id": "IR3TIB01GBM156N",
-        "name_en": "BoE / UK",
-        "name_zh": "英国央行 / 英国",
-        "color": "#8e44ad",
-        "points": [
-          {
-            "d": "2024-11-01",
-            "v": 4.68
-          },
-          {
-            "d": "2024-12-01",
-            "v": 4.64
-          },
-          {
-            "d": "2025-01-01",
-            "v": 4.55
-          },
-          {
-            "d": "2025-02-01",
-            "v": 4.44
-          },
-          {
-            "d": "2025-03-01",
-            "v": 4.39
-          },
-          {
-            "d": "2025-04-01",
-            "v": 4.26
-          },
-          {
-            "d": "2025-05-01",
-            "v": 4.19
-          },
-          {
-            "d": "2025-06-01",
-            "v": 4.15
-          },
-          {
-            "d": "2025-07-01",
-            "v": 4.05
-          },
-          {
-            "d": "2025-08-01",
-            "v": 3.98
-          },
-          {
-            "d": "2025-09-01",
-            "v": 3.97
-          },
-          {
-            "d": "2025-10-01",
-            "v": 3.93
-          },
-          {
-            "d": "2025-11-01",
-            "v": 3.84
-          },
-          {
-            "d": "2025-12-01",
-            "v": 3.75
-          },
-          {
-            "d": "2026-01-01",
-            "v": 3.71
-          },
-          {
-            "d": "2026-02-01",
-            "v": 3.727
-          },
-          {
-            "d": "2026-03-01",
-            "v": 3.729
-          },
-          {
-            "d": "2026-04-01",
-            "v": 3.73
-          },
-          {
-            "d": "2026-05-01",
-            "v": 3.73
-          },
-          {
-            "d": "2026-06-01",
-            "v": 3.73
-          },
-          {
-            "d": "2026-07-01",
-            "v": 3.731
-          },
-          {
-            "d": "2026-08-01",
-            "v": 3.731
-          },
-          {
-            "d": "2026-09-01",
-            "v": 3.73
-          },
-          {
-            "d": "2026-10-01",
-            "v": 3.733
-          },
-          {
-            "d": "2026-11-01",
-            "v": 3.949
-          },
-          {
-            "d": "2026-12-01",
-            "v": 3.986
-          }
-        ],
-        "latest": {
-          "d": "2026-12-01",
-          "v": 3.986
-        }
-      },
-      {
-        "id": "IR3TIB01JPM156N",
-        "name_en": "BoJ / Japan",
-        "name_zh": "日本央行 / 日本",
-        "color": "#16a085",
-        "points": [
-          {
-            "d": "2024-11-01",
-            "v": 0.362
-          },
-          {
-            "d": "2024-12-01",
-            "v": 0.386
-          },
-          {
-            "d": "2025-01-01",
-            "v": 0.767
-          },
-          {
-            "d": "2025-02-01",
-            "v": 0.792
-          },
-          {
-            "d": "2025-03-01",
-            "v": 0.821
-          },
-          {
-            "d": "2025-04-01",
-            "v": 0.784
-          },
-          {
-            "d": "2025-05-01",
-            "v": 0.775
-          },
-          {
-            "d": "2025-06-01",
-            "v": 0.773
-          },
-          {
-            "d": "2025-07-01",
-            "v": 0.773
-          },
-          {
-            "d": "2025-08-01",
-            "v": 0.773
-          },
-          {
-            "d": "2025-09-01",
-            "v": 0.818
-          },
-          {
-            "d": "2025-10-01",
-            "v": 0.809
-          },
-          {
-            "d": "2025-11-01",
-            "v": 0.806
-          },
-          {
-            "d": "2025-12-01",
-            "v": 1.073
-          },
-          {
-            "d": "2026-01-01",
-            "v": 1.116
-          },
-          {
-            "d": "2026-02-01",
-            "v": 1.229
-          },
-          {
-            "d": "2026-03-01",
-            "v": 1.269
-          },
-          {
-            "d": "2026-04-01",
-            "v": 1.242
-          },
-          {
-            "d": "2026-05-01",
-            "v": 1.274
-          },
-          {
-            "d": "2026-06-01",
-            "v": 1.412
-          },
-          {
-            "d": "2026-07-01",
-            "v": 1.458
-          },
-          {
-            "d": "2026-08-01",
-            "v": 1.56
-          },
-          {
-            "d": "2026-09-01",
-            "v": 1.681
-          },
-          {
-            "d": "2026-10-01",
-            "v": 1.751
-          },
-          {
-            "d": "2026-11-01",
-            "v": 1.853
-          },
-          {
-            "d": "2026-12-01",
-            "v": 1.9919
-          }
-        ],
-        "latest": {
-          "d": "2026-12-01",
-          "v": 1.9919
-        }
-      },
-      {
-        "id": "IR3TIB01CNM156N",
-        "name_en": "PBOC / China",
-        "name_zh": "中国央行 / 中国",
-        "color": "#d68910",
-        "points": [
-          {
-            "d": "2024-11-01",
-            "v": 2.04
-          },
-          {
-            "d": "2024-12-01",
-            "v": 2.0
-          },
-          {
-            "d": "2025-01-01",
-            "v": 1.94
-          },
-          {
-            "d": "2025-02-01",
-            "v": 1.99
-          },
-          {
-            "d": "2025-03-01",
-            "v": 2.14
-          },
-          {
-            "d": "2025-04-01",
-            "v": 2.02
-          },
-          {
-            "d": "2025-05-01",
-            "v": 1.83
-          },
-          {
-            "d": "2025-06-01",
-            "v": 1.79
-          },
-          {
-            "d": "2025-07-01",
-            "v": 1.78
-          },
-          {
-            "d": "2025-08-01",
-            "v": 1.66
-          },
-          {
-            "d": "2025-09-01",
-            "v": 1.68
-          },
-          {
-            "d": "2025-10-01",
-            "v": 1.69
-          },
-          {
-            "d": "2025-11-01",
-            "v": 1.66
-          },
-          {
-            "d": "2025-12-01",
-            "v": 1.69
-          },
-          {
-            "d": "2026-01-01",
-            "v": 1.75
-          },
-          {
-            "d": "2026-02-01",
-            "v": 1.71
-          },
-          {
-            "d": "2026-03-01",
-            "v": 1.7
-          },
-          {
-            "d": "2026-04-01",
-            "v": 1.64
-          },
-          {
-            "d": "2026-05-01",
-            "v": 1.51
-          },
-          {
-            "d": "2026-06-01",
-            "v": 1.51
-          },
-          {
-            "d": "2026-07-01",
-            "v": 1.54
-          },
-          {
-            "d": "2026-08-01",
-            "v": 1.49
-          },
-          {
-            "d": "2026-09-01",
-            "v": 1.51
-          },
-          {
-            "d": "2026-10-01",
-            "v": 1.5
-          },
-          {
-            "d": "2026-11-01",
-            "v": 1.48
-          },
-          {
-            "d": "2026-12-01",
-            "v": 1.459
-          }
-        ],
-        "latest": {
-          "d": "2026-12-01",
-          "v": 1.459
-        }
-      }
-    ],
-    "source": "OECD 3-month interbank rate via FRED (monthly); EA19 extended with ECB EURIBOR 3M (+Euribor 3M/iFinD), UK with SONIA, US with 3M T-bill yield, Japan with TIBOR 3M, China with Shibor 3M (all via iFinD)",
-    "source_zh": "OECD 三个月银行间利率（经 FRED，月度）；欧元区以 ECB EURIBOR 3M、英国以 SONIA、美国以 3 个月国库券收益率、日本以 TIBOR 3M、中国以 SHIBOR 3个月（经 iFinD）补全至最新"
+  "hy": {
+   "id": "BAMLH0A0HYM2",
+   "name_en": "US HY OAS",
+   "name_zh": "美国高收益 OAS",
+   "today": {
+    "date": "2026-12-28",
+    "value": 3.52
+   },
+   "week": {
+    "date": "2026-12-23",
+    "value": 3.55
+   },
+   "month": {
+    "date": "2026-11-30",
+    "value": 3.6
+   },
+   "history": [
+    {
+     "d": "2026-11-16",
+     "v": 3.34
+    },
+    {
+     "d": "2026-11-17",
+     "v": 3.43
+    },
+    {
+     "d": "2026-11-18",
+     "v": 3.47
+    },
+    {
+     "d": "2026-11-19",
+     "v": 3.52
+    },
+    {
+     "d": "2026-11-20",
+     "v": 3.76
+    },
+    {
+     "d": "2026-11-23",
+     "v": 3.63
+    },
+    {
+     "d": "2026-11-24",
+     "v": 3.72
+    },
+    {
+     "d": "2026-11-25",
+     "v": 3.77
+    },
+    {
+     "d": "2026-11-26",
+     "v": 3.77
+    },
+    {
+     "d": "2026-11-27",
+     "v": 3.68
+    },
+    {
+     "d": "2026-11-30",
+     "v": 3.6
+    },
+    {
+     "d": "2026-12-01",
+     "v": 3.51
+    },
+    {
+     "d": "2026-12-02",
+     "v": 3.48
+    },
+    {
+     "d": "2026-12-03",
+     "v": 3.48
+    },
+    {
+     "d": "2026-12-04",
+     "v": 3.55
+    },
+    {
+     "d": "2026-12-07",
+     "v": 3.63
+    },
+    {
+     "d": "2026-12-08",
+     "v": 3.6
+    },
+    {
+     "d": "2026-12-09",
+     "v": 3.65
+    },
+    {
+     "d": "2026-12-10",
+     "v": 3.76
+    },
+    {
+     "d": "2026-12-11",
+     "v": 3.8
+    },
+    {
+     "d": "2026-12-14",
+     "v": 3.85
+    },
+    {
+     "d": "2026-12-15",
+     "v": 3.91
+    },
+    {
+     "d": "2026-12-16",
+     "v": 3.89
+    },
+    {
+     "d": "2026-12-17",
+     "v": 3.71
+    },
+    {
+     "d": "2026-12-18",
+     "v": 3.65
+    },
+    {
+     "d": "2026-12-21",
+     "v": 3.57
+    },
+    {
+     "d": "2026-12-22",
+     "v": 3.58
+    },
+    {
+     "d": "2026-12-23",
+     "v": 3.55
+    },
+    {
+     "d": "2026-12-24",
+     "v": 3.53
+    },
+    {
+     "d": "2026-12-28",
+     "v": 3.52
+    }
+   ],
+   "unit": "%"
   },
-  "cn_curve_3t": {
-    "points": [
-      {
-        "tenor": "1Y",
-        "today": {
-          "date": "2026-12-28",
-          "value": 1.0443
-        },
-        "week": {
-          "date": "2026-12-21",
-          "value": 1.0484
-        },
-        "month": {
-          "date": "2026-11-27",
-          "value": 1.1838
-        }
-      },
-      {
-        "tenor": "2Y",
-        "today": {
-          "date": "2026-12-28",
-          "value": 1.117
-        },
-        "week": {
-          "date": "2026-12-21",
-          "value": 1.0962
-        },
-        "month": {
-          "date": "2026-11-27",
-          "value": 1.2094
-        }
-      },
-      {
-        "tenor": "5Y",
-        "today": {
-          "date": "2026-12-28",
-          "value": 1.2648
-        },
-        "week": {
-          "date": "2026-12-21",
-          "value": 1.276
-        },
-        "month": {
-          "date": "2026-11-27",
-          "value": 1.3322
-        }
-      },
-      {
-        "tenor": "10Y",
-        "today": {
-          "date": "2026-12-28",
-          "value": 1.5456
-        },
-        "week": {
-          "date": "2026-12-21",
-          "value": 1.515
-        },
-        "month": {
-          "date": "2026-11-27",
-          "value": 1.5972
-        }
-      },
-      {
-        "tenor": "30Y",
-        "today": {
-          "date": "2026-12-28",
-          "value": 1.9337
-        },
-        "week": {
-          "date": "2026-12-21",
-          "value": 1.9701
-        },
-        "month": {
-          "date": "2026-11-27",
-          "value": 2.0732
-        }
-      }
-    ]
-  },
-  "status": {
-    "ok": [
-      "EM:cn_gainers",
-      "EM:cn_losers",
-      "EM:cn_largecap",
-      "EM:us_gainers",
-      "EM:us_losers",
-      "EM:us_largecap",
-      "FRED:DGS1MO",
-      "FRED:DGS3MO",
-      "FRED:DGS6MO",
-      "FRED:DGS1",
-      "FRED:DGS2",
-      "FRED:DGS3",
-      "FRED:DGS5",
-      "FRED:DGS7",
-      "FRED:DGS10",
-      "FRED:DGS20",
-      "FRED:DGS30",
-      "FRED:BAMLC0A0CM",
-      "FRED:BAMLH0A0HYM2",
-      "FRED:BAMLH0A3HYC",
-      "FRED:IR3TIB01USM156N",
-      "FRED:IR3TIB01EZM156N",
-      "FRED:IR3TIB01GBM156N",
-      "FRED:IR3TIB01JPM156N",
-      "FRED:IR3TIB01CNM156N"
-    ],
-    "failed": []
+  "ccc": {
+   "id": "BAMLH0A3HYC",
+   "name_en": "US CCC OAS",
+   "name_zh": "美国 CCC 级 OAS",
+   "today": {
+    "date": "2026-12-28",
+    "value": 13.39
+   },
+   "week": {
+    "date": "2026-12-23",
+    "value": 13.32
+   },
+   "month": {
+    "date": "2026-11-30",
+    "value": 13.71
+   },
+   "history": [
+    {
+     "d": "2026-11-16",
+     "v": 13.1
+    },
+    {
+     "d": "2026-11-17",
+     "v": 13.29
+    },
+    {
+     "d": "2026-11-18",
+     "v": 13.53
+    },
+    {
+     "d": "2026-11-19",
+     "v": 13.61
+    },
+    {
+     "d": "2026-11-20",
+     "v": 14.02
+    },
+    {
+     "d": "2026-11-23",
+     "v": 13.87
+    },
+    {
+     "d": "2026-11-24",
+     "v": 14.05
+    },
+    {
+     "d": "2026-11-25",
+     "v": 14.17
+    },
+    {
+     "d": "2026-11-26",
+     "v": 14.17
+    },
+    {
+     "d": "2026-11-27",
+     "v": 14.09
+    },
+    {
+     "d": "2026-11-30",
+     "v": 13.71
+    },
+    {
+     "d": "2026-12-01",
+     "v": 13.53
+    },
+    {
+     "d": "2026-12-02",
+     "v": 13.46
+    },
+    {
+     "d": "2026-12-03",
+     "v": 13.5
+    },
+    {
+     "d": "2026-12-04",
+     "v": 13.58
+    },
+    {
+     "d": "2026-12-07",
+     "v": 13.64
+    },
+    {
+     "d": "2026-12-08",
+     "v": 13.59
+    },
+    {
+     "d": "2026-12-09",
+     "v": 13.69
+    },
+    {
+     "d": "2026-12-10",
+     "v": 13.81
+    },
+    {
+     "d": "2026-12-11",
+     "v": 13.8
+    },
+    {
+     "d": "2026-12-14",
+     "v": 13.74
+    },
+    {
+     "d": "2026-12-15",
+     "v": 13.7
+    },
+    {
+     "d": "2026-12-16",
+     "v": 13.7
+    },
+    {
+     "d": "2026-12-17",
+     "v": 13.54
+    },
+    {
+     "d": "2026-12-18",
+     "v": 13.49
+    },
+    {
+     "d": "2026-12-21",
+     "v": 13.42
+    },
+    {
+     "d": "2026-12-22",
+     "v": 13.41
+    },
+    {
+     "d": "2026-12-23",
+     "v": 13.32
+    },
+    {
+     "d": "2026-12-24",
+     "v": 13.36
+    },
+    {
+     "d": "2026-12-28",
+     "v": 13.39
+    }
+   ],
+   "unit": "%"
   }
+ },
+ "central_banks": {
+  "series": [
+   {
+    "id": "IR3TIB01USM156N",
+    "name_en": "Fed / US",
+    "name_zh": "美联储 / 美国",
+    "color": "#1f6f8b",
+    "points": [
+     {
+      "d": "2024-11-01",
+      "v": 4.53
+     },
+     {
+      "d": "2024-12-01",
+      "v": 4.46
+     },
+     {
+      "d": "2025-01-01",
+      "v": 4.33
+     },
+     {
+      "d": "2025-02-01",
+      "v": 4.34
+     },
+     {
+      "d": "2025-03-01",
+      "v": 4.29
+     },
+     {
+      "d": "2025-04-01",
+      "v": 4.32
+     },
+     {
+      "d": "2025-05-01",
+      "v": 4.29
+     },
+     {
+      "d": "2025-06-01",
+      "v": 4.31
+     },
+     {
+      "d": "2025-07-01",
+      "v": 4.28
+     },
+     {
+      "d": "2025-08-01",
+      "v": 4.22
+     },
+     {
+      "d": "2025-09-01",
+      "v": 4.1
+     },
+     {
+      "d": "2025-10-01",
+      "v": 3.98
+     },
+     {
+      "d": "2025-11-01",
+      "v": 3.86
+     },
+     {
+      "d": "2025-12-01",
+      "v": 3.74
+     },
+     {
+      "d": "2026-01-01",
+      "v": 3.63
+     },
+     {
+      "d": "2026-02-01",
+      "v": 3.66
+     },
+     {
+      "d": "2026-03-01",
+      "v": 3.69
+     },
+     {
+      "d": "2026-04-01",
+      "v": 3.77
+     },
+     {
+      "d": "2026-05-01",
+      "v": 3.72
+     },
+     {
+      "d": "2026-06-01",
+      "v": 3.77
+     },
+     {
+      "d": "2026-07-01",
+      "v": 3.82
+     },
+     {
+      "d": "2026-08-01",
+      "v": 3.82
+     },
+     {
+      "d": "2026-09-01",
+      "v": 3.94
+     },
+     {
+      "d": "2026-10-01",
+      "v": 4.12
+     },
+     {
+      "d": "2026-11-01",
+      "v": 4.19
+     },
+     {
+      "d": "2026-12-01",
+      "v": 4.394
+     }
+    ],
+    "latest": {
+     "d": "2026-12-01",
+     "v": 4.394
+    }
+   },
+   {
+    "id": "IR3TIB01EZM156N",
+    "name_en": "ECB / Euro area",
+    "name_zh": "欧洲央行 / 欧元区",
+    "color": "#c0392b",
+    "points": [
+     {
+      "d": "2024-11-01",
+      "v": 3.007
+     },
+     {
+      "d": "2024-12-01",
+      "v": 2.816
+     },
+     {
+      "d": "2025-01-01",
+      "v": 2.703
+     },
+     {
+      "d": "2025-02-01",
+      "v": 2.525
+     },
+     {
+      "d": "2025-03-01",
+      "v": 2.442
+     },
+     {
+      "d": "2025-04-01",
+      "v": 2.248
+     },
+     {
+      "d": "2025-05-01",
+      "v": 2.091
+     },
+     {
+      "d": "2025-06-01",
+      "v": 1.984
+     },
+     {
+      "d": "2025-07-01",
+      "v": 1.986
+     },
+     {
+      "d": "2025-08-01",
+      "v": 2.021
+     },
+     {
+      "d": "2025-09-01",
+      "v": 2.027
+     },
+     {
+      "d": "2025-10-01",
+      "v": 2.034
+     },
+     {
+      "d": "2025-11-01",
+      "v": 2.042
+     },
+     {
+      "d": "2025-12-01",
+      "v": 2.046
+     },
+     {
+      "d": "2026-01-01",
+      "v": 2.028
+     },
+     {
+      "d": "2026-02-01",
+      "v": 2.011
+     },
+     {
+      "d": "2026-03-01",
+      "v": 2.109
+     },
+     {
+      "d": "2026-04-01",
+      "v": 2.175
+     },
+     {
+      "d": "2026-05-01",
+      "v": 2.226
+     },
+     {
+      "d": "2026-06-01",
+      "v": 2.339
+     },
+     {
+      "d": "2026-07-01",
+      "v": 2.425
+     },
+     {
+      "d": "2026-08-01",
+      "v": 2.513
+     },
+     {
+      "d": "2026-09-01",
+      "v": 2.635
+     },
+     {
+      "d": "2026-10-01",
+      "v": 2.635
+     },
+     {
+      "d": "2026-11-01",
+      "v": 2.787
+     },
+     {
+      "d": "2026-12-01",
+      "v": 2.972
+     }
+    ],
+    "latest": {
+     "d": "2026-12-01",
+     "v": 2.971
+    }
+   },
+   {
+    "id": "IR3TIB01GBM156N",
+    "name_en": "BoE / UK",
+    "name_zh": "英国央行 / 英国",
+    "color": "#8e44ad",
+    "points": [
+     {
+      "d": "2024-11-01",
+      "v": 4.68
+     },
+     {
+      "d": "2024-12-01",
+      "v": 4.64
+     },
+     {
+      "d": "2025-01-01",
+      "v": 4.55
+     },
+     {
+      "d": "2025-02-01",
+      "v": 4.44
+     },
+     {
+      "d": "2025-03-01",
+      "v": 4.39
+     },
+     {
+      "d": "2025-04-01",
+      "v": 4.26
+     },
+     {
+      "d": "2025-05-01",
+      "v": 4.19
+     },
+     {
+      "d": "2025-06-01",
+      "v": 4.15
+     },
+     {
+      "d": "2025-07-01",
+      "v": 4.05
+     },
+     {
+      "d": "2025-08-01",
+      "v": 3.98
+     },
+     {
+      "d": "2025-09-01",
+      "v": 3.97
+     },
+     {
+      "d": "2025-10-01",
+      "v": 3.93
+     },
+     {
+      "d": "2025-11-01",
+      "v": 3.84
+     },
+     {
+      "d": "2025-12-01",
+      "v": 3.75
+     },
+     {
+      "d": "2026-01-01",
+      "v": 3.71
+     },
+     {
+      "d": "2026-02-01",
+      "v": 3.727
+     },
+     {
+      "d": "2026-03-01",
+      "v": 3.729
+     },
+     {
+      "d": "2026-04-01",
+      "v": 3.73
+     },
+     {
+      "d": "2026-05-01",
+      "v": 3.73
+     },
+     {
+      "d": "2026-06-01",
+      "v": 3.73
+     },
+     {
+      "d": "2026-07-01",
+      "v": 3.731
+     },
+     {
+      "d": "2026-08-01",
+      "v": 3.731
+     },
+     {
+      "d": "2026-09-01",
+      "v": 3.73
+     },
+     {
+      "d": "2026-10-01",
+      "v": 3.733
+     },
+     {
+      "d": "2026-11-01",
+      "v": 3.949
+     },
+     {
+      "d": "2026-12-01",
+      "v": 3.986
+     }
+    ],
+    "latest": {
+     "d": "2026-12-01",
+     "v": 3.986
+    }
+   },
+   {
+    "id": "IR3TIB01JPM156N",
+    "name_en": "BoJ / Japan",
+    "name_zh": "日本央行 / 日本",
+    "color": "#16a085",
+    "points": [
+     {
+      "d": "2024-11-01",
+      "v": 0.362
+     },
+     {
+      "d": "2024-12-01",
+      "v": 0.386
+     },
+     {
+      "d": "2025-01-01",
+      "v": 0.767
+     },
+     {
+      "d": "2025-02-01",
+      "v": 0.792
+     },
+     {
+      "d": "2025-03-01",
+      "v": 0.821
+     },
+     {
+      "d": "2025-04-01",
+      "v": 0.784
+     },
+     {
+      "d": "2025-05-01",
+      "v": 0.775
+     },
+     {
+      "d": "2025-06-01",
+      "v": 0.773
+     },
+     {
+      "d": "2025-07-01",
+      "v": 0.773
+     },
+     {
+      "d": "2025-08-01",
+      "v": 0.773
+     },
+     {
+      "d": "2025-09-01",
+      "v": 0.818
+     },
+     {
+      "d": "2025-10-01",
+      "v": 0.809
+     },
+     {
+      "d": "2025-11-01",
+      "v": 0.806
+     },
+     {
+      "d": "2025-12-01",
+      "v": 1.073
+     },
+     {
+      "d": "2026-01-01",
+      "v": 1.116
+     },
+     {
+      "d": "2026-02-01",
+      "v": 1.229
+     },
+     {
+      "d": "2026-03-01",
+      "v": 1.269
+     },
+     {
+      "d": "2026-04-01",
+      "v": 1.242
+     },
+     {
+      "d": "2026-05-01",
+      "v": 1.274
+     },
+     {
+      "d": "2026-06-01",
+      "v": 1.412
+     },
+     {
+      "d": "2026-07-01",
+      "v": 1.458
+     },
+     {
+      "d": "2026-08-01",
+      "v": 1.56
+     },
+     {
+      "d": "2026-09-01",
+      "v": 1.681
+     },
+     {
+      "d": "2026-10-01",
+      "v": 1.751
+     },
+     {
+      "d": "2026-11-01",
+      "v": 1.853
+     },
+     {
+      "d": "2026-12-01",
+      "v": 1.9919
+     }
+    ],
+    "latest": {
+     "d": "2026-12-01",
+     "v": 1.9919
+    }
+   },
+   {
+    "id": "IR3TIB01CNM156N",
+    "name_en": "PBOC / China",
+    "name_zh": "中国央行 / 中国",
+    "color": "#d68910",
+    "points": [
+     {
+      "d": "2024-11-01",
+      "v": 2.04
+     },
+     {
+      "d": "2024-12-01",
+      "v": 2.0
+     },
+     {
+      "d": "2025-01-01",
+      "v": 1.94
+     },
+     {
+      "d": "2025-02-01",
+      "v": 1.99
+     },
+     {
+      "d": "2025-03-01",
+      "v": 2.14
+     },
+     {
+      "d": "2025-04-01",
+      "v": 2.02
+     },
+     {
+      "d": "2025-05-01",
+      "v": 1.83
+     },
+     {
+      "d": "2025-06-01",
+      "v": 1.79
+     },
+     {
+      "d": "2025-07-01",
+      "v": 1.78
+     },
+     {
+      "d": "2025-08-01",
+      "v": 1.66
+     },
+     {
+      "d": "2025-09-01",
+      "v": 1.68
+     },
+     {
+      "d": "2025-10-01",
+      "v": 1.69
+     },
+     {
+      "d": "2025-11-01",
+      "v": 1.66
+     },
+     {
+      "d": "2025-12-01",
+      "v": 1.69
+     },
+     {
+      "d": "2026-01-01",
+      "v": 1.75
+     },
+     {
+      "d": "2026-02-01",
+      "v": 1.71
+     },
+     {
+      "d": "2026-03-01",
+      "v": 1.7
+     },
+     {
+      "d": "2026-04-01",
+      "v": 1.64
+     },
+     {
+      "d": "2026-05-01",
+      "v": 1.51
+     },
+     {
+      "d": "2026-06-01",
+      "v": 1.51
+     },
+     {
+      "d": "2026-07-01",
+      "v": 1.54
+     },
+     {
+      "d": "2026-08-01",
+      "v": 1.49
+     },
+     {
+      "d": "2026-09-01",
+      "v": 1.51
+     },
+     {
+      "d": "2026-10-01",
+      "v": 1.5
+     },
+     {
+      "d": "2026-11-01",
+      "v": 1.48
+     },
+     {
+      "d": "2026-12-01",
+      "v": 1.459
+     }
+    ],
+    "latest": {
+     "d": "2026-12-01",
+     "v": 1.459
+    }
+   }
+  ],
+  "source": "OECD 3-month interbank rate via FRED (monthly); EA19 extended with ECB EURIBOR 3M (+Euribor 3M/iFinD), UK with SONIA, US with 3M T-bill yield, Japan with TIBOR 3M, China with Shibor 3M (all via iFinD)",
+  "source_zh": "OECD 三个月银行间利率（经 FRED，月度）；欧元区以 ECB EURIBOR 3M、英国以 SONIA、美国以 3 个月国库券收益率、日本以 TIBOR 3M、中国以 SHIBOR 3个月（经 iFinD）补全至最新"
+ },
+ "cn_curve_3t": {
+  "points": [
+   {
+    "tenor": "1Y",
+    "today": {
+     "date": "2026-12-29",
+     "value": 1.0369
+    },
+    "week": {
+     "date": "2026-12-22",
+     "value": 1.0534
+    },
+    "month": {
+     "date": "2026-11-30",
+     "value": 1.1733
+    }
+   },
+   {
+    "tenor": "2Y",
+    "today": {
+     "date": "2026-12-29",
+     "value": 1.1045
+    },
+    "week": {
+     "date": "2026-12-22",
+     "value": 1.1031
+    },
+    "month": {
+     "date": "2026-11-30",
+     "value": 1.2021
+    }
+   },
+   {
+    "tenor": "5Y",
+    "today": {
+     "date": "2026-12-29",
+     "value": 1.2598
+    },
+    "week": {
+     "date": "2026-12-22",
+     "value": 1.2755
+    },
+    "month": {
+     "date": "2026-11-30",
+     "value": 1.3162
+    }
+   },
+   {
+    "tenor": "10Y",
+    "today": {
+     "date": "2026-12-29",
+     "value": 1.5313
+    },
+    "week": {
+     "date": "2026-12-22",
+     "value": 1.5207
+    },
+    "month": {
+     "date": "2026-11-30",
+     "value": 1.584
+    }
+   },
+   {
+    "tenor": "30Y",
+    "today": {
+     "date": "2026-12-29",
+     "value": 1.91
+    },
+    "week": {
+     "date": "2026-12-22",
+     "value": 1.9475
+    },
+    "month": {
+     "date": "2026-11-30",
+     "value": 2.0706
+    }
+   }
+  ]
+ },
+ "status": {
+  "ok": [
+   "EM:us_gainers",
+   "EM:us_losers",
+   "EM:us_largecap",
+   "FRED:DGS1MO",
+   "FRED:DGS3MO",
+   "FRED:DGS6MO",
+   "FRED:DGS1",
+   "FRED:DGS2",
+   "FRED:DGS3",
+   "FRED:DGS5",
+   "FRED:DGS7",
+   "FRED:DGS10",
+   "FRED:DGS20",
+   "FRED:DGS30",
+   "FRED:BAMLC0A0CM",
+   "FRED:BAMLH0A0HYM2",
+   "FRED:BAMLH0A3HYC",
+   "FRED:IR3TIB01USM156N",
+   "FRED:IR3TIB01EZM156N",
+   "FRED:IR3TIB01GBM156N",
+   "FRED:IR3TIB01JPM156N",
+   "FRED:IR3TIB01CNM156N"
+  ],
+  "failed": [
+   "EM:cn_gainers",
+   "EM:cn_losers",
+   "EM:cn_largecap"
+  ]
+ }
 }
