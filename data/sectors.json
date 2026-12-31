@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T09:00:36+08:00",
+  "generated_at": "2026-12-31T08:55:28+08:00",
   "china": {
-    "asof": "2026-12-29",
+    "asof": "2026-12-30",
     "source_en": "Shenwan Level-1 industry indices via iFinD; tech supplements via iFinD",
     "source_zh": "申万一级行业指数（经 iFinD）；科技细分为补充指数",
     "note_en": "SW Level-1 covers all 31 industries. The supplementary technology rows split out software, AI, high-tech, semiconductors, consumer electronics and IT services; they overlap with parent industries and must not be summed.",
@@ -15,41 +15,41 @@
             "en": "Agriculture, forestry, animal husbandry & fisheries",
             "zh": "农林牧渔",
             "code": "801010.SL",
-            "value": 2428.07,
-            "chg": 0.3621,
-            "turnover": 155.1221,
-            "chg5d": -2.9975,
-            "chg20d": -1.6406
+            "value": 2407.66,
+            "chg": -0.8406,
+            "turnover": 143.8138,
+            "chg5d": -3.9495,
+            "chg20d": -1.9535
           },
           {
             "en": "Coal",
             "zh": "煤炭",
             "code": "801950.SL",
-            "value": 3226.96,
-            "chg": -1.0047,
-            "turnover": 65.7607,
-            "chg5d": -0.9956,
-            "chg20d": 1.6878
+            "value": 3306.46,
+            "chg": 2.4636,
+            "turnover": 81.4616,
+            "chg5d": 0.5162,
+            "chg20d": 3.3505
           },
           {
             "en": "Oil & petrochemicals",
             "zh": "石油石化",
             "code": "801960.SL",
-            "value": 2570.96,
-            "chg": -0.3257,
-            "turnover": 75.3534,
-            "chg5d": 0.2668,
-            "chg20d": 1.6628
+            "value": 2610.95,
+            "chg": 1.5555,
+            "turnover": 106.7818,
+            "chg5d": 1.102,
+            "chg20d": 2.5712
           },
           {
             "en": "Basic chemicals",
             "zh": "基础化工",
             "code": "801030.SL",
-            "value": 3437.62,
-            "chg": -0.1374,
-            "turnover": 454.521,
-            "chg5d": -4.3155,
-            "chg20d": -4.0157
+            "value": 3437.73,
+            "chg": 0.0032,
+            "turnover": 499.1829,
+            "chg5d": -3.5454,
+            "chg20d": -3.8421
           },
           {
             "en": "Steel",
@@ -65,11 +65,11 @@
             "en": "Non-ferrous metals",
             "zh": "有色金属",
             "code": "801050.SL",
-            "value": 5901.1,
-            "chg": 0.0181,
-            "turnover": 509.8825,
-            "chg5d": -3.5919,
-            "chg20d": -3.2892
+            "value": 5953.1,
+            "chg": 0.8812,
+            "turnover": 647.8509,
+            "chg5d": -2.3323,
+            "chg20d": -3.2748
           },
           {
             "en": "Building materials",
@@ -79,27 +79,27 @@
             "chg": null,
             "turnover": null,
             "chg5d": -1.3091,
-            "chg20d": 5.8953
+            "chg20d": null
           },
           {
             "en": "Construction & decoration",
             "zh": "建筑装饰",
             "code": "801720.SL",
-            "value": 1650.24,
-            "chg": -0.3099,
-            "turnover": 126.1086,
-            "chg5d": -4.1878,
-            "chg20d": -3.7037
+            "value": 1660.15,
+            "chg": 0.6005,
+            "turnover": 186.0146,
+            "chg5d": -2.8089,
+            "chg20d": -3.0201
           },
           {
             "en": "Power equipment",
             "zh": "电力设备",
             "code": "801730.SL",
-            "value": 6404.48,
-            "chg": -1.2541,
-            "turnover": 833.4196,
-            "chg5d": -4.97,
-            "chg20d": -7.1605
+            "value": 6458.27,
+            "chg": 0.8399,
+            "turnover": 1004.1928,
+            "chg5d": -3.0361,
+            "chg20d": -5.5057
           },
           {
             "en": "Machinery",
@@ -109,217 +109,217 @@
             "chg": null,
             "turnover": null,
             "chg5d": 1.2673,
-            "chg20d": 11.5394
+            "chg20d": null
           },
           {
             "en": "Defence & military",
             "zh": "国防军工",
             "code": "801740.SL",
-            "value": 1388.01,
-            "chg": 0.8824,
-            "turnover": 253.8679,
-            "chg5d": -2.9913,
-            "chg20d": -4.568
+            "value": 1380.62,
+            "chg": -0.5324,
+            "turnover": 293.2035,
+            "chg5d": -2.4841,
+            "chg20d": -3.4849
           },
           {
             "en": "Automobiles",
             "zh": "汽车",
             "code": "801880.SL",
-            "value": 5738.38,
-            "chg": 1.168,
-            "turnover": 557.5446,
-            "chg5d": -2.3705,
-            "chg20d": 0.0073
+            "value": 5707.69,
+            "chg": -0.5348,
+            "turnover": 625.1527,
+            "chg5d": -2.7003,
+            "chg20d": -0.0387
           },
           {
             "en": "Household appliances",
             "zh": "家用电器",
             "code": "801110.SL",
-            "value": 8944.5,
-            "chg": 0.4357,
-            "turnover": 207.2443,
-            "chg5d": -0.3566,
-            "chg20d": 0.4262
+            "value": 8881.44,
+            "chg": -0.705,
+            "turnover": 224.8928,
+            "chg5d": -1.3868,
+            "chg20d": 0.7511
           },
           {
             "en": "Textiles & apparel",
             "zh": "纺织服饰",
             "code": "801130.SL",
-            "value": 1421.23,
-            "chg": 0.5092,
-            "turnover": 74.8932,
-            "chg5d": -3.9988,
-            "chg20d": 0.1501
+            "value": 1403.44,
+            "chg": -1.2517,
+            "turnover": 84.7179,
+            "chg5d": -4.0186,
+            "chg20d": -1.0156
           },
           {
             "en": "Light manufacturing",
             "zh": "轻工制造",
             "code": "801140.SL",
-            "value": 1798.42,
-            "chg": 0.2576,
-            "turnover": 123.5104,
-            "chg5d": -4.2303,
-            "chg20d": -2.3564
+            "value": 1773.92,
+            "chg": -1.3623,
+            "turnover": 129.3897,
+            "chg5d": -4.1202,
+            "chg20d": -2.6853
           },
           {
             "en": "Pharmaceuticals & biotechnology",
             "zh": "医药生物",
             "code": "801150.SL",
-            "value": 7093.23,
-            "chg": 0.249,
-            "turnover": 582.7254,
-            "chg5d": -3.2802,
-            "chg20d": -2.544
+            "value": 7078.82,
+            "chg": -0.2032,
+            "turnover": 595.3476,
+            "chg5d": -2.7788,
+            "chg20d": -1.4519
           },
           {
             "en": "Food & beverages",
             "zh": "食品饮料",
             "code": "801120.SL",
-            "value": 15421.63,
-            "chg": 0.4763,
-            "turnover": 208.506,
-            "chg5d": 0.6424,
-            "chg20d": 4.4836
+            "value": 15652.8,
+            "chg": 1.499,
+            "turnover": 278.0591,
+            "chg5d": 0.5532,
+            "chg20d": 5.332
           },
           {
             "en": "Commerce & retail",
             "zh": "商贸零售",
             "code": "801200.SL",
-            "value": 1535.8,
-            "chg": -0.3646,
-            "turnover": 88.0366,
-            "chg5d": -6.2811,
-            "chg20d": -5.6292
+            "value": 1528.55,
+            "chg": -0.4721,
+            "turnover": 107.48,
+            "chg5d": -5.8119,
+            "chg20d": -4.382
           },
           {
             "en": "Social services",
             "zh": "社会服务",
             "code": "801210.SL",
-            "value": 6450.04,
-            "chg": 1.3504,
-            "turnover": 103.0854,
-            "chg5d": -6.3439,
-            "chg20d": -3.6508
+            "value": 6337.48,
+            "chg": -1.7451,
+            "turnover": 117.1837,
+            "chg5d": -6.6923,
+            "chg20d": -4.6202
           },
           {
             "en": "Beauty care",
             "zh": "美容护理",
             "code": "801980.SL",
-            "value": 2969.3,
-            "chg": -1.3731,
-            "turnover": 28.6186,
-            "chg5d": -5.8614,
-            "chg20d": -2.4495
+            "value": 2934.24,
+            "chg": -1.1807,
+            "turnover": 25.543,
+            "chg5d": -6.0322,
+            "chg20d": -3.4799
           },
           {
             "en": "Transportation",
             "zh": "交通运输",
             "code": "801170.SL",
-            "value": 2087.44,
-            "chg": -0.8328,
-            "turnover": 189.2711,
-            "chg5d": 0.9557,
-            "chg20d": 2.5326
+            "value": 2118.64,
+            "chg": 1.4947,
+            "turnover": 223.8267,
+            "chg5d": 1.6968,
+            "chg20d": 3.5595
           },
           {
             "en": "Utilities",
             "zh": "公用事业",
             "code": "801160.SL",
-            "value": 2345.22,
-            "chg": -0.7655,
-            "turnover": 202.5218,
-            "chg5d": -1.1336,
-            "chg20d": -2.3309
+            "value": 2358.89,
+            "chg": 0.5829,
+            "turnover": 211.9677,
+            "chg5d": -0.5699,
+            "chg20d": -2.302
           },
           {
             "en": "Environmental protection",
             "zh": "环保",
             "code": "801970.SL",
-            "value": 1519.63,
-            "chg": 0.4887,
-            "turnover": 107.4695,
-            "chg5d": -3.1799,
-            "chg20d": -3.6526
+            "value": 1515.07,
+            "chg": -0.3001,
+            "turnover": 109.5668,
+            "chg5d": -2.2327,
+            "chg20d": -4.2791
           },
           {
             "en": "Computer",
             "zh": "计算机",
             "code": "801750.SL",
-            "value": 4009.9,
-            "chg": 2.4494,
-            "turnover": 1421.2852,
-            "chg5d": -3.1222,
-            "chg20d": -0.1685
+            "value": 3986,
+            "chg": -0.596,
+            "turnover": 1450.9363,
+            "chg5d": -1.6616,
+            "chg20d": 1.1195
           },
           {
             "en": "Electronics",
             "zh": "电子",
             "code": "801080.SL",
-            "value": 5807.94,
-            "chg": 0.919,
-            "turnover": 2253.1939,
-            "chg5d": -9.9001,
-            "chg20d": -15.2453
+            "value": 5748.41,
+            "chg": -1.025,
+            "turnover": 2258.9994,
+            "chg5d": -6.8899,
+            "chg20d": -14.1247
           },
           {
             "en": "Telecommunications",
             "zh": "通信",
             "code": "801770.SL",
-            "value": 4143.63,
-            "chg": 1.8652,
-            "turnover": 865.5229,
-            "chg5d": -10.1333,
-            "chg20d": -16.7725
+            "value": 4072.1,
+            "chg": -1.7263,
+            "turnover": 791.7566,
+            "chg5d": -5.6952,
+            "chg20d": -15.2017
           },
           {
             "en": "Media",
             "zh": "传媒",
             "code": "801760.SL",
-            "value": 593.09,
-            "chg": 0.3672,
-            "turnover": 215.2148,
-            "chg5d": -6.336,
-            "chg20d": -9.8552
+            "value": 589.88,
+            "chg": -0.5412,
+            "turnover": 247.3467,
+            "chg5d": -5.6056,
+            "chg20d": -6.9898
           },
           {
             "en": "Banks",
             "zh": "银行",
             "code": "801780.SL",
-            "value": 4543.49,
-            "chg": 0.9339,
-            "turnover": 355.0755,
-            "chg5d": 4.4723,
-            "chg20d": 2.1916
+            "value": 4607.36,
+            "chg": 1.4057,
+            "turnover": 366.3316,
+            "chg5d": 4.4402,
+            "chg20d": 3.2524
           },
           {
             "en": "Non-bank financials",
             "zh": "非银金融",
             "code": "801790.SL",
-            "value": 1611.51,
-            "chg": 0.1853,
-            "turnover": 212.0359,
-            "chg5d": 0.4319,
-            "chg20d": -3.5301
+            "value": 1617.72,
+            "chg": 0.3854,
+            "turnover": 274.3814,
+            "chg5d": 0.9088,
+            "chg20d": -2.1568
           },
           {
             "en": "Real estate",
             "zh": "房地产",
             "code": "801180.SL",
-            "value": 1476.46,
-            "chg": -1.0243,
-            "turnover": 120.982,
-            "chg5d": -7.9961,
-            "chg20d": -8.6598
+            "value": 1452.94,
+            "chg": -1.593,
+            "turnover": 118.5482,
+            "chg5d": -8.9289,
+            "chg20d": -11.2866
           },
           {
             "en": "Conglomerates",
             "zh": "综合",
             "code": "801230.SL",
-            "value": 2909.88,
-            "chg": -0.6219,
-            "turnover": 12.2384,
-            "chg5d": -9.4302,
-            "chg20d": -9.7535
+            "value": 2897.78,
+            "chg": -0.4158,
+            "turnover": 12.0595,
+            "chg5d": -7.803,
+            "chg20d": -9.0813
           }
         ]
       },
@@ -331,84 +331,84 @@
             "en": "Software",
             "zh": "软件",
             "code": "801104.SL",
-            "value": 5276.75,
-            "chg": 2.3936,
-            "turnover": 578.5297,
-            "chg5d": -1.7612,
-            "chg20d": 1.8737
+            "value": 5251.77,
+            "chg": -0.4734,
+            "turnover": 639.0478,
+            "chg5d": -0.5307,
+            "chg20d": 3.2451
           },
           {
             "en": "Artificial intelligence",
             "zh": "人工智能",
             "code": "930713.CSI",
-            "value": 4391.419,
-            "chg": 1.7199,
-            "turnover": 943.0319,
-            "chg5d": -7.973,
-            "chg20d": -11.6762
+            "value": 4364.4951,
+            "chg": -0.6131,
+            "turnover": 848.1774,
+            "chg5d": -4.6222,
+            "chg20d": -9.7262
           },
           {
             "en": "High & new technology",
             "zh": "高新技术",
             "code": "H30368.CSI",
-            "value": 3360.3269,
-            "chg": 3.0123,
-            "turnover": 504.6954,
-            "chg5d": -3.8539,
-            "chg20d": -1.6364
+            "value": 3288.7287,
+            "chg": -2.1307,
+            "turnover": 465.1676,
+            "chg5d": -3.4243,
+            "chg20d": -1.6418
           },
           {
             "en": "Semiconductors",
             "zh": "半导体",
             "code": "CI005834.CI",
-            "value": 2447.5587,
-            "chg": 0.8754,
-            "turnover": 1236.596,
-            "chg5d": -9.9359,
-            "chg20d": -15.0587
+            "value": 2437.1566,
+            "chg": -0.425,
+            "turnover": 1253.0274,
+            "chg5d": -6.3479,
+            "chg20d": -13.0996
           },
           {
             "en": "Consumer electronics",
             "zh": "消费电子",
             "code": "801085.SL",
-            "value": 7292.21,
-            "chg": 0.8316,
-            "turnover": 286.3494,
-            "chg5d": -9.2776,
-            "chg20d": -13.0199
+            "value": 7196.18,
+            "chg": -1.3169,
+            "turnover": 292.232,
+            "chg5d": -8.1399,
+            "chg20d": -11.8797
           },
           {
             "en": "Computer equipment",
             "zh": "计算机设备",
             "code": "801101.SL",
-            "value": 2594.03,
-            "chg": 2.5061,
-            "turnover": 320.1756,
-            "chg5d": -1.842,
-            "chg20d": 2.6981
+            "value": 2593.11,
+            "chg": -0.0355,
+            "turnover": 313.4528,
+            "chg5d": 0.182,
+            "chg20d": 4.4055
           },
           {
             "en": "IT services",
             "zh": "IT服务",
             "code": "881271.TI",
-            "value": 10336.222,
-            "chg": 2.8714,
-            "turnover": 523.4546,
-            "chg5d": -6.9686,
-            "chg20d": -6.5989
+            "value": 10113.853,
+            "chg": -2.1514,
+            "turnover": 500.8817,
+            "chg5d": -6.1122,
+            "chg20d": -6.0565
           }
         ]
       }
     ]
   },
   "us": {
-    "asof": "2026-12-29",
+    "asof": "2026-12-30",
     "source_en": "Eastmoney daily bars · US sector / technology ETF proxies",
     "source_zh": "东方财富日线 · 美国行业/科技 ETF 代理",
-    "note_en": "ETF proxies, not official S&P GICS sector indices. Last price is USD; turnover is ETF traded value converted to CNY 100 million at USD/CNY 6.6726 (2026-12-29). Software, semiconductors and AI overlap with the technology sector.",
-    "note_zh": "使用 ETF 代理，不是标普官方 GICS 行业指数。最新价为美元；成交额为 ETF 当日成交金额按美元兑人民币 6.6726 (2026-12-29) 折算为亿元；汇率缺失时成交额留空。软件、半导体和 AI 与信息技术行业重叠，不可加总。",
-    "fx_usd_cny": 6.6726,
-    "fx_asof": "2026-12-29",
+    "note_en": "ETF proxies, not official S&P GICS sector indices. Last price is USD; turnover is ETF traded value converted to CNY 100 million at USD/CNY 6.6621 (2026-12-30). Software, semiconductors and AI overlap with the technology sector.",
+    "note_zh": "使用 ETF 代理，不是标普官方 GICS 行业指数。最新价为美元；成交额为 ETF 当日成交金额按美元兑人民币 6.6621 (2026-12-30) 折算为亿元；汇率缺失时成交额留空。软件、半导体和 AI 与信息技术行业重叠，不可加总。",
+    "fx_usd_cny": 6.6621,
+    "fx_asof": "2026-12-30",
     "failed": [],
     "retained_previous": [],
     "groups": [
@@ -420,141 +420,141 @@
             "en": "Communication services",
             "zh": "通信服务",
             "code": "XLC",
-            "value": 116.02,
-            "chg": -0.838,
-            "turnover": 37.44,
-            "chg5d": 0.69,
-            "chg20d": 8.83
+            "value": 114.5,
+            "chg": -1.31,
+            "turnover": 48.67,
+            "chg5d": -1.49,
+            "chg20d": 6.58
           },
           {
             "en": "Information technology",
             "zh": "信息技术",
             "code": "XLK",
-            "value": 166.3,
-            "chg": -0.621,
-            "turnover": 71.71,
-            "chg5d": -1.35,
-            "chg20d": 5.37
+            "value": 165.25,
+            "chg": -0.631,
+            "turnover": 108.94,
+            "chg5d": 0.31,
+            "chg20d": 2.39
           },
           {
             "en": "Software",
             "zh": "软件",
             "code": "IGV",
-            "value": 104.66,
-            "chg": 0.432,
-            "turnover": 21.53,
-            "chg5d": -0.01,
-            "chg20d": 8.95
+            "value": 105.59,
+            "chg": 0.889,
+            "turnover": 36.41,
+            "chg5d": 2.03,
+            "chg20d": 7.11
           },
           {
             "en": "Semiconductors",
             "zh": "半导体",
             "code": "SOXX",
-            "value": 139.97,
-            "chg": -1.851,
-            "turnover": 144.98,
-            "chg5d": -5.12,
-            "chg20d": 6.82
+            "value": 137.82,
+            "chg": -1.536,
+            "turnover": 157.98,
+            "chg5d": -1.98,
+            "chg20d": 0.56
           },
           {
             "en": "Artificial intelligence & big data",
             "zh": "人工智能与大数据",
             "code": "AIQ",
-            "value": 58.93,
-            "chg": -0.607,
-            "turnover": 3.37,
-            "chg5d": -1.09,
-            "chg20d": 7.45
+            "value": 55.66,
+            "chg": -5.549,
+            "turnover": 3.89,
+            "chg5d": -5.03,
+            "chg20d": -0.52
           },
           {
             "en": "Consumer discretionary",
             "zh": "可选消费",
             "code": "XLY",
-            "value": 118.42,
-            "chg": -0.076,
-            "turnover": 31.55,
-            "chg5d": 0.77,
-            "chg20d": -0.16
+            "value": 117.68,
+            "chg": -0.625,
+            "turnover": 32.6,
+            "chg5d": -0.34,
+            "chg20d": -1.58
           },
           {
             "en": "Consumer staples",
             "zh": "必需消费",
             "code": "XLP",
-            "value": 89.24,
-            "chg": -0.056,
-            "turnover": 34.87,
-            "chg5d": 2.23,
-            "chg20d": -2.39
+            "value": 88.1,
+            "chg": -1.277,
+            "turnover": 47.92,
+            "chg5d": 0.16,
+            "chg20d": -2.83
           },
           {
             "en": "Energy",
             "zh": "能源",
             "code": "XLE",
-            "value": 63.11,
-            "chg": 1.3,
-            "turnover": 127.06,
-            "chg5d": 4.25,
-            "chg20d": 2.96
+            "value": 62.67,
+            "chg": -0.697,
+            "turnover": 70.51,
+            "chg5d": 1.99,
+            "chg20d": 1.08
           },
           {
             "en": "Financials",
             "zh": "金融",
             "code": "XLF",
-            "value": 55.97,
-            "chg": -0.018,
-            "turnover": 55.48,
-            "chg5d": 1.87,
-            "chg20d": -1.62
+            "value": 55.43,
+            "chg": -0.965,
+            "turnover": 69.65,
+            "chg5d": 0.33,
+            "chg20d": -2.47
           },
           {
             "en": "Health care",
             "zh": "医疗保健",
             "code": "XLV",
-            "value": 181.71,
-            "chg": 0.199,
-            "turnover": 65.11,
-            "chg5d": 2.04,
-            "chg20d": -0.74
+            "value": 180.7,
+            "chg": -0.556,
+            "turnover": 86.51,
+            "chg5d": 1.21,
+            "chg20d": -1.27
           },
           {
             "en": "Industrials",
             "zh": "工业",
             "code": "XLI",
-            "value": 169.13,
-            "chg": -0.312,
-            "turnover": 42.22,
-            "chg5d": 1.4,
-            "chg20d": 2.87
+            "value": 167.89,
+            "chg": -0.733,
+            "turnover": 51.22,
+            "chg5d": 0.87,
+            "chg20d": 1.28
           },
           {
             "en": "Materials",
             "zh": "原材料",
             "code": "XLB",
-            "value": 49.98,
-            "chg": 0.221,
-            "turnover": 20.17,
-            "chg5d": 2.36,
-            "chg20d": -2.72
+            "value": 49.13,
+            "chg": -1.701,
+            "turnover": 26.6,
+            "chg5d": 0.49,
+            "chg20d": -4.76
           },
           {
             "en": "Real estate",
             "zh": "房地产",
             "code": "XLRE",
-            "value": 44.87,
-            "chg": -0.686,
-            "turnover": 15.06,
-            "chg5d": 2.09,
-            "chg20d": 2.87
+            "value": 44.29,
+            "chg": -1.293,
+            "turnover": 16.85,
+            "chg5d": 0.11,
+            "chg20d": 1.81
           },
           {
             "en": "Utilities",
             "zh": "公用事业",
             "code": "XLU",
-            "value": 43.59,
-            "chg": -0.092,
-            "turnover": 32.47,
-            "chg5d": 1.77,
-            "chg20d": 0.59
+            "value": 43.0,
+            "chg": -1.354,
+            "turnover": 35.19,
+            "chg5d": -0.21,
+            "chg20d": -0.49
           }
         ]
       }

@@ -1,92 +1,92 @@
 {
- "date": "2026-12-30",
- "fx": [
-  {
-   "id": "CNY",
-   "pair_en": "USD / CNY",
-   "pair_zh": "美元兑人民币",
-   "move_en": "6.6726 · -0.157% 1d · -0.471% 5d",
-   "move_zh": "6.6726 · 近1日 -0.157% · 近5日 -0.471%",
-   "why_en": "The yuan strengthened on 29 December, extending its five-session gain; USD/CNH was 6.6703 (-0.02%) and the dollar index 106.77 (-0.02%) on 30 December morning. With the Fed funds range at 4.00%-4.25% after the 9 December hike, the 5.04% US 10-year yield and 85% odds of a January 2027 +25bp, the US yield premium remains wide. China's 10-year rose to 1.5313% (29 December) with DR007 1.356%, Shibor O/N 1.256% and LPR 1Y 3.00%.",
-   "why_zh": "人民币12月29日走强，延续近五个交易日升值；12月30日早盘美元兑离岸人民币6.6703（-0.02%）、美元指数106.77（-0.02%）。美联储12月9日加息后利率区间为4.00%-4.25%，美债10年期5.04%且2027年1月加息25bp概率85%，美债收益率溢价仍高。中国10年期国债收益率升至1.5313%（12月29日），DR007 1.356%、Shibor隔夜1.256%、1年期LPR 3.00%。"
-  },
-  {
-   "id": "EUR",
-   "pair_en": "EUR / USD",
-   "pair_zh": "欧元兑美元",
-   "move_en": "1.0662 · -0.140% 1d · -0.420% 5d",
-   "move_zh": "1.0662 · 近1日 -0.140% · 近5日 -0.420%",
-   "why_en": "The euro softened for a third straight session. Euro-area HICP was 3.63% (November) versus US CPI YoY 3.7%; even after the ECB's 25bp hike to a 2.75% deposit rate on 17 December, the 5.04% US 10-year against the euro-area 10-year spot rate of 3.9184% (28 December, 6M/20Y interpolated) keeps the carry advantage with the dollar.",
-   "why_zh": "欧元连续第三个交易日走弱。欧元区11月HICP同比3.63%，对比美国11月CPI同比3.7%；即便欧央行12月17日加息25个基点至存款利率2.75%，美国10年期收益率5.04%对欧元区10年期即期利率3.9184%（12月28日，6M/20Y插值），利差仍利好美元。"
-  },
-  {
-   "id": "JPY",
-   "pair_en": "USD / JPY",
-   "pair_zh": "美元兑日元",
-   "move_en": "162.79 · +0.135% 1d · +0.724% 5d",
-   "move_zh": "162.79 · 近1日 +0.135% · 近5日 +0.724%",
-   "why_en": "The yen weakened further despite the BoJ's 25bp hike to 1.5% on 18 December, a 31-year high. Japan's 10-year yield climbed to 2.806% (29 December) and 30-year to 4.112%, with TIBOR 3M at 1.9919%; the 5.04% US 10-year still leaves a wide yield gap, and TIBOR 3M at 1.9919% underscores the slow pass-through of policy tightening.",
-   "why_zh": "尽管日本央行12月18日加息25个基点至1.5%（31年新高），日元仍进一步走弱。日本10年期国债收益率升至2.806%（12月29日）、30年期4.112%，TIBOR 3个月为1.9919%；美国10年期5.04%仍构成显著利差，政策收紧向货币市场传导缓慢。"
-  },
-  {
-   "id": "GBP",
-   "pair_en": "GBP / USD",
-   "pair_zh": "英镑兑美元",
-   "move_en": "1.2782 · +0.008% 1d · -0.031% 5d",
-   "move_zh": "1.2782 · 近1日 +0.008% · 近5日 -0.031%",
-   "why_en": "Sterling was broadly range-bound after the Bank of England's 5:4 decision on 17 December to hold at 4%, leaving the pound tracking dollar flows ahead of the FOMC minutes. SONIA 3M rose to 3.986% in December, while the FTSE 100 was essentially flat at 10,945.47 on 29 December.",
-   "why_zh": "英国央行12月17日以5:4意外维持利率4%后，英镑基本区间震荡，在FOMC纪要前主要跟随美元走势。12月SONIA 3个月升至3.986%，富时100在12月29日基本持平于10,945.47。"
-  },
-  {
-   "id": "AUD",
-   "pair_en": "AUD / USD",
-   "pair_zh": "澳元兑美元",
-   "move_en": "0.6507 · +0.092% 1d · +0.370% 5d",
-   "move_zh": "0.6507 · 近1日 +0.092% · 近5日 +0.370%",
-   "why_en": "The Australian dollar firmed modestly with regional equities, as Nikkei +1.35% and KOSPI +1.93% on 29 December supported risk-sensitive currencies. Copper's pullback from CNY 101,340/t to 99,540/t, however, caps commodity-currency upside while the dollar index holds near 106.8.",
-   "why_zh": "澳元随亚太股市温和走强，12月29日日经+1.35%、KOSPI +1.93%提振风险货币；但铜价自101,340元/吨回落至99,540元/吨，且美元指数稳于106.8附近，限制商品货币上行空间。"
-  }
- ],
- "assets": [
-  {
-   "id": "GC00Y",
-   "why_en": "COMEX gold slipped to 3,556.0 (-0.23%) on 30 December morning from 3,615.5 a day earlier, leaving bullion down sharply for the year. With the 10-year Treasury yield at 5.04%, the Fed funds range at 4.00%-4.25% after December's hike and 85% odds priced for a January 2027 increase, the opportunity cost of holding non-yielding gold remains high, while the upcoming FOMC minutes add event risk.",
-   "why_zh": "COMEX黄金12月30日早盘回落至3,556.0（-0.23%），前一日早盘为3,615.5，全年跌幅显著。美债10年期收益率5.04%、美联储12月加息后利率区间4.00%-4.25%且2027年1月加息概率85%，持有无息黄金的机会成本仍然偏高，即将公布的FOMC纪要亦增加事件风险。"
-  },
-  {
-   "id": "CL00Y",
-   "why_en": "NYMEX WTI was 78.68 (-0.32%) on 30 December morning; FRED WTI was 86.64 and Brent 93.05 on 22 December. Chinese copper spot eased to CNY 99,540/t on 29 December from 101,340/t a day earlier, after briefly breaking CNY 100,000/t. Higher-for-longer rates and a firm dollar cap energy upside, while US sector ETF proxies showed energy +1.30% and semiconductors -1.85% on 29 December.",
-   "why_zh": "NYMEX WTI原油12月30日早盘报78.68（-0.32%）；FRED口径12月22日WTI为86.64、布伦特93.05。中国铜现货由12月28日101,340元/吨回落至12月29日99,540元/吨，此前一度突破10万元/吨。更高更久的利率与偏强美元限制能源上行；12月29日美股行业ETF代理中能源+1.30%、半导体-1.85%。"
-  }
- ],
- "countries": [
-  {
-   "code": "USA",
-   "headline_en": "Core PCE 3.4%, January hike priced at 85%",
-   "headline_zh": "核心PCE同比3.4%，1月加息概率定价85%",
-   "why_en": "IMF 2026: debt/GDP 126.8%, inflation 3.6%, unemployment 4.2%, GDP growth 2.3%. Country-monthly data show CPI YoY 3.73% (November), PCE YoY 3.75% (November), unemployment 4.0% (November) and payrolls at 159,209k; FRED debt/GDP is 121.48% (Q2 2026). November core PCE rose 3.4% YoY (headline 3.8%), a three-year high, keeping the 4.00%-4.25% range after the 9 December hike under a hawkish bias; CME FedWatch prices 85% odds of a January 2027 +25bp and 62.4% for +50bp by March, with the December minutes due 31 December Beijing time. The dot plot median for end-2027 stands at 4.6%.",
-   "why_zh": "IMF 2026预测：债务/GDP 126.8%、通胀3.6%、失业率4.2%、GDP增速2.3%。月度数据显示11月CPI同比3.73%、PCE同比3.75%、失业率4.0%、非农就业159,209千人；FRED口径债务/GDP为121.48%（2026年二季度）。11月核心PCE同比3.4%（整体3.8%），创三年新高，使12月9日加息后的4.00%-4.25%区间维持鹰派倾向；CME定价2027年1月加息25bp概率85%、3月底前累计+50bp概率62.4%，12月纪要将于北京时间12月31日凌晨公布。点阵图2027年底利率中值4.6%。"
-  },
-  {
-   "code": "CHN",
-   "headline_en": "10-year yield backs up to 1.5313% as equities rebound",
-   "headline_zh": "10年期收益率回升至1.5313%，股市反弹",
-   "why_en": "IMF 2026: debt/GDP 104.4%, inflation 1.0%, unemployment 5.1%, GDP growth 4.5%. Latest data: CPI +0.6%, PPI +5.3%, manufacturing PMI 49.4, retail sales +0.5%, surveyed unemployment 5.1%, M1 +4.2%, M2 +7.1% (all November) and GDP +4.6% YTD (Q3). The 10-year yield rose to 1.5313% (29 December) from 1.5456% (28 December) as Shanghai gained 0.25% to 3,562.50, ChiNext +0.23% and Hang Seng +0.50%, while computer (+2.45%) and high-tech (+3.01%) led sector gains; copper spot eased to CNY 99,540/t. DR007 was 1.356% and Shibor O/N 1.256%.",
-   "why_zh": "IMF 2026预测：债务/GDP 104.4%、通胀1.0%、失业率5.1%、GDP增速4.5%。最新数据：11月CPI +0.6%、PPI +5.3%、制造业PMI 49.4、社零同比+0.5%、城镇调查失业率5.1%、M1 +4.2%、M2 +7.1%，三季度GDP累计同比+4.6%。10年期国债收益率由12月28日1.5456%升至12月29日1.5313%，同期上证指数上涨0.25%至3,562.50、创业板指+0.23%、恒生指数+0.50%，计算机（+2.45%）与高新技术（+3.01%）领涨；铜现货回落至99,540元/吨。DR007 1.356%、Shibor隔夜1.256%。"
-  },
-  {
-   "code": "EAQ",
-   "headline_en": "ECB hikes to 2.75%; inflation still above target",
-   "headline_zh": "欧央行加息至2.75%；通胀仍高于目标",
-   "why_en": "IMF 2026: debt/GDP 109.6%, inflation 1.3%, GDP growth 4.2%; the IMF unemployment figure for the euro area was not retrieved and is left unreported. Euro-area HICP was 3.63% (November), well above the IMF 2026 inflation projection of 1.3%. The ECB hiked 25bp to a 2.75% deposit rate on 17 December, its third move of 2026, with the 10-year spot rate at 3.9184% (28 December) and 3M at 2.8991%; Euribor 3M was 2.972% on 28 December. DAX +0.15% and CAC 40 -0.06% on 29 December.",
-   "why_zh": "IMF 2026预测：债务/GDP 109.6%、通胀1.3%、GDP增速4.2%；欧元区失业率未取得可靠数值，故不列示。欧元区11月HICP同比3.63%，明显高于IMF 2026年1.3%的通胀预测。欧央行12月17日加息25个基点至存款利率2.75%，为2026年第三次加息；12月28日10年期即期利率3.9184%、3月期2.8991%，Euribor 3个月2.972%。12月29日德国DAX +0.15%、法国CAC40 -0.06%。"
-  },
-  {
-   "code": "JPN",
-   "headline_en": "BoJ hikes to 31-year high; yen weakens past 162",
-   "headline_zh": "日央行加息至31年新高；日元贬破162",
-   "why_en": "IMF 2026: debt/GDP 199.4%, inflation 2.0%, unemployment 2.5%, GDP growth 0.7%. The BoJ hiked 25bp to 1.5% on 18 December on a 7-2 vote, a 31-year high and its third hike of 2026; unemployment was 2.4% (October). The 10-year yield jumped to 2.806% (29 December, 30Y 4.112%) and TIBOR 3M 1.9919%, with USD/JPY at 162.79 (29 December) as the US-Japan yield gap kept the yen under pressure even as Nikkei 225 gained 1.35% to 60,755.81.",
-   "why_zh": "IMF 2026预测：债务/GDP 199.4%、通胀2.0%、失业率2.5%、GDP增速0.7%。日本央行12月18日以7:2加息25个基点至1.5%，创31年新高、为2026年第三次加息；10月失业率2.4%。10年期国债收益率跃升至2.806%（12月29日，30年期4.112%），TIBOR 3个月1.9919%；美日利差令美元兑日元12月29日维持162.79，即便日经225当日上涨1.35%至60,755.81。"
-  }
- ]
+  "date": "2026-12-31",
+  "fx": [
+    {
+      "id": "CNY",
+      "pair_en": "USD / CNY",
+      "pair_zh": "美元兑人民币",
+      "move_en": "6.6621 · -0.157% 1d · -0.662% 5d",
+      "move_zh": "6.6621 · 近1日 -0.157% · 近5日 -0.662%",
+      "why_en": "The yuan strengthened for a sixth session on 30 December; USD/CNH was 6.6592 (-0.04%) and the dollar index 106.95 (-0.04%) on 31 December morning. With the Fed funds range at 4.00%-4.25% after the 9 December hike, the 5.07% US 10-year yield, hawkish December minutes and 85%-90% odds of a January 2027 +25bp, the US yield premium remains wide. China's 10-year rose to 1.5589% (30 December) with DR007 1.3838%, Shibor O/N 1.253% and LPR 1Y 3.00%.",
+      "zh": "人民币12月30日延续升值；12月31日早盘美元兑离岸人民币6.6592（-0.04%）、美元指数106.95（-0.04%）。美联储12月9日加息后利率区间4.00%-4.25%，美债10年期5.07%、12月纪要偏鹰且2027年1月加息25bp概率约85%-90%，美债收益率溢价仍高。中国10年期国债收益率升至1.5589%（12月30日），DR007 1.3838%、Shibor隔夜1.253%、1年期LPR 3.00%。"
+    },
+    {
+      "id": "EUR",
+      "pair_en": "EUR / USD",
+      "pair_zh": "欧元兑美元",
+      "move_en": "1.0597 · -0.610% 1d · -0.870% 5d",
+      "move_zh": "1.0597 · 近1日 -0.610% · 近5日 -0.870%",
+      "why_en": "The euro dropped to 1.0597 on 30 December, its weakest level in weeks, as the hawkish Fed minutes reinforced dollar strength. Euro-area HICP was 3.63% (November) versus US CPI YoY 3.7%; even after the ECB's 25bp hike to a 2.75% deposit rate on 17 December, the 5.07% US 10-year against the euro-area 10-year spot rate of 3.9507% (29 December, 6M/20Y interpolated) keeps the carry advantage with the dollar.",
+      "zh": "欧元12月30日跌至1.0597，创数周新低，鹰派美联储纪要强化美元强势。欧元区11月HICP同比3.63%，对比美国11月CPI同比3.7%；即便欧央行12月17日加息25个基点至存款利率2.75%，美国10年期收益率5.07%对欧元区10年期即期利率3.9507%（12月29日，6M/20Y插值），利差仍偏向美元。"
+    },
+    {
+      "id": "JPY",
+      "pair_en": "USD / JPY",
+      "pair_zh": "美元兑日元",
+      "move_en": "162.53 · -0.160% 1d · +0.526% 5d",
+      "move_zh": "162.53 · 近1日 -0.160% · 近5日 +0.526%",
+      "why_en": "The yen edged back to 162.53 on 30 December after the BoJ's 25bp hike to 1.5% on 18 December (a 31-year high). Japan's 10-year yield reached 2.780% and 30-year 4.131% on 30 December, with TIBOR 3M at 1.9919%; the 5.07% US 10-year still leaves a wide yield gap, while hawkish Fed minutes limit yen relief.",
+      "zh": "日本央行12月18日加息25个基点至1.5%（31年新高）后，日元12月30日小幅回落至162.53。日本10年期国债收益率升至2.780%、30年期4.131%（12月30日），TIBOR 3个月1.9919%；美国10年期5.07%仍构成显著利差，鹰派美联储纪要亦压制日元反弹。"
+    },
+    {
+      "id": "GBP",
+      "pair_en": "GBP / USD",
+      "pair_zh": "英镑兑美元",
+      "move_en": "1.2699 · -0.649% 1d · -0.680% 5d",
+      "move_zh": "1.2699 · 近1日 -0.649% · 近5日 -0.680%",
+      "why_en": "Sterling fell to 1.2699 on 30 December as the dollar broadened after the Fed minutes; the Bank of England had held at 4% on a 5:4 vote on 17 December. SONIA 3M rose to 3.986% in December, while the FTSE 100 was marginally higher at 10,948.63 (+0.03%) on 30 December.",
+      "zh": "美联储纪要后美元走强，英镑12月30日跌至1.2699；英国央行12月17日以5:4维持利率4%不变。12月SONIA 3个月升至3.986%，富时100在12月30日微涨0.03%至10,948.63。"
+    },
+    {
+      "id": "AUD",
+      "pair_en": "AUD / USD",
+      "pair_zh": "澳元兑美元",
+      "move_en": "0.6473 · -0.523% 1d · -0.339% 5d",
+      "move_zh": "0.6473 · 近1日 -0.523% · 近5日 -0.339%",
+      "why_en": "The Australian dollar weakened with the broader dollar rally despite Japan and Hong Kong equities gaining on 30 December. Chinese copper spot fell from CNY 99,540/t to 97,790/t, removing support for commodity currencies, while US material ETFs dropped 1.70%.",
+      "zh": "尽管12月30日日本与中国香港股市走强，澳元仍随美元整体走强而回落。中国铜现货自99,540元/吨跌至97,790元/吨，削弱商品货币支撑；美股材料板块ETF当日下跌1.70%。"
+    }
+  ],
+  "assets": [
+    {
+      "id": "GC00Y",
+      "why_en": "COMEX gold was 3,533.3 (-0.01%) on 31 December morning, little changed from the prior session but down sharply for the year. With the 10-year Treasury yield at 5.07%, the Fed funds range at 4.00%-4.25% after December's hike, hawkish minutes signalling further 2027 increases and 85%-90% odds of a January move, the opportunity cost of holding non-yielding bullion remains high.",
+      "why_zh": "COMEX黄金12月31日早盘报3,533.3（-0.01%），较前一日基本持平但全年跌幅显著。美债10年期收益率5.07%、美联储12月加息后利率区间4.00%-4.25%、纪要释放2027年继续加息信号且1月加息概率约85%-90%，持有无息黄金的机会成本仍然偏高。"
+    },
+    {
+      "id": "CL00Y",
+      "why_en": "NYMEX WTI rose to 77.32 (+1.26%) on 31 December morning; FRED spot WTI was 80.90 and Brent 88.09 on 29 December. Chinese copper spot fell to CNY 97,790/t on 30 December from 99,540/t. On 30 December US energy ETFs eased 0.70% and materials 1.70%; higher-for-longer rates and a firm dollar continue to cap energy upside.",
+      "why_zh": "NYMEX WTI原油12月31日早盘升至77.32（+1.26%）；FRED口径12月29日WTI现货80.90、布伦特88.09。中国铜现货由12月29日99,540元/吨跌至12月30日97,790元/吨。12月30日美股能源ETF跌0.70%、材料跌1.70%；更高更久的利率与偏强美元仍限制能源上行空间。"
+    }
+  ],
+  "countries": [
+    {
+      "code": "USA",
+      "headline_en": "Hawkish minutes: nearly all officials see further 2027 hikes",
+      "headline_zh": "鹰派纪要：几乎所有官员预计2027年继续加息",
+      "why_en": "IMF 2026: debt/GDP 126.8%, inflation 3.6%, unemployment 4.2%, GDP growth 2.3%. Country-monthly data show CPI YoY 3.73% (November), PCE YoY 3.75% (November), unemployment 4.0% (November) and payrolls at 159,209k; FRED debt/GDP is 121.48% (Q2 2026). November core PCE rose 3.4% YoY (headline 3.8%), a three-year high. Minutes of the 8-9 December meeting (released 31 Dec Beijing time) showed almost all participants saw further hikes as appropriate under the baseline, some open to >25bp if inflation stalls, and flagged AI data-centre investment as a new inflation source; the Fed plans USD 10bn of reserve purchases. CME FedWatch prices 85%-90% odds of a January +25bp, with the 10-year at 5.07% and breakeven at 2.16%.",
+      "why_zh": "IMF 2026预测：债务/GDP 126.8%、通胀3.6%、失业率4.2%、GDP增速2.3%。月度数据显示11月CPI同比3.73%、PCE同比3.75%、失业率4.0%、非农就业159,209千人；FRED口径债务/GDP为121.48%（2026年二季度）。11月核心PCE同比3.4%（整体3.8%），创三年新高。12月8-9日会议纪要（北京时间12月31日公布）显示几乎所有与会者认为基准情景下仍适合加息，部分官员不排除单次超25bp，并将AI数据中心投资列为通胀新来源；美联储计划购买100亿美元准备金。CME定价1月加息25bp概率约85%-90%，10年期美债5.07%、盈亏平衡通胀2.16%。"
+    },
+    {
+      "code": "CHN",
+      "headline_en": "10-year yield climbs to 1.5589% as large-caps outperform",
+      "headline_zh": "10年期收益率升至1.5589%，大盘股跑赢",
+      "why_en": "IMF 2026: debt/GDP 104.4%, inflation 1.0%, unemployment 5.1%, GDP growth 4.5%. Latest data: CPI +0.6%, PPI +5.3%, manufacturing PMI 49.4, retail sales +0.5%, surveyed unemployment 5.1%, M1 +4.2% and M2 +7.1% (all November), Q3 GDP +4.6% YTD. The 30 December ChinaBond curve rose to 10Y 1.5589% and 30Y 1.9200%, with DR007 1.3838% and Shibor O/N 1.253%; Shanghai Composite +0.59% and CSI 300 +0.98%, while CSI 2000 -2.36%. CNY 3-month curve snapshot: 12-30 1.5589%, 12-23 1.5211%, 11-30 1.5840%.",
+      "why_zh": "IMF 2026预测：债务/GDP 104.4%、通胀1.0%、失业率5.1%、GDP增速4.5%。最新数据：11月CPI +0.6%、PPI +5.3%、制造业PMI 49.4、社零+0.5%、城镇调查失业率5.1%、M1 +4.2%、M2 +7.1%，三季度GDP累计同比+4.6%。12月30日中债10年期升至1.5589%、30年期1.9200%，DR007 1.3838%、Shibor隔夜1.253%；上证+0.59%、沪深300 +0.98%，而中证2000 -2.36%。中国10年期三时点：12-30 1.5589%、12-23 1.5211%、11-30 1.5840%。"
+    },
+    {
+      "code": "EAQ",
+      "headline_en": "ECB at 2.75% deposit rate; 10Y spot at 3.9507%",
+      "headline_zh": "欧央行存款利率2.75%；10年期即期3.9507%",
+      "why_en": "IMF 2026 (EAQ): debt/GDP 109.6%, inflation 1.3%, GDP growth 4.2%; the IMF unemployment figure for the euro area was not retrieved and is left unreported. Euro-area HICP was 3.63% YoY in November; the ECB raised the deposit rate 25bp to 2.75% on 17 December. The 29 December ECB spot curve stood at 3M 2.8782%, 1Y 3.1095%, 2Y 3.1912%, 5Y 3.4533%, 10Y 3.9507% and 30Y 4.5071% (6M/20Y interpolated). EUR/USD fell to 1.0597 (-0.61% 1d) as the Fed's hawkish minutes widened the US yield advantage.",
+      "why_zh": "IMF 2026（欧元区）：债务/GDP 109.6%、通胀1.3%、GDP增速4.2%；欧元区IMF失业率本次未取到，不作填报。11月欧元区HICP同比3.63%；欧央行12月17日加息25bp至存款利率2.75%。12月29日ECB即期曲线：3M 2.8782%、1Y 3.1095%、2Y 3.1912%、5Y 3.4533%、10Y 3.9507%、30Y 4.5071%（6M/20Y插值）。因美联储鹰派纪要扩大美债利差，欧元兑美元跌至1.0597（近1日-0.61%）。"
+    },
+    {
+      "code": "JPN",
+      "headline_en": "BoJ at 1.5% (31-year high); 10Y yield 2.780%",
+      "headline_zh": "日本央行利率1.5%（31年新高）；10年期国债2.780%",
+      "why_en": "IMF 2026: debt/GDP 199.4%, inflation 2.0%, unemployment 2.5%, GDP growth 0.7%. Japan unemployment was 2.4% (October) and the BoJ hiked 25bp to 1.5% on 18 December, a 31-year high. The 30 December JGB curve was 3M 1.350%, 6M 1.461%, 1Y 1.844%, 2Y 1.920%, 5Y 2.195%, 10Y 2.780%, 20Y 3.755% and 30Y 4.131%; TIBOR 3M 1.9919%. USD/JPY was 162.53 (-0.16% 1d, +0.526% 5d) on 30 December as the 5.07% US 10-year kept the yield gap wide.",
+      "why_zh": "IMF 2026预测：债务/GDP 199.4%、通胀2.0%、失业率2.5%、GDP增速0.7%。日本10月失业率2.4%；日本央行12月18日加息25bp至1.5%，创31年新高。12月30日日本国债曲线：3M 1.350%、6M 1.461%、1Y 1.844%、2Y 1.920%、5Y 2.195%、10Y 2.780%、20Y 3.755%、30Y 4.131%；TIBOR 3个月1.9919%。12月30日美元兑日元162.53（近1日-0.16%、近5日+0.526%），美债10年期5.07%仍使利差维持高位。"
+    }
+  ]
 }
